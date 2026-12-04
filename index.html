@@ -1,0 +1,2021 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Génie Métal Plus | Métallurgie, BTP, Électricité & Réalisation de Plans au Bénin</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+    }
+
+    /* Bannière Hero avec dégradé de secours immédiat + image générée */
+    #hero-bg {
+      background-color: #0f172a;
+      background-image: linear-gradient(105deg, rgba(15, 23, 42, 0.94) 0%, rgba(30, 41, 59, 0.88) 55%, rgba(15, 23, 42, 0.92) 100%);
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+    }
+
+    /* Accordéon FAQ fluide */
+    .faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .faq-item[data-open="true"] .faq-panel {
+      grid-template-rows: 1fr;
+    }
+    .faq-inner {
+      overflow: hidden;
+    }
+    .faq-icon {
+      transition: transform 0.25s ease;
+    }
+    .faq-item[data-open="true"] .faq-icon {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-900 selection:bg-amber-400 selection:text-slate-950">
+
+  <!-- Barre supérieure d'information -->
+  <div class="bg-slate-950 text-slate-200 text-xs sm:text-sm border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+        <span class="inline-flex items-center gap-1.5 font-semibold text-amber-400">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-5.686-7-11a7 7 0 0 1 14 0c0 5.314-7 11-7 11Z" />
+            <circle cx="12" cy="10" r="2.5" />
+          </svg>
+          Cotonou, Bénin • Intervention partout au Bénin
+        </span>
+        <span class="text-slate-600 hidden sm:inline">|</span>
+        <a href="mailto:geniemetalplus@gmail.com" class="text-slate-300 hover:text-amber-400 transition-colors">
+          geniemetalplus@gmail.com
+        </a>
+      </div>
+      <div class="flex flex-wrap items-center gap-x-3 gap-y-1 font-medium text-slate-200">
+        <span>+229 01 63 50 85 82</span>
+        <span class="text-slate-600">/</span>
+        <span>+229 01 96 65 03 49</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- En-tête de navigation -->
+  <header class="sticky top-0 z-40 bg-slate-900/95 backdrop-blur-md border-b border-slate-800 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+        <!-- Logo officiel GMP -->
+        <a href="#accueil" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-12 h-11 lg:w-14 lg:h-12 rounded-xl bg-white p-1 flex items-center justify-center shadow-md border border-slate-200 group-hover:scale-105 transition-transform shrink-0">
+            <svg class="w-full h-full" viewBox="0 0 220 175" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo GMP Génie Métal Plus">
+              <defs>
+                <linearGradient id="gmp-silo-nav" x1="132" y1="0" x2="188" y2="0" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#7F8C8D" />
+                  <stop offset="28%" stop-color="#E5E8E8" />
+                  <stop offset="55%" stop-color="#BDC3C7" />
+                  <stop offset="85%" stop-color="#616A6B" />
+                  <stop offset="100%" stop-color="#99A3A4" />
+                </linearGradient>
+                <linearGradient id="gmp-roof-nav" x1="48" y1="45" x2="132" y2="95" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#EAECEE" />
+                  <stop offset="100%" stop-color="#ABB2B9" />
+                </linearGradient>
+              </defs>
+              <!-- Courbe enveloppante bleu marine -->
+              <path d="M58 22 L80 42 L48 92 L48 148 L192 148 C195 148 195 162 184 164 L44 165 C18 165 8 134 12 98 C15 74 34 48 58 22 Z" fill="#1A2B5F" stroke="#D5D8DC" stroke-width="1.5" />
+              <!-- Toiture triangulaire gris argenté -->
+              <polygon points="80,42 48,92 132,92" fill="url(#gmp-roof-nav)" stroke="#D5D8DC" stroke-width="1" />
+              <!-- Corps du bâtiment jaune doré -->
+              <rect x="48" y="92" width="84" height="56" fill="#F5B014" stroke="#FFFFFF" stroke-width="1" />
+              <!-- Lettres GMP en bleu marine gras -->
+              <text x="90" y="131" text-anchor="middle" fill="#1A2B5F" font-family="'Plus Jakarta Sans', 'Inter', Arial, sans-serif" font-weight="900" font-size="33" letter-spacing="-1">GMP</text>
+              <!-- Dôme supérieur du château d'eau métallique -->
+              <ellipse cx="160" cy="8" rx="6" ry="3.5" fill="url(#gmp-silo-nav)" />
+              <path d="M134 25 L154 9 L166 9 L186 25 Z" fill="url(#gmp-silo-nav)" />
+              <!-- Anneaux nervurés cylindriques -->
+              <rect x="133" y="24" width="54" height="6" rx="3" fill="url(#gmp-silo-nav)" />
+              <rect x="133" y="32" width="54" height="6" rx="3" fill="url(#gmp-silo-nav)" />
+              <rect x="133" y="40" width="54" height="6" rx="3" fill="url(#gmp-silo-nav)" />
+              <rect x="133" y="48" width="54" height="6" rx="3" fill="url(#gmp-silo-nav)" />
+              <rect x="133" y="56" width="54" height="6" rx="3" fill="url(#gmp-silo-nav)" />
+              <rect x="133" y="64" width="54" height="6" rx="3" fill="url(#gmp-silo-nav)" />
+              <!-- Trapèze sombre sous la cuve -->
+              <polygon points="136,71 184,71 178,104 142,104" fill="#14171A" />
+              <!-- Pylône métallique croisillonné -->
+              <line x1="136" y1="104" x2="183" y2="104" stroke="#BDC3C7" stroke-width="2.2" />
+              <line x1="136" y1="126" x2="183" y2="126" stroke="#BDC3C7" stroke-width="2.2" />
+              <line x1="136" y1="104" x2="160" y2="126" stroke="#D5D8DC" stroke-width="1.8" />
+              <line x1="160" y1="104" x2="136" y2="126" stroke="#D5D8DC" stroke-width="1.8" />
+              <line x1="160" y1="104" x2="183" y2="126" stroke="#D5D8DC" stroke-width="1.8" />
+              <line x1="183" y1="104" x2="160" y2="126" stroke="#D5D8DC" stroke-width="1.8" />
+              <line x1="136" y1="126" x2="160" y2="147" stroke="#D5D8DC" stroke-width="1.8" />
+              <line x1="160" y1="126" x2="136" y2="147" stroke="#D5D8DC" stroke-width="1.8" />
+              <line x1="160" y1="126" x2="183" y2="147" stroke="#D5D8DC" stroke-width="1.8" />
+              <line x1="183" y1="126" x2="160" y2="147" stroke="#D5D8DC" stroke-width="1.8" />
+              <!-- Montants verticaux du pylône -->
+              <rect x="134" y="64" width="4.5" height="83" rx="2" fill="url(#gmp-silo-nav)" />
+              <rect x="157.8" y="64" width="4.5" height="83" rx="2" fill="url(#gmp-silo-nav)" />
+              <rect x="181.5" y="64" width="4.5" height="83" rx="2" fill="url(#gmp-silo-nav)" />
+              <rect x="131" y="146" width="58" height="4" rx="2" fill="#7F8C8D" />
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <span class="block font-display font-extrabold text-base sm:text-lg lg:text-xl tracking-tight text-white">
+              Génie Métal <span class="text-amber-400">Plus</span>
+            </span>
+            <span class="block text-[11px] text-slate-400 font-medium">
+              Cotonou • Bénin
+            </span>
+          </div>
+        </a>
+
+        <!-- Navigation bureau -->
+        <nav aria-label="Navigation principale" class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-200">
+          <a href="#accueil" class="hover:text-amber-400 transition-colors py-1">Accueil</a>
+          <a href="#domaines" class="hover:text-amber-400 transition-colors py-1">Domaines</a>
+          <a href="#realisations" class="hover:text-amber-400 transition-colors py-1">Réalisations</a>
+          <a href="#comment-ca-marche" class="hover:text-amber-400 transition-colors py-1">Comment ça marche</a>
+          <a href="#faq" class="hover:text-amber-400 transition-colors py-1">FAQ</a>
+          <a href="#contact" class="hover:text-amber-400 transition-colors py-1">Contact</a>
+        </nav>
+
+        <!-- Bouton devis & menu mobile -->
+        <div class="flex items-center gap-2.5">
+          <a href="#devis" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-sm transition-colors shadow-sm">
+            Demander un devis
+          </a>
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Ouvrir ou fermer le menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+            class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-xl bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition-colors"
+          >
+            <svg id="menu-open-icon" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-close-icon" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tiroir mobile -->
+    <div id="mobile-nav-drawer" class="hidden lg:hidden bg-slate-900 border-t border-slate-800">
+      <div class="px-4 pt-3 pb-5 space-y-1.5">
+        <a href="#accueil" class="mobile-link block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-slate-800 hover:text-amber-400">Accueil</a>
+        <a href="#domaines" class="mobile-link block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-slate-800 hover:text-amber-400">Domaines</a>
+        <a href="#realisations" class="mobile-link block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-slate-800 hover:text-amber-400">Réalisations</a>
+        <a href="#comment-ca-marche" class="mobile-link block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-slate-800 hover:text-amber-400">Comment ça marche</a>
+        <a href="#faq" class="mobile-link block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-slate-800 hover:text-amber-400">FAQ</a>
+        <a href="#contact" class="mobile-link block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-200 hover:bg-slate-800 hover:text-amber-400">Contact</a>
+        <div class="pt-3 border-t border-slate-800">
+          <a href="#devis" class="mobile-link block w-full text-center px-4 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-sm">
+            Demander un devis
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- ==================== BANNIÈRE D'ACCUEIL (HERO) ==================== -->
+    <section id="accueil" class="relative text-white overflow-hidden">
+      <div id="hero-bg" aria-hidden="true" class="absolute inset-0"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-8 space-y-6">
+            <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-400/15 border border-amber-400/45 text-amber-300 text-xs sm:text-sm font-semibold">
+              <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+              <span>Cotonou, Bénin • Intervention partout au Bénin</span>
+            </div>
+
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.35rem] leading-[1.13] tracking-tight text-white">
+              L'excellence de la <span style="color:#FBBF24; font-weight:900;">Métallurgie</span>, du BTP, de l'Électricité et de la Réalisation de Plans.
+            </h1>
+
+            <p class="text-slate-200 text-base sm:text-lg leading-relaxed max-w-3xl">
+              <strong class="text-white font-bold">Génie Métal Plus</strong> conçoit, fabrique et réalise vos ouvrages sur mesure au Bénin : <strong class="text-amber-300 font-semibold">Métallurgie & Ferronnerie d'art</strong>, <strong class="text-amber-300 font-semibold">BTP & Construction Générale</strong>, <strong class="text-amber-300 font-semibold">Électricité Bâtiment & Industrielle</strong> et <strong class="text-amber-300 font-semibold">Réalisation de Plans & Études</strong>.
+            </p>
+
+            <div class="flex flex-wrap gap-3.5 pt-1">
+              <a href="#devis" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-sm sm:text-base shadow-lg shadow-amber-400/25 transition-all">
+                <span>Demander un devis</span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+                </svg>
+              </a>
+
+              <a href="#realisations" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-slate-900/85 hover:bg-slate-800 text-white font-semibold text-sm sm:text-base border border-slate-600 transition-colors">
+                <span>Voir nos réalisations</span>
+              </a>
+            </div>
+
+            <!-- Indicateurs clés -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-6 border-t border-slate-700/70">
+              <div class="bg-slate-950/75 border border-slate-800 rounded-2xl p-4">
+                <div class="font-display font-extrabold text-xl sm:text-2xl text-amber-400">4 Pôles Métiers</div>
+                <div class="text-xs sm:text-sm text-slate-300 mt-0.5">Métal, BTP, Électricité & Plans</div>
+              </div>
+              <div class="bg-slate-950/75 border border-slate-800 rounded-2xl p-4">
+                <div class="font-display font-extrabold text-xl sm:text-2xl text-white">Tout le Bénin</div>
+                <div class="text-xs sm:text-sm text-slate-300 mt-0.5">Cotonou, Calavi, Porto-Novo, Parakou...</div>
+              </div>
+              <div class="bg-slate-950/75 border border-slate-800 rounded-2xl p-4">
+                <div class="font-display font-extrabold text-xl sm:text-2xl text-emerald-400">Sur Mesure</div>
+                <div class="text-xs sm:text-sm text-slate-300 mt-0.5">Études, fabrication & pose garantie</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carte récapitulative latérale -->
+          <div class="lg:col-span-4">
+            <div class="bg-slate-950/85 border border-slate-800 rounded-3xl p-5 sm:p-6 shadow-2xl space-y-4">
+              <div class="border-b border-slate-800 pb-3.5">
+                <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Génie Métal Plus</span>
+                <h2 class="font-display font-bold text-lg text-white mt-0.5">Un interlocuteur unique pour vos projets</h2>
+              </div>
+
+              <ul class="space-y-2.5 text-xs sm:text-sm text-slate-200">
+                <li class="flex items-start gap-2.5">
+                  <span class="w-5 h-5 rounded-full bg-amber-400/20 text-amber-400 font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
+                  <span><strong class="text-white">Métallurgie & Ferronnerie :</strong> portails, grilles, escaliers, garde-corps, charpentes, châteaux d'eau/cuves.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-5 h-5 rounded-full bg-amber-400/20 text-amber-400 font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
+                  <span><strong class="text-white">BTP & Construction :</strong> maçonnerie, gros œuvre, rénovation, dallage, clôtures et finitions.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-5 h-5 rounded-full bg-amber-400/20 text-amber-400 font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
+                  <span><strong class="text-white">Électricité Bâtiment :</strong> installation complète, tableaux TGBT, mise à la terre, éclairage, dépannage.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-5 h-5 rounded-full bg-amber-400/20 text-amber-400 font-bold flex items-center justify-center shrink-0 mt-0.5">4</span>
+                  <span><strong class="text-white">Réalisation de Plans :</strong> plans 2D/3D, plans d'exécution béton & métal, schémas électriques, DQE.</span>
+                </li>
+              </ul>
+
+              <div class="pt-3 border-t border-slate-800 text-xs text-slate-300 space-y-1">
+                <div><strong class="text-white">Téléphones :</strong> +229 01 63 50 85 82 / +229 01 96 65 03 49</div>
+                <div><strong class="text-white">E-mail :</strong> geniemetalplus@gmail.com</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== LES 4 DOMAINES D'INTERVENTION ==================== -->
+    <section id="domaines" class="py-16 sm:py-20 lg:py-24 bg-white border-b border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center mb-12 sm:mb-14">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3.5 py-1 rounded-full">
+            Nos 4 Domaines d'Intervention
+          </span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 mt-3">
+            Une expertise complète de l'étude à la livraison
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-3">
+            Nous intervenons aussi bien sur des lots séparés que sur des projets complets clé en main à Cotonou et dans toutes les villes du Bénin.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Domaine 1 -->
+          <article class="bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:border-amber-400 hover:shadow-lg transition-all">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-slate-900 text-amber-400 flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Métallurgie & Ferronnerie d'art</h3>
+              <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-4">
+                Conception, soudure de précision, traitement antirouille et pose d'ouvrages métalliques robustes et esthétiques.
+              </p>
+              <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700 mb-6">
+                <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">•</span><span>Portails battants, coulissants & grilles</span></li>
+                <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">•</span><span>Escaliers métalliques & garde-corps</span></li>
+                <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">•</span><span>Charpentes métalliques & hangars</span></li>
+                <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">•</span><span>Châteaux d'eau métalliques & cuves</span></li>
+              </ul>
+            </div>
+            <button
+              type="button"
+              onclick="prefillQuoteFromDomain('Métallurgie & Ferronnerie', 'Portail / Escalier / Charpente / Château d\'eau', 'Demande de devis — Métallurgie & Ferronnerie d\'art.')"
+              class="w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-amber-400 text-white hover:text-slate-950 font-bold text-sm transition-colors"
+            >
+              Demander un devis
+            </button>
+          </article>
+
+          <!-- Domaine 2 -->
+          <article class="bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:border-amber-400 hover:shadow-lg transition-all">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-amber-400 text-slate-950 flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4M9 9v.01M9 13v.01M9 17v.01" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-slate-900 mb-2">BTP & Construction Générale</h3>
+              <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-4">
+                Réalisation de bâtiments neufs, rénovations et aménagements extérieurs dans le respect des règles de l'art.
+              </p>
+              <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700 mb-6">
+                <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">•</span><span>Maçonnerie, fondations & gros œuvre</span></li>
+                <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">•</span><span>Construction de villas R+1 & immeubles</span></li>
+                <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">•</span><span>Dallage, clôtures & rénovations</span></li>
+                <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">•</span><span>Enduits, revêtements & finitions</span></li>
+              </ul>
+            </div>
+            <button
+              type="button"
+              onclick="prefillQuoteFromDomain('BTP & Maçonnerie', 'Construction Villa / Maçonnerie / Rénovation', 'Demande de devis — BTP & Construction Générale.')"
+              class="w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-amber-400 text-white hover:text-slate-950 font-bold text-sm transition-colors"
+            >
+              Demander un devis
+            </button>
+          </article>
+
+          <!-- Domaine 3 -->
+          <article class="bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:border-amber-400 hover:shadow-lg transition-all">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-slate-900 text-amber-400 flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Électricité Bâtiment & Industrielle</h3>
+              <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-4">
+                Installations électriques fiables et sécurisées pour habitations, bureaux, commerces et ateliers.
+              </p>
+              <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700 mb-6">
+                <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">•</span><span>Installation électrique complète</span></li>
+                <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">•</span><span>Tableaux divisionnaires & armoires TGBT</span></li>
+                <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">•</span><span>Mise à la terre & protections différentielles</span></li>
+                <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">•</span><span>Éclairage intérieur/extérieur & dépannage</span></li>
+              </ul>
+            </div>
+            <button
+              type="button"
+              onclick="prefillQuoteFromDomain('Électricité Bâtiment', 'Installation électrique / TGBT / Mise à la terre', 'Demande de devis — Électricité Bâtiment & Industrielle.')"
+              class="w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-amber-400 text-white hover:text-slate-950 font-bold text-sm transition-colors"
+            >
+              Demander un devis
+            </button>
+          </article>
+
+          <!-- Domaine 4 -->
+          <article class="bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:border-amber-400 hover:shadow-lg transition-all">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-amber-400 text-slate-950 flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h8M8 11h6" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Réalisation de Plans & Études</h3>
+              <p class="text-slate-600 text-xs sm:text-sm leading-relaxed mb-4">
+                Conception technique et chiffrage précis pour démarrer vos travaux sur des bases solides.
+              </p>
+              <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700 mb-6">
+                <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">•</span><span>Plans architecturaux 2D/3D</span></li>
+                <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">•</span><span>Plans d'exécution béton & métal</span></li>
+                <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">•</span><span>Schémas électriques unifilaires</span></li>
+                <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">•</span><span>Devis quantitatifs & estimatifs (DQE)</span></li>
+              </ul>
+            </div>
+            <button
+              type="button"
+              onclick="prefillQuoteFromDomain('Réalisation de Plans', 'Plans 2D/3D / Exécution béton & métal / Schémas / DQE', 'Demande de devis — Réalisation de Plans & Études.')"
+              class="w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-amber-400 text-white hover:text-slate-950 font-bold text-sm transition-colors"
+            >
+              Demander un devis
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION NOS RÉALISATIONS ==================== -->
+    <section id="realisations" class="py-16 sm:py-20 lg:py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="inline-block text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3.5 py-1 rounded-full">
+              Nos Réalisations
+            </span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 mt-3">
+              Ouvrages métalliques, chantiers BTP, électricité & plans
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base mt-2 max-w-2xl">
+              Explorez nos réalisations par spécialité et cliquez sur une fiche pour consulter ses caractéristiques techniques.
+            </p>
+          </div>
+
+          <!-- Filtres -->
+          <div role="tablist" aria-label="Filtrer les réalisations" class="flex flex-wrap gap-2">
+            <button type="button" data-filter="Tout voir" class="project-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900 text-white shadow-sm transition-all">
+              Tout voir
+            </button>
+            <button type="button" data-filter="Métallurgie & Ferronnerie" class="project-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-amber-400 transition-all">
+              Métallurgie & Ferronnerie
+            </button>
+            <button type="button" data-filter="BTP & Maçonnerie" class="project-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-amber-400 transition-all">
+              BTP & Maçonnerie
+            </button>
+            <button type="button" data-filter="Électricité Bâtiment" class="project-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-amber-400 transition-all">
+              Électricité Bâtiment
+            </button>
+            <button type="button" data-filter="Réalisation de Plans" class="project-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-amber-400 transition-all">
+              Réalisation de Plans
+            </button>
+          </div>
+        </div>
+
+        <!-- Grille des 6 réalisations -->
+        <div id="projects-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7"></div>
+      </div>
+    </section>
+
+    <!-- ==================== COMMENT ÇA MARCHE (5 ÉTAPES) ==================== -->
+    <section id="comment-ca-marche" class="py-16 sm:py-20 lg:py-24 bg-slate-900 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center mb-12 sm:mb-14">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-amber-300 bg-amber-400/15 border border-amber-400/35 px-3.5 py-1 rounded-full">
+            Comment ça marche
+          </span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl mt-3">
+            Un déroulement clair en 5 étapes
+          </h2>
+          <p class="text-slate-300 text-sm sm:text-base mt-3">
+            De votre premier message jusqu'à la réception officielle des travaux partout au Bénin.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+          <div class="bg-slate-950/90 border border-slate-800 rounded-2xl p-5 flex flex-col">
+            <div class="w-9 h-9 rounded-xl bg-amber-400 text-slate-950 font-display font-extrabold text-sm flex items-center justify-center mb-4">1</div>
+            <h3 class="font-display font-bold text-base text-white mb-2">Expression du besoin</h3>
+            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+              Vous nous présentez votre projet (métallurgie, BTP, électricité ou plans) et la ville d'intervention au Bénin.
+            </p>
+          </div>
+
+          <div class="bg-slate-950/90 border border-slate-800 rounded-2xl p-5 flex flex-col">
+            <div class="w-9 h-9 rounded-xl bg-amber-400 text-slate-950 font-display font-extrabold text-sm flex items-center justify-center mb-4">2</div>
+            <h3 class="font-display font-bold text-base text-white mb-2">Visite technique & devis</h3>
+            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+              Prise de cotes sur chantier ou étude de vos plans, puis remise d'un devis détaillé avec délais et matériaux.
+            </p>
+          </div>
+
+          <div class="bg-slate-950/90 border border-slate-800 rounded-2xl p-5 flex flex-col">
+            <div class="w-9 h-9 rounded-xl bg-amber-400 text-slate-950 font-display font-extrabold text-sm flex items-center justify-center mb-4">3</div>
+            <h3 class="font-display font-bold text-base text-white mb-2">Validation & acompte</h3>
+            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+              Accord écrit sur le devis, versement de l'acompte convenu et lancement immédiat de l'approvisionnement.
+            </p>
+          </div>
+
+          <div class="bg-slate-950/90 border border-slate-800 rounded-2xl p-5 flex flex-col">
+            <div class="w-9 h-9 rounded-xl bg-amber-400 text-slate-950 font-display font-extrabold text-sm flex items-center justify-center mb-4">4</div>
+            <h3 class="font-display font-bold text-base text-white mb-2">Fabrication & exécution</h3>
+            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+              Façonnage en atelier, traitement antirouille, travaux BTP, câblage électrique et installation sur site.
+            </p>
+          </div>
+
+          <div class="bg-slate-950/90 border border-slate-800 rounded-2xl p-5 flex flex-col sm:col-span-2 lg:col-span-1">
+            <div class="w-9 h-9 rounded-xl bg-emerald-400 text-slate-950 font-display font-extrabold text-sm flex items-center justify-center mb-4">5</div>
+            <h3 class="font-display font-bold text-base text-white mb-2">Contrôle & livraison</h3>
+            <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+              Vérification des finitions et essais techniques, réception finale avec vous et suivi après livraison.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FAQ INTERACTIVE ==================== -->
+    <section id="faq" class="py-16 sm:py-20 lg:py-24 bg-white border-b border-slate-200/80">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10 sm:mb-12">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3.5 py-1 rounded-full">
+            FAQ
+          </span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 mt-3">
+            Questions fréquentes
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2">
+            Retrouvez les réponses essentielles sur nos prestations au Bénin.
+          </p>
+        </div>
+
+        <div class="space-y-3.5">
+          <div class="faq-item bg-slate-50 border border-slate-200 rounded-2xl" data-open="true">
+            <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-slate-900" aria-expanded="true">
+              <span>Intervenez-vous en dehors de Cotonou ?</span>
+              <svg class="faq-icon w-5 h-5 text-amber-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-inner">
+                <div class="px-5 pb-4 pt-2 text-slate-600 text-sm leading-relaxed border-t border-slate-200/70">
+                  Oui. Notre siège est à <strong>Cotonou</strong> et nos équipes se déplacent <strong>partout au Bénin</strong> : Abomey-Calavi, Porto-Novo, Sèmè-Podji, Ouidah, Bohicon, Abomey, Parakou et toutes les autres communes.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item bg-slate-50 border border-slate-200 rounded-2xl" data-open="false">
+            <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-slate-900" aria-expanded="false">
+              <span>Comment protégez-vous les ouvrages métalliques contre la rouille ?</span>
+              <svg class="faq-icon w-5 h-5 text-amber-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-inner">
+                <div class="px-5 pb-4 pt-2 text-slate-600 text-sm leading-relaxed border-t border-slate-200/70">
+                  Tous nos ouvrages métalliques (portails, escaliers, charpentes, châteaux d'eau) reçoivent un brossage/dégraissage soigné, deux couches de primaire antirouille haute résistance adapté au climat côtier béninois, puis une finition durable.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item bg-slate-50 border border-slate-200 rounded-2xl" data-open="false">
+            <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-slate-900" aria-expanded="false">
+              <span>Peut-on vous confier uniquement la réalisation des plans ?</span>
+              <svg class="faq-icon w-5 h-5 text-amber-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-inner">
+                <div class="px-5 pb-4 pt-2 text-slate-600 text-sm leading-relaxed border-t border-slate-200/70">
+                  Absolument. Vous pouvez commander uniquement votre dossier de plans (plans architecturaux 2D/3D, plans d'exécution béton armé & charpente métallique, schémas électriques et devis quantitatif DQE) ou nous confier également l'exécution complète du chantier.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item bg-slate-50 border border-slate-200 rounded-2xl" data-open="false">
+            <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-slate-900" aria-expanded="false">
+              <span>Quels sont les délais et modalités de règlement ?</span>
+              <svg class="faq-icon w-5 h-5 text-amber-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-inner">
+                <div class="px-5 pb-4 pt-2 text-slate-600 text-sm leading-relaxed border-t border-slate-200/70">
+                  Chaque devis précise le planning détaillé (de quelques jours pour les plans ou dépannages électriques à plusieurs semaines pour les charpentes ou chantiers BTP) ainsi que l'échéancier d'acompte au démarrage et de solde à la livraison.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DEVIS & CONTACT (UNIQUEMENT LES 2 BOUTONS EN BAS DU FORMULAIRE) ==================== -->
+    <section id="devis" class="py-16 sm:py-20 lg:py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+
+          <!-- Coordonnées en texte propre (sans boutons WhatsApp / Appeler) -->
+          <div id="contact" class="lg:col-span-5 space-y-6">
+            <div>
+              <span class="inline-block text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-100 px-3.5 py-1 rounded-full">
+                Devis & Contact
+              </span>
+              <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 mt-3">
+                Demandez votre étude ou devis gratuit
+              </h2>
+              <p class="text-slate-600 text-sm sm:text-base mt-3 leading-relaxed">
+                Renseignez les détails de votre projet ci-contre afin de générer votre récapitulatif complet pour <strong>Génie Métal Plus</strong>.
+              </p>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Zone d'intervention</div>
+                <div class="text-sm sm:text-base font-bold text-slate-900 mt-1">
+                  Cotonou, Bénin (Intervention partout au Bénin)
+                </div>
+                <p class="text-xs text-slate-500 mt-0.5">
+                  Cotonou, Abomey-Calavi, Porto-Novo, Sèmè-Podji, Ouidah, Parakou, Bohicon, etc.
+                </p>
+              </div>
+
+              <div class="border-t border-slate-100 pt-4 space-y-1.5">
+                <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Téléphones</div>
+                <div class="text-sm font-bold text-slate-900">+229 01 63 50 85 82</div>
+                <div class="text-sm font-bold text-slate-900">+229 01 96 65 03 49</div>
+              </div>
+
+              <div class="border-t border-slate-100 pt-4">
+                <div class="text-xs font-bold uppercase tracking-wider text-slate-400">E-mail</div>
+                <a href="mailto:geniemetalplus@gmail.com" class="text-sm font-bold text-amber-700 hover:underline mt-1 inline-block">
+                  geniemetalplus@gmail.com
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulaire de devis -->
+          <div class="lg:col-span-7">
+            <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+              <form id="devis-form" class="space-y-5" novalidate>
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="devis-nom" class="block text-sm font-bold text-slate-900 mb-1.5">
+                      Nom complet <span class="text-red-600">*</span>
+                    </label>
+                    <input
+                      id="devis-nom"
+                      name="nom"
+                      type="text"
+                      required
+                      placeholder="Ex. : Kodjo Mensah"
+                      class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-400 focus:border-amber-400"
+                    />
+                  </div>
+
+                  <div>
+                    <label for="devis-telephone" class="block text-sm font-bold text-slate-900 mb-1.5">
+                      Téléphone / WhatsApp <span class="text-red-600">*</span>
+                    </label>
+                    <input
+                      id="devis-telephone"
+                      name="telephone"
+                      type="tel"
+                      required
+                      placeholder="Ex. : +229 01 97 00 00 00"
+                      class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-400 focus:border-amber-400"
+                    />
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="devis-ville" class="block text-sm font-bold text-slate-900 mb-1.5">
+                      Ville / Quartier au Bénin <span class="text-red-600">*</span>
+                    </label>
+                    <input
+                      id="devis-ville"
+                      name="ville"
+                      type="text"
+                      required
+                      placeholder="Ex. : Cotonou (Fidjrossè), Calavi, Porto-Novo..."
+                      class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-400 focus:border-amber-400"
+                    />
+                  </div>
+
+                  <div>
+                    <label for="devis-domaine" class="block text-sm font-bold text-slate-900 mb-1.5">
+                      Domaine d'intervention <span class="text-red-600">*</span>
+                    </label>
+                    <select
+                      id="devis-domaine"
+                      name="domaine"
+                      class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-400 focus:border-amber-400"
+                    >
+                      <option value="Métallurgie & Ferronnerie">Métallurgie & Ferronnerie</option>
+                      <option value="BTP & Maçonnerie">BTP & Maçonnerie</option>
+                      <option value="Électricité Bâtiment">Électricité Bâtiment</option>
+                      <option value="Réalisation de Plans">Réalisation de Plans</option>
+                      <option value="Projet combiné (Métallurgie, BTP, Électricité & Plans)">Projet combiné (Métallurgie, BTP, Électricité & Plans)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-3 gap-4">
+                  <div>
+                    <label for="devis-type-projet" class="block text-sm font-bold text-slate-900 mb-1.5">
+                      Type de projet
+                    </label>
+                    <input
+                      id="devis-type-projet"
+                      name="typeProjet"
+                      type="text"
+                      placeholder="Ex. : Portail, Villa R+1, TGBT, Plan 3D..."
+                      class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-400 focus:border-amber-400"
+                    />
+                  </div>
+
+                  <div>
+                    <label for="devis-budget-surface" class="block text-sm font-bold text-slate-900 mb-1.5">
+                      Surface / Budget estimatif
+                    </label>
+                    <input
+                      id="devis-budget-surface"
+                      name="budgetSurface"
+                      type="text"
+                      placeholder="Ex. : 250 m² ou ~2 500 000 FCFA"
+                      class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-400 focus:border-amber-400"
+                    />
+                  </div>
+
+                  <div>
+                    <label for="devis-delai" class="block text-sm font-bold text-slate-900 mb-1.5">
+                      Délai souhaité
+                    </label>
+                    <select
+                      id="devis-delai"
+                      name="delai"
+                      class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-400 focus:border-amber-400"
+                    >
+                      <option value="Urgent / Dès que possible">Urgent / Dès que possible</option>
+                      <option value="Dans moins de 2 semaines">Dans moins de 2 semaines</option>
+                      <option value="Dans un mois">Dans un mois</option>
+                      <option value="Planification / À discuter">Planification / À discuter</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="devis-description" class="block text-sm font-bold text-slate-900 mb-1.5">
+                    Description du besoin <span class="text-red-600">*</span>
+                  </label>
+                  <textarea
+                    id="devis-description"
+                    name="description"
+                    rows="4"
+                    required
+                    placeholder="Décrivez votre besoin : dimensions, type d'ouvrage métallique, travaux BTP, installation électrique ou plans souhaités..."
+                    class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-amber-400 focus:border-amber-400"
+                  ></textarea>
+                </div>
+
+                <div id="devis-validation-msg" role="alert" class="hidden p-3.5 rounded-xl bg-red-50 border border-red-200 text-red-700 text-sm font-medium">
+                  Veuillez renseigner les champs obligatoires : Nom complet, Téléphone / WhatsApp, Ville / Quartier au Bénin et Description du besoin.
+                </div>
+
+                <!-- Uniquement les deux boutons demandés en bas du formulaire -->
+                <div class="flex flex-col sm:flex-row gap-3 pt-1">
+                  <button
+                    type="submit"
+                    class="flex-1 py-3.5 px-5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-sm transition-colors shadow-sm"
+                  >
+                    Générer & Envoyer le devis
+                  </button>
+                  <button
+                    id="devis-copy-direct-btn"
+                    type="button"
+                    class="flex-1 py-3.5 px-5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm transition-colors"
+                  >
+                    Copier le récapitulatif
+                  </button>
+                </div>
+                <p id="devis-direct-copy-status" class="text-xs font-semibold text-emerald-700 hidden">
+                  Récapitulatif copié dans le presse-papiers.
+                </p>
+              </form>
+
+              <!-- Récapitulatif généré -->
+              <div id="devis-recap-box" class="hidden mt-6 p-5 sm:p-6 rounded-2xl bg-amber-50/80 border border-amber-300 space-y-4">
+                <div class="flex items-start justify-between gap-3">
+                  <div>
+                    <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-900 bg-emerald-200/80 px-2.5 py-0.5 rounded-full">
+                      Récapitulatif prêt
+                    </span>
+                    <h3 class="font-display font-bold text-lg text-slate-950 mt-1.5">
+                      Votre demande de devis — Génie Métal Plus
+                    </h3>
+                  </div>
+                  <button id="devis-edit-btn" type="button" class="text-xs font-bold text-slate-700 hover:text-slate-950 underline">
+                    Modifier
+                  </button>
+                </div>
+
+                <pre id="devis-recap-text" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-slate-800 bg-white p-4 rounded-xl border border-amber-200 leading-relaxed"></pre>
+
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <a
+                    id="devis-recap-email-link"
+                    href="mailto:geniemetalplus@gmail.com"
+                    class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs sm:text-sm transition-colors"
+                  >
+                    Envoyer par e-mail (geniemetalplus@gmail.com)
+                  </a>
+                  <a
+                    id="devis-recap-whatsapp-link"
+                    href="https://wa.me/2290163508582"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm transition-colors shadow-sm"
+                  >
+                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.78h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.45-4.44 9.88-9.89 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z" />
+                    </svg>
+                    <span>Envoyer par WhatsApp</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== PIED DE PAGE AVEC LOGO OFFICIEL GMP ==================== -->
+  <footer class="bg-slate-950 text-slate-300 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-8 border-b border-slate-800/90">
+        <div class="space-y-3">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-11 rounded-xl bg-white p-1 flex items-center justify-center shadow-sm border border-slate-200 shrink-0">
+              <svg class="w-full h-full" viewBox="0 0 220 175" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo GMP Génie Métal Plus">
+                <defs>
+                  <linearGradient id="gmp-silo-foot" x1="132" y1="0" x2="188" y2="0" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#7F8C8D" />
+                    <stop offset="28%" stop-color="#E5E8E8" />
+                    <stop offset="55%" stop-color="#BDC3C7" />
+                    <stop offset="85%" stop-color="#616A6B" />
+                    <stop offset="100%" stop-color="#99A3A4" />
+                  </linearGradient>
+                  <linearGradient id="gmp-roof-foot" x1="48" y1="45" x2="132" y2="95" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#EAECEE" />
+                    <stop offset="100%" stop-color="#ABB2B9" />
+                  </linearGradient>
+                </defs>
+                <path d="M58 22 L80 42 L48 92 L48 148 L192 148 C195 148 195 162 184 164 L44 165 C18 165 8 134 12 98 C15 74 34 48 58 22 Z" fill="#1A2B5F" stroke="#D5D8DC" stroke-width="1.5" />
+                <polygon points="80,42 48,92 132,92" fill="url(#gmp-roof-foot)" stroke="#D5D8DC" stroke-width="1" />
+                <rect x="48" y="92" width="84" height="56" fill="#F5B014" stroke="#FFFFFF" stroke-width="1" />
+                <text x="90" y="131" text-anchor="middle" fill="#1A2B5F" font-family="'Plus Jakarta Sans', 'Inter', Arial, sans-serif" font-weight="900" font-size="33" letter-spacing="-1">GMP</text>
+                <ellipse cx="160" cy="8" rx="6" ry="3.5" fill="url(#gmp-silo-foot)" />
+                <path d="M134 25 L154 9 L166 9 L186 25 Z" fill="url(#gmp-silo-foot)" />
+                <rect x="133" y="24" width="54" height="6" rx="3" fill="url(#gmp-silo-foot)" />
+                <rect x="133" y="32" width="54" height="6" rx="3" fill="url(#gmp-silo-foot)" />
+                <rect x="133" y="40" width="54" height="6" rx="3" fill="url(#gmp-silo-foot)" />
+                <rect x="133" y="48" width="54" height="6" rx="3" fill="url(#gmp-silo-foot)" />
+                <rect x="133" y="56" width="54" height="6" rx="3" fill="url(#gmp-silo-foot)" />
+                <rect x="133" y="64" width="54" height="6" rx="3" fill="url(#gmp-silo-foot)" />
+                <polygon points="136,71 184,71 178,104 142,104" fill="#14171A" />
+                <line x1="136" y1="104" x2="183" y2="104" stroke="#BDC3C7" stroke-width="2.2" />
+                <line x1="136" y1="126" x2="183" y2="126" stroke="#BDC3C7" stroke-width="2.2" />
+                <line x1="136" y1="104" x2="160" y2="126" stroke="#D5D8DC" stroke-width="1.8" />
+                <line x1="160" y1="104" x2="136" y2="126" stroke="#D5D8DC" stroke-width="1.8" />
+                <line x1="160" y1="104" x2="183" y2="126" stroke="#D5D8DC" stroke-width="1.8" />
+                <line x1="183" y1="104" x2="160" y2="126" stroke="#D5D8DC" stroke-width="1.8" />
+                <line x1="136" y1="126" x2="160" y2="147" stroke="#D5D8DC" stroke-width="1.8" />
+                <line x1="160" y1="126" x2="136" y2="147" stroke="#D5D8DC" stroke-width="1.8" />
+                <line x1="160" y1="126" x2="183" y2="147" stroke="#D5D8DC" stroke-width="1.8" />
+                <line x1="183" y1="126" x2="160" y2="147" stroke="#D5D8DC" stroke-width="1.8" />
+                <rect x="134" y="64" width="4.5" height="83" rx="2" fill="url(#gmp-silo-foot)" />
+                <rect x="157.8" y="64" width="4.5" height="83" rx="2" fill="url(#gmp-silo-foot)" />
+                <rect x="181.5" y="64" width="4.5" height="83" rx="2" fill="url(#gmp-silo-foot)" />
+                <rect x="131" y="146" width="58" height="4" rx="2" fill="#7F8C8D" />
+              </svg>
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-lg text-white">
+                Génie Métal <span class="text-amber-400">Plus</span>
+              </div>
+              <div class="text-xs text-slate-400">Cotonou • Bénin</div>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+            Métallurgie & ferronnerie d'art, BTP & construction générale, électricité bâtiment & industrielle et réalisation de plans à Cotonou et partout au Bénin.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-display font-bold text-sm uppercase tracking-wider text-white mb-3">Navigation</h3>
+          <ul class="space-y-2 text-xs sm:text-sm text-slate-400">
+            <li><a href="#accueil" class="hover:text-amber-400 transition-colors">Accueil</a></li>
+            <li><a href="#domaines" class="hover:text-amber-400 transition-colors">Domaines</a></li>
+            <li><a href="#realisations" class="hover:text-amber-400 transition-colors">Réalisations</a></li>
+            <li><a href="#comment-ca-marche" class="hover:text-amber-400 transition-colors">Comment ça marche</a></li>
+            <li><a href="#faq" class="hover:text-amber-400 transition-colors">FAQ</a></li>
+            <li><a href="#devis" class="hover:text-amber-400 transition-colors">Demander un devis</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-display font-bold text-sm uppercase tracking-wider text-white mb-3">Nos 4 métiers</h3>
+          <ul class="space-y-2 text-xs sm:text-sm text-slate-400">
+            <li>Métallurgie & Ferronnerie d'art</li>
+            <li>BTP & Construction Générale</li>
+            <li>Électricité Bâtiment & Industrielle</li>
+            <li>Réalisation de Plans & Études</li>
+          </ul>
+        </div>
+
+        <div class="space-y-2 text-xs sm:text-sm">
+          <h3 class="font-display font-bold uppercase tracking-wider text-white mb-3">Contact</h3>
+          <p class="text-amber-400 font-semibold">Cotonou, Bénin • Partout au Bénin</p>
+          <p>+229 01 63 50 85 82</p>
+          <p>+229 01 96 65 03 49</p>
+          <p><a href="mailto:geniemetalplus@gmail.com" class="hover:text-amber-400 transition-colors">geniemetalplus@gmail.com</a></p>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+        <p>© <span id="copyright-year">2026</span> Génie Métal Plus — Cotonou, Bénin. Tous droits réservés.</p>
+        <p>Métallurgie • BTP • Électricité • Plans</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODALE DÉTAILS D'UNE RÉALISATION ==================== -->
+  <div
+    id="portfolio-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-project-title"
+    class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-xs p-4 overflow-y-auto"
+  >
+    <div class="min-h-full flex items-center justify-center py-4">
+      <div class="bg-white rounded-3xl border border-slate-200 max-w-2xl w-full overflow-hidden shadow-2xl">
+        <div class="relative bg-slate-900">
+          <img id="modal-project-img" src="" alt="" class="w-full h-56 sm:h-72 object-cover block" />
+          <button
+            id="modal-close-top"
+            type="button"
+            aria-label="Fermer"
+            class="absolute top-3.5 right-3.5 w-9 h-9 rounded-full bg-slate-950/85 hover:bg-amber-400 text-white hover:text-slate-950 flex items-center justify-center transition-colors"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </button>
+          <span id="modal-project-badge" class="absolute bottom-3.5 left-4 px-3 py-1 rounded-full bg-amber-400 text-slate-950 text-xs font-bold shadow-sm"></span>
+        </div>
+
+        <div class="p-6 sm:p-7 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 font-medium">
+            <span id="modal-project-location"></span>
+            <span id="modal-project-scope"></span>
+          </div>
+
+          <div>
+            <h3 id="modal-project-title" class="font-display font-extrabold text-xl sm:text-2xl text-slate-900"></h3>
+            <p id="modal-project-desc" class="text-slate-600 text-sm leading-relaxed mt-2"></p>
+          </div>
+
+          <div class="bg-slate-50 rounded-2xl border border-slate-200 p-4">
+            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-800 mb-2.5">
+              Caractéristiques techniques
+            </h4>
+            <ul id="modal-project-points" class="grid sm:grid-cols-2 gap-2 text-xs sm:text-sm text-slate-700"></ul>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3 pt-1">
+            <button
+              id="modal-similar-btn"
+              type="button"
+              class="flex-1 py-3 px-5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-sm transition-colors"
+            >
+              Commander un projet similaire
+            </button>
+            <button
+              id="modal-close-bottom"
+              type="button"
+              class="py-3 px-5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-sm transition-colors"
+            >
+              Fermer
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SCRIPT PRINCIPAL SÉCURISÉ ==================== -->
+  <script>
+    (function () {
+      /**
+       * Helper Canvas synchronisé convertissant un dessin haute résolution en Data URL JPEG (0.92).
+       */
+      function makeCanvasDataUrl(width, height, drawFn) {
+        try {
+          const canvas = document.createElement("canvas");
+          canvas.width = width;
+          canvas.height = height;
+          const ctx = canvas.getContext("2d");
+          if (!ctx) return "";
+          drawFn(ctx, width, height);
+          return canvas.toDataURL("image/jpeg", 0.92);
+        } catch (err) {
+          return "";
+        }
+      }
+
+      /* =========================================================================
+       * BLOC 1 : BANNIÈRE HERO + 6 RÉALISATIONS (EXÉCUTION SYNCHRONE & SÉCURISÉE)
+       * ========================================================================= */
+      let portfolioItems = [];
+      let activeProjectInModal = null;
+
+      try {
+        // 1. Génération de la bannière Hero 1920x900 (scène industrielle coucher de soleil, soudure, charpente acier, château d'eau, chantier BTP)
+        const heroBannerUrl = makeCanvasDataUrl(1920, 900, (ctx, w, h) => {
+          // Ciel crépusculaire industriel chaleureux
+          const sky = ctx.createLinearGradient(0, 0, w, h * 0.78);
+          sky.addColorStop(0, "#0b132b");
+          sky.addColorStop(0.45, "#1e293b");
+          sky.addColorStop(0.78, "#9a3412");
+          sky.addColorStop(1, "#d97706");
+          ctx.fillStyle = sky;
+          ctx.fillRect(0, 0, w, h);
+
+          // Halo solaire chaud à l'horizon
+          const sunGlow = ctx.createRadialGradient(w * 0.72, h * 0.56, 20, w * 0.72, h * 0.56, 560);
+          sunGlow.addColorStop(0, "rgba(251, 191, 36, 0.55)");
+          sunGlow.addColorStop(0.45, "rgba(217, 119, 6, 0.25)");
+          sunGlow.addColorStop(1, "rgba(15, 23, 42, 0)");
+          ctx.fillStyle = sunGlow;
+          ctx.fillRect(0, 0, w, h);
+
+          // Sol de chantier
+          const ground = ctx.createLinearGradient(0, h * 0.72, 0, h);
+          ground.addColorStop(0, "#1e293b");
+          ground.addColorStop(1, "#090d16");
+          ctx.fillStyle = ground;
+          ctx.fillRect(0, h * 0.72, w, h * 0.28);
+
+          // Chantier BTP R+2 en arrière-plan droit
+          ctx.fillStyle = "#172033";
+          ctx.fillRect(1450, 290, 390, 365);
+          ctx.strokeStyle = "#f59e0b";
+          ctx.lineWidth = 2.5;
+          ctx.strokeRect(1450, 290, 390, 365);
+          ctx.fillStyle = "#334155";
+          ctx.fillRect(1438, 410, 414, 14);
+          ctx.fillRect(1438, 530, 414, 14);
+
+          // Château d'eau métallique sur pylône croisillonné
+          const towerX = 1315;
+          ctx.strokeStyle = "#cbd5e1";
+          ctx.lineWidth = 5;
+          ctx.strokeRect(towerX, 340, 88, 315);
+          ctx.lineWidth = 2.5;
+          for (let y = 340; y < 620; y += 78) {
+            ctx.beginPath();
+            ctx.moveTo(towerX, y);
+            ctx.lineTo(towerX + 88, y + 78);
+            ctx.moveTo(towerX + 88, y);
+            ctx.lineTo(towerX, y + 78);
+            ctx.stroke();
+          }
+          const tankGrad = ctx.createLinearGradient(towerX - 10, 0, towerX + 98, 0);
+          tankGrad.addColorStop(0, "#64748b");
+          tankGrad.addColorStop(0.35, "#f1f5f9");
+          tankGrad.addColorStop(0.75, "#94a3b8");
+          tankGrad.addColorStop(1, "#475569");
+          ctx.fillStyle = tankGrad;
+          ctx.fillRect(towerX - 8, 215, 104, 125);
+          ctx.beginPath();
+          ctx.moveTo(towerX - 10, 215);
+          ctx.lineTo(towerX + 44, 175);
+          ctx.lineTo(towerX + 98, 215);
+          ctx.closePath();
+          ctx.fill();
+
+          // Charpente métallique acier en treillis IPN/IPE
+          ctx.strokeStyle = "#64748b";
+          ctx.lineWidth = 11;
+          [860, 1110, 1360, 1620].forEach((px, i) => {
+            ctx.beginPath();
+            ctx.moveTo(px, 125 + i * 16);
+            ctx.lineTo(px, 655);
+            ctx.stroke();
+          });
+          ctx.strokeStyle = "#fbbf24";
+          ctx.lineWidth = 7;
+          ctx.beginPath();
+          ctx.moveTo(780, 195);
+          ctx.lineTo(1240, 95);
+          ctx.lineTo(1880, 215);
+          ctx.stroke();
+          ctx.strokeStyle = "rgba(251, 191, 36, 0.45)";
+          ctx.lineWidth = 3;
+          for (let x = 860; x < 1600; x += 80) {
+            ctx.beginPath();
+            ctx.moveTo(x, 145);
+            ctx.lineTo(x + 80, 200);
+            ctx.moveTo(x + 80, 145);
+            ctx.lineTo(x, 200);
+            ctx.stroke();
+          }
+
+          // Portail métallique en cours de soudage + gerbes d'étincelles dorées
+          ctx.strokeStyle = "#d97706";
+          ctx.lineWidth = 7;
+          ctx.strokeRect(880, 355, 320, 290);
+          ctx.strokeStyle = "#e2e8f0";
+          ctx.lineWidth = 3.5;
+          for (let bx = 915; bx < 1185; bx += 34) {
+            ctx.beginPath();
+            ctx.moveTo(bx, 368);
+            ctx.lineTo(bx, 632);
+            ctx.stroke();
+          }
+
+          // Point de soudure & étincelles dorées
+          const wx = 1048;
+          const wy = 475;
+          const flash = ctx.createRadialGradient(wx, wy, 2, wx, wy, 110);
+          flash.addColorStop(0, "rgba(255, 255, 255, 1)");
+          flash.addColorStop(0.28, "rgba(251, 191, 36, 0.92)");
+          flash.addColorStop(0.65, "rgba(217, 119, 6, 0.4)");
+          flash.addColorStop(1, "rgba(217, 119, 6, 0)");
+          ctx.fillStyle = flash;
+          ctx.beginPath();
+          ctx.arc(wx, wy, 110, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.strokeStyle = "#fde047";
+          ctx.lineWidth = 2.6;
+          for (let a = 0; a < 22; a++) {
+            const ang = (a / 22) * Math.PI * 2;
+            const len = 35 + (a % 5) * 22;
+            ctx.beginPath();
+            ctx.moveTo(wx, wy);
+            ctx.lineTo(wx + Math.cos(ang) * len, wy + Math.sin(ang) * len + 14);
+            ctx.stroke();
+          }
+        });
+
+        const heroBgEl = document.getElementById("hero-bg");
+        if (heroBgEl && heroBannerUrl) {
+          heroBgEl.style.backgroundImage = `linear-gradient(105deg, rgba(15, 23, 42, 0.90) 0%, rgba(15, 23, 42, 0.72) 55%, rgba(15, 23, 42, 0.58) 100%), url("${heroBannerUrl}")`;
+        }
+
+        // 2. Génération des 6 illustrations haute définition des réalisations
+        const imgPortail = makeCanvasDataUrl(900, 580, (ctx, w, h) => {
+          const sky = ctx.createLinearGradient(0, 0, 0, h * 0.72);
+          sky.addColorStop(0, "#0284c7");
+          sky.addColorStop(1, "#bae6fd");
+          ctx.fillStyle = sky;
+          ctx.fillRect(0, 0, w, h * 0.72);
+
+          // Cour pavée
+          ctx.fillStyle = "#64748b";
+          ctx.fillRect(0, h * 0.72, w, h * 0.28);
+
+          // Mur de clôture gauche et droite
+          ctx.fillStyle = "#e2e8f0";
+          ctx.fillRect(0, 175, 145, 245);
+          ctx.fillRect(755, 175, 145, 245);
+
+          // Piliers béton armé
+          [135, 685].forEach((px) => {
+            ctx.fillStyle = "#f8fafc";
+            ctx.fillRect(px, 120, 80, 300);
+            ctx.strokeStyle = "#cbd5e1";
+            ctx.lineWidth = 2;
+            ctx.strokeRect(px, 120, 80, 300);
+            ctx.fillStyle = "#1e293b";
+            ctx.fillRect(px - 6, 108, 92, 14);
+          });
+
+          // Double battant noir anthracite + tôles découpées laser + volutes dorées
+          [222, 454].forEach((gx) => {
+            ctx.fillStyle = "#18181b";
+            ctx.fillRect(gx, 152, 224, 265);
+            ctx.strokeStyle = "#3f3f46";
+            ctx.lineWidth = 4;
+            ctx.strokeRect(gx, 152, 224, 265);
+
+            // Panneau tôlé découpé laser en partie basse
+            ctx.fillStyle = "#27272a";
+            ctx.fillRect(gx + 14, 292, 196, 112);
+            ctx.strokeStyle = "#f59e0b";
+            ctx.lineWidth = 2;
+            for (let lx = gx + 30; lx < gx + 195; lx += 28) {
+              ctx.beginPath();
+              ctx.moveTo(lx, 304);
+              ctx.lineTo(lx + 14, 348);
+              ctx.lineTo(lx, 392);
+              ctx.stroke();
+            }
+
+            // Barreaux & volutes ferronnerie d'art en partie haute
+            ctx.strokeStyle = "#e4e4e7";
+            ctx.lineWidth = 3;
+            for (let bx = gx + 24; bx < gx + 210; bx += 28) {
+              ctx.beginPath();
+              ctx.moveTo(bx, 162);
+              ctx.lineTo(bx, 286);
+              ctx.stroke();
+            }
+            ctx.strokeStyle = "#fbbf24";
+            ctx.lineWidth = 2.5;
+            for (let vx = gx + 38; vx < gx + 195; vx += 56) {
+              ctx.beginPath();
+              ctx.arc(vx, 222, 16, 0, Math.PI * 2);
+              ctx.stroke();
+            }
+          });
+
+          ctx.fillStyle = "rgba(15, 23, 42, 0.9)";
+          ctx.fillRect(0, h - 48, w, 48);
+          ctx.fillStyle = "#fbbf24";
+          ctx.font = "bold 17px sans-serif";
+          ctx.fillText("PORTAIL MÉTALLIQUE & FERRONNERIE D'ART — COTONOU (FIDJROSSÈ)", 24, h - 18);
+        });
+
+        const imgEscalier = makeCanvasDataUrl(900, 580, (ctx, w, h) => {
+          const wall = ctx.createLinearGradient(0, 0, w, h);
+          wall.addColorStop(0, "#f8fafc");
+          wall.addColorStop(1, "#cbd5e1");
+          ctx.fillStyle = wall;
+          ctx.fillRect(0, 0, w, h);
+
+          ctx.fillStyle = "#94a3b8";
+          ctx.fillRect(0, 465, w, 115);
+
+          // Limon central acier noir
+          ctx.strokeStyle = "#0f172a";
+          ctx.lineWidth = 11;
+          ctx.beginPath();
+          ctx.moveTo(135, 465);
+          for (let i = 0; i < 9; i++) {
+            const sx = 135 + i * 64;
+            const sy = 465 - i * 34;
+            ctx.lineTo(sx + 34, sy);
+            ctx.lineTo(sx + 34, sy - 34);
+          }
+          ctx.stroke();
+
+          // Marches bois massif
+          for (let i = 0; i < 9; i++) {
+            ctx.fillStyle = "#92400e";
+            ctx.fillRect(128 + i * 64, 454 - i * 34, 78, 12);
+            ctx.fillStyle = "#b45309";
+            ctx.fillRect(128 + i * 64, 454 - i * 34, 78, 4);
+          }
+
+          // Poteaux et garde-corps à câbles inox + main courante acier
+          ctx.strokeStyle = "#1e293b";
+          ctx.lineWidth = 4;
+          for (let i = 0; i <= 9; i++) {
+            const px = 148 + i * 64;
+            const py = 454 - i * 34;
+            ctx.beginPath();
+            ctx.moveTo(px, py);
+            ctx.lineTo(px, py - 88);
+            ctx.stroke();
+          }
+
+          // Câbles horizontaux inclinés
+          ctx.strokeStyle = "#64748b";
+          ctx.lineWidth = 2;
+          [24, 46, 68].forEach((offset) => {
+            ctx.beginPath();
+            ctx.moveTo(148, 454 - offset);
+            ctx.lineTo(148 + 9 * 64, 454 - 9 * 34 - offset);
+            ctx.stroke();
+          });
+
+          // Main courante noire
+          ctx.strokeStyle = "#0f172a";
+          ctx.lineWidth = 7;
+          ctx.beginPath();
+          ctx.moveTo(140, 364);
+          ctx.lineTo(148 + 9 * 64 + 14, 454 - 9 * 34 - 90);
+          ctx.stroke();
+
+          ctx.fillStyle = "rgba(15, 23, 42, 0.9)";
+          ctx.fillRect(0, h - 48, w, 48);
+          ctx.fillStyle = "#fbbf24";
+          ctx.font = "bold 17px sans-serif";
+          ctx.fillText("ESCALIER MÉTALLIQUE DESIGN & GARDE-CORPS — ABOMEY-CALAVI (ZOPAH)", 24, h - 18);
+        });
+
+        const imgCharpente = makeCanvasDataUrl(900, 580, (ctx, w, h) => {
+          const sky = ctx.createLinearGradient(0, 0, 0, h * 0.72);
+          sky.addColorStop(0, "#1e3a8a");
+          sky.addColorStop(1, "#93c5fd");
+          ctx.fillStyle = sky;
+          ctx.fillRect(0, 0, w, h * 0.72);
+
+          // Dalle industrielle
+          ctx.fillStyle = "#475569";
+          ctx.fillRect(0, h * 0.72, w, h * 0.28);
+
+          // Poteaux IPN/IPE acier galvanisé
+          const posts = [130, 300, 470, 640, 780];
+          posts.forEach((px, idx) => {
+            const topY = idx <= 2 ? 175 - idx * 34 : 107 + (idx - 2) * 34;
+            ctx.fillStyle = "#cbd5e1";
+            ctx.fillRect(px - 8, topY, 16, 418 - topY);
+            ctx.fillStyle = "#64748b";
+            ctx.fillRect(px - 3, topY, 6, 418 - topY);
+            ctx.fillStyle = "#f59e0b";
+            ctx.fillRect(px - 14, 412, 28, 8);
+          });
+
+          // Fermes en treillis acier & pannes
+          ctx.strokeStyle = "#e2e8f0";
+          ctx.lineWidth = 5;
+          for (let i = 0; i < posts.length - 1; i++) {
+            const x1 = posts[i];
+            const x2 = posts[i + 1];
+            const y1 = i <= 2 ? 185 - i * 34 : 117 + (i - 2) * 34;
+            const y2 = (i + 1) <= 2 ? 185 - (i + 1) * 34 : 117 + ((i + 1) - 2) * 34;
+            ctx.beginPath();
+            ctx.moveTo(x1, y1);
+            ctx.lineTo(x2, y2);
+            ctx.moveTo(x1, y1 + 38);
+            ctx.lineTo(x2, y2 + 38);
+            ctx.moveTo(x1, y1);
+            ctx.lineTo(x2, y2 + 38);
+            ctx.moveTo(x1, y1 + 38);
+            ctx.lineTo(x2, y2);
+            ctx.stroke();
+          }
+
+          // Couverture bac acier supérieure
+          ctx.strokeStyle = "#f59e0b";
+          ctx.lineWidth = 7;
+          ctx.beginPath();
+          ctx.moveTo(105, 180);
+          ctx.lineTo(470, 96);
+          ctx.lineTo(805, 180);
+          ctx.stroke();
+
+          ctx.fillStyle = "rgba(15, 23, 42, 0.9)";
+          ctx.fillRect(0, h - 48, w, 48);
+          ctx.fillStyle = "#fbbf24";
+          ctx.font = "bold 17px sans-serif";
+          ctx.fillText("CHARPENTE MÉTALLIQUE & HANGAR ENTREPÔT — SÈMÈ-PODJI", 24, h - 18);
+        });
+
+        const imgVillaBtp = makeCanvasDataUrl(900, 580, (ctx, w, h) => {
+          const sky = ctx.createLinearGradient(0, 0, 0, h * 0.72);
+          sky.addColorStop(0, "#0369a1");
+          sky.addColorStop(1, "#e0f2fe");
+          ctx.fillStyle = sky;
+          ctx.fillRect(0, 0, w, h * 0.72);
+
+          ctx.fillStyle = "#94a3b8";
+          ctx.fillRect(0, h * 0.72, w, h * 0.28);
+
+          // Corps principal Villa R+1
+          ctx.fillStyle = "#f8fafc";
+          ctx.fillRect(185, 235, 530, 185);
+          ctx.fillStyle = "#f1f5f9";
+          ctx.fillRect(210, 115, 480, 120);
+
+          // Dalles béton armé & acrotère
+          ctx.fillStyle = "#334155";
+          ctx.fillRect(175, 224, 550, 14);
+          ctx.fillRect(198, 104, 504, 14);
+
+          // Terrasse avec garde-corps métallique
+          ctx.strokeStyle = "#0f172a";
+          ctx.lineWidth = 3;
+          ctx.strokeRect(210, 186, 175, 38);
+          for (let gx = 225; gx < 380; gx += 18) {
+            ctx.beginPath();
+            ctx.moveTo(gx, 186);
+            ctx.lineTo(gx, 224);
+            ctx.stroke();
+          }
+
+          // Baies vitrées
+          ctx.fillStyle = "#0f172a";
+          [425, 565].forEach((wx) => {
+            ctx.fillRect(wx, 136, 86, 68);
+          });
+          [235, 395, 555].forEach((wx) => {
+            ctx.fillRect(wx, 262, 92, 85);
+          });
+
+          ctx.fillStyle = "rgba(15, 23, 42, 0.9)";
+          ctx.fillRect(0, h - 48, w, 48);
+          ctx.fillStyle = "#fbbf24";
+          ctx.font = "bold 17px sans-serif";
+          ctx.fillText("CONSTRUCTION VILLA R+1 & MAÇONNERIE — COTONOU (AKPAKPA)", 24, h - 18);
+        });
+
+        const imgTableauElec = makeCanvasDataUrl(900, 580, (ctx, w, h) => {
+          ctx.fillStyle = "#0f172a";
+          ctx.fillRect(0, 0, w, h);
+
+          // Coffret TGBT ouvert
+          ctx.fillStyle = "#e2e8f0";
+          ctx.fillRect(205, 65, 490, 420);
+          ctx.strokeStyle = "#64748b";
+          ctx.lineWidth = 6;
+          ctx.strokeRect(205, 65, 490, 420);
+
+          // Jeu de barres cuivre supérieur
+          ctx.fillStyle = "#d97706";
+          ctx.fillRect(240, 92, 420, 10);
+          ctx.fillStyle = "#2563eb";
+          ctx.fillRect(240, 108, 420, 8);
+
+          // 3 rangées de disjoncteurs modulaires & câblage ordonné
+          for (let r = 0; r < 3; r++) {
+            const ry = 145 + r * 105;
+            ctx.fillStyle = "#94a3b8";
+            ctx.fillRect(240, ry + 24, 420, 8);
+            for (let b = 0; b < 10; b++) {
+              const bx = 252 + b * 40;
+              ctx.fillStyle = b === 0 ? "#dc2626" : "#1e293b";
+              ctx.fillRect(bx, ry, 32, 54);
+              ctx.fillStyle = "#fbbf24";
+              ctx.fillRect(bx + 7, ry + 20, 18, 7);
+
+              // Fils ordonnés
+              ctx.strokeStyle = b % 2 === 0 ? "#dc2626" : "#2563eb";
+              ctx.lineWidth = 2.5;
+              ctx.beginPath();
+              ctx.moveTo(bx + 16, ry + 54);
+              ctx.lineTo(bx + 16, ry + 78);
+              ctx.stroke();
+            }
+          }
+
+          ctx.fillStyle = "rgba(2, 6, 23, 0.94)";
+          ctx.fillRect(0, h - 48, w, 48);
+          ctx.fillStyle = "#fbbf24";
+          ctx.font = "bold 17px sans-serif";
+          ctx.fillText("TABLEAU ÉLECTRIQUE TGBT & CÂBLAGE — PORTO-NOVO (CENTRE)", 24, h - 18);
+        });
+
+        const imgPlans2d3d = makeCanvasDataUrl(900, 580, (ctx, w, h) => {
+          // Fond bleu blueprint technique
+          ctx.fillStyle = "#0c4a6e";
+          ctx.fillRect(0, 0, w, h);
+
+          ctx.strokeStyle = "rgba(186, 230, 253, 0.16)";
+          ctx.lineWidth = 1;
+          for (let x = 0; x <= w; x += 24) {
+            ctx.beginPath();
+            ctx.moveTo(x, 0);
+            ctx.lineTo(x, h);
+            ctx.stroke();
+          }
+          for (let y = 0; y <= h; y += 24) {
+            ctx.beginPath();
+            ctx.moveTo(0, y);
+            ctx.lineTo(w, y);
+            ctx.stroke();
+          }
+
+          // Plan architectural 2D coté à gauche
+          ctx.strokeStyle = "#f8fafc";
+          ctx.lineWidth = 3.5;
+          ctx.strokeRect(95, 95, 320, 315);
+          ctx.beginPath();
+          ctx.moveTo(255, 95);
+          ctx.lineTo(255, 410);
+          ctx.moveTo(95, 250);
+          ctx.lineTo(415, 250);
+          ctx.stroke();
+
+          // Lignes de cotation dorées
+          ctx.strokeStyle = "#fbbf24";
+          ctx.lineWidth = 1.8;
+          ctx.beginPath();
+          ctx.moveTo(95, 75);
+          ctx.lineTo(415, 75);
+          ctx.moveTo(75, 95);
+          ctx.lineTo(75, 410);
+          ctx.stroke();
+
+          // Élévation & coupe technique 3D à droite
+          ctx.strokeStyle = "#f8fafc";
+          ctx.lineWidth = 3;
+          ctx.strokeRect(475, 210, 330, 195);
+          ctx.beginPath();
+          ctx.moveTo(475, 210);
+          ctx.lineTo(640, 115);
+          ctx.lineTo(805, 210);
+          ctx.stroke();
+
+          ctx.strokeStyle = "#38bdf8";
+          ctx.lineWidth = 2;
+          ctx.strokeRect(515, 250, 95, 115);
+          ctx.strokeRect(665, 250, 95, 115);
+
+          ctx.fillStyle = "#e0f2fe";
+          ctx.font = "bold 13px monospace";
+          ctx.fillText("PLAN 2D COTÉ — 16.50m x 14.00m", 102, 65);
+          ctx.fillText("ÉLÉVATION / STRUCTURE & DQE", 480, 98);
+
+          ctx.fillStyle = "rgba(15, 23, 42, 0.92)";
+          ctx.fillRect(0, h - 48, w, 48);
+          ctx.fillStyle = "#fbbf24";
+          ctx.font = "bold 17px sans-serif";
+          ctx.fillText("CONCEPTION PLANS 2D/3D & DOSSIER D'EXÉCUTION — OUIDAH & PARAKOU", 24, h - 18);
+        });
+
+        // 3. Catalogue complet des 6 réalisations
+        portfolioItems = [
+          {
+            id: "portail-fidjrosse",
+            title: "Portail Métallique Moderne & Ferronnerie d'Art",
+            category: "Métallurgie & Ferronnerie",
+            location: "Cotonou (Fidjrossè)",
+            scope: "Fabrication sur mesure & pose",
+            image: imgPortail,
+            summary: "Portail double battant noir anthracite avec motifs de ferronnerie d'art, panneaux tôlés découpés laser et piliers béton.",
+            description: "Conception, fabrication en atelier et pose sur site à Cotonou (Fidjrossè) d'un portail métallique double battant associant tôles découpées laser, barreaux en acier plein, volutes de ferronnerie d'art et traitement antirouille marin.",
+            points: [
+              "Acier profilé haute résistance & ferronnerie d'art",
+              "Panneaux tôlés découpés laser motif géométrique",
+              "Double couche primaire antirouille + finition anthracite",
+              "Serrurerie renforcée & pré-équipement motorisation"
+            ],
+            presetDomain: "Métallurgie & Ferronnerie",
+            presetType: "Portail métallique & ferronnerie d'art",
+            presetDesc: "Demande similaire au Portail Métallique Moderne & Ferronnerie d'Art (Cotonou - Fidjrossè)."
+          },
+          {
+            id: "escalier-zopah",
+            title: "Escalier Métallique Design & Garde-Corps",
+            category: "Métallurgie & Ferronnerie",
+            location: "Abomey-Calavi (Zopah)",
+            scope: "Étude, fabrication & installation",
+            image: imgEscalier,
+            summary: "Escalier quart-tournant en acier noir avec marches en bois massif et garde-corps à câbles et barreaux.",
+            description: "Réalisation à Abomey-Calavi (Zopah) d'un escalier métallique moderne combinant limon acier thermolaqué noir, marches en bois dur verni et garde-corps sécurisé avec main courante continue.",
+            points: [
+              "Limon acier découpé et soudé avec précision",
+              "Marches en bois massif antidérapantes",
+              "Garde-corps rigide à câbles et poteaux acier",
+              "Finitions soignées adaptées aux intérieurs modernes"
+            ],
+            presetDomain: "Métallurgie & Ferronnerie",
+            presetType: "Escalier métallique & garde-corps",
+            presetDesc: "Demande similaire à l'Escalier Métallique Design & Garde-Corps (Abomey-Calavi - Zopah)."
+          },
+          {
+            id: "charpente-seme",
+            title: "Charpente Métallique & Hangar Entrepôt",
+            category: "Métallurgie & Ferronnerie",
+            location: "Sèmè-Podji (Zone Industrielle)",
+            scope: "Calcul, assemblage & levage",
+            image: imgCharpente,
+            summary: "Grande charpente métallique en treillis IPN/IPE, fermes en acier galvanisé et couverture bac acier.",
+            description: "Exécution à Sèmè-Podji (Zone Industrielle) d'une charpente métallique de grande portée sur poteaux IPN/IPE avec fermes en treillis assemblées par boulonnage haute résistance et toiture bac acier.",
+            points: [
+              "Poteaux & fermes en profilés IPN / IPE",
+              "Platines d'ancrage et boulonnerie haute résistance",
+              "Traitement anticorrosion industriel",
+              "Couverture bac acier étanche grande portée"
+            ],
+            presetDomain: "Métallurgie & Ferronnerie",
+            presetType: "Charpente métallique & hangar entrepôt",
+            presetDesc: "Demande similaire à la Charpente Métallique & Hangar Entrepôt (Sèmè-Podji)."
+          },
+          {
+            id: "villa-akpakpa",
+            title: "Construction Villa R+1 & Maçonnerie Générale",
+            category: "BTP & Maçonnerie",
+            location: "Cotonou (Akpakpa)",
+            scope: "Gros œuvre, dalles & finitions",
+            image: imgVillaBtp,
+            summary: "Villa moderne R+1 en béton armé et maçonnerie avec terrasse haute et garde-corps métalliques intégrés.",
+            description: "Réalisation complète des travaux de gros œuvre et maçonnerie générale d'une villa R+1 à Cotonou (Akpakpa) : fondations, élévation des murs, dalle béton armé, enduits et pose des garde-corps.",
+            points: [
+              "Fondations & structure poteaux-poutres béton armé",
+              "Maçonnerie soignée & dalle pleine R+1",
+              "Enduits intérieurs/extérieurs & étanchéité terrasse",
+              "Coordination avec les lots métallurgie & électricité"
+            ],
+            presetDomain: "BTP & Maçonnerie",
+            presetType: "Construction Villa R+1 & Maçonnerie",
+            presetDesc: "Demande similaire à la Construction Villa R+1 & Maçonnerie Générale (Cotonou - Akpakpa)."
+          },
+          {
+            id: "tgbt-portonovo",
+            title: "Tableau Électrique TGBT & Câblage Bâtiment",
+            category: "Électricité Bâtiment",
+            location: "Porto-Novo (Centre)",
+            scope: "Distribution, TGBT & mise à la terre",
+            image: imgTableauElec,
+            summary: "Armoire électrique équipée de disjoncteurs modulaires, jeu de barres cuivre et câblage repéré.",
+            description: "Installation électrique complète d'un bâtiment à Porto-Novo (Centre) incluant le tirage des lignes, l'assemblage de l'armoire TGBT avec jeu de barres cuivre, protections différentielles et réseau de mise à la terre.",
+            points: [
+              "Câblage complet encastré et sous gaines",
+              "Armoire TGBT avec disjoncteurs & différentiels",
+              "Repérage clair des circuits et équilibrage des phases",
+              "Prise de terre contrôlée & essais de mise sous tension"
+            ],
+            presetDomain: "Électricité Bâtiment",
+            presetType: "Tableau TGBT & câblage bâtiment",
+            presetDesc: "Demande similaire au Tableau Électrique TGBT & Câblage Bâtiment (Porto-Novo)."
+          },
+          {
+            id: "plans-ouidah-parakou",
+            title: "Conception Plans 2D/3D & Dossier d'Exécution",
+            category: "Réalisation de Plans",
+            location: "Ouidah & Parakou",
+            scope: "Architecture, structure, électricité & DQE",
+            image: imgPlans2d3d,
+            summary: "Plans architecturaux 2D/3D cotés, coupes techniques, plans de ferraillage, schémas électriques et DQE.",
+            description: "Production de dossiers techniques complets pour chantiers à Ouidah et Parakou : plans d'architecture 2D/3D, plans d'exécution béton armé et charpente métallique, schémas électriques et devis quantitatifs.",
+            points: [
+              "Plans architecturaux 2D cotés & vues 3D",
+              "Plans d'exécution béton armé & structure métal",
+              "Schémas électriques unifilaires & implantation",
+              "Devis quantitatif et estimatif (DQE) détaillé"
+            ],
+            presetDomain: "Réalisation de Plans",
+            presetType: "Plans 2D/3D & dossier d'exécution",
+            presetDesc: "Demande similaire à la Conception Plans 2D/3D & Dossier d'Exécution (Ouidah & Parakou)."
+          }
+        ];
+      } catch (err) {
+        // Repli sécurisé garantissant l'affichage des 6 réalisations
+        portfolioItems = [];
+      }
+
+      const projectsGridEl = document.getElementById("projects-grid");
+      const filterButtons = Array.from(document.querySelectorAll(".project-filter-btn"));
+      const modalEl = document.getElementById("portfolio-modal");
+      const modalImgEl = document.getElementById("modal-project-img");
+      const modalBadgeEl = document.getElementById("modal-project-badge");
+      const modalLocEl = document.getElementById("modal-project-location");
+      const modalScopeEl = document.getElementById("modal-project-scope");
+      const modalTitleEl = document.getElementById("modal-project-title");
+      const modalDescEl = document.getElementById("modal-project-desc");
+      const modalPointsEl = document.getElementById("modal-project-points");
+      const modalSimilarBtn = document.getElementById("modal-similar-btn");
+      const modalCloseTop = document.getElementById("modal-close-top");
+      const modalCloseBottom = document.getElementById("modal-close-bottom");
+
+      function renderProjects(filterCategory) {
+        if (!projectsGridEl) return;
+        const filtered =
+          !filterCategory || filterCategory === "Tout voir"
+            ? portfolioItems
+            : portfolioItems.filter((item) => item.category === filterCategory);
+
+        projectsGridEl.innerHTML = "";
+
+        filtered.forEach((item) => {
+          const card = document.createElement("article");
+          card.className =
+            "bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md hover:border-amber-400 transition-all flex flex-col justify-between";
+
+          const media = document.createElement("div");
+          media.className = "relative bg-slate-900 cursor-pointer overflow-hidden";
+          media.addEventListener("click", () => openModal(item.id));
+
+          const img = document.createElement("img");
+          img.src = item.image;
+          img.alt = `${item.title} — ${item.location}`;
+          img.className = "w-full h-52 object-cover block hover:scale-[1.02] transition-transform duration-300";
+
+          const badge = document.createElement("span");
+          badge.className =
+            "absolute top-3 left-3 px-3 py-1 rounded-full bg-slate-950/85 text-amber-400 text-xs font-bold border border-slate-700/80";
+          badge.textContent = item.category;
+
+          media.appendChild(img);
+          media.appendChild(badge);
+
+          const body = document.createElement("div");
+          body.className = "p-5 flex-1 flex flex-col justify-between space-y-4";
+
+          const textWrap = document.createElement("div");
+          textWrap.className = "space-y-2";
+
+          const loc = document.createElement("div");
+          loc.className = "text-xs font-semibold text-amber-700";
+          loc.textContent = `${item.location} • Bénin`;
+
+          const h3 = document.createElement("h3");
+          h3.className = "font-display font-bold text-lg text-slate-900 leading-snug";
+          h3.textContent = item.title;
+
+          const p = document.createElement("p");
+          p.className = "text-slate-600 text-sm leading-relaxed";
+          p.textContent = item.summary;
+
+          textWrap.appendChild(loc);
+          textWrap.appendChild(h3);
+          textWrap.appendChild(p);
+
+          const actions = document.createElement("div");
+          actions.className = "pt-3 border-t border-slate-100 flex items-center justify-between gap-2";
+
+          const detailsBtn = document.createElement("button");
+          detailsBtn.type = "button";
+          detailsBtn.className = "text-xs sm:text-sm font-bold text-slate-900 hover:text-amber-700 transition-colors";
+          detailsBtn.textContent = "Détails techniques";
+          detailsBtn.addEventListener("click", () => openModal(item.id));
+
+          const simBtn = document.createElement("button");
+          simBtn.type = "button";
+          simBtn.className =
+            "px-3.5 py-2 rounded-xl bg-amber-400/20 hover:bg-amber-400 text-slate-950 font-bold text-xs transition-colors";
+          simBtn.textContent = "Commander un projet similaire";
+          simBtn.addEventListener("click", () => {
+            applyQuotePreset(item.presetDomain, item.presetType, item.presetDesc);
+            scrollToSection("devis");
+          });
+
+          actions.appendChild(detailsBtn);
+          actions.appendChild(simBtn);
+
+          body.appendChild(textWrap);
+          body.appendChild(actions);
+
+          card.appendChild(media);
+          card.appendChild(body);
+          projectsGridEl.appendChild(card);
+        });
+      }
+
+      // Affichage immédiat de toutes les réalisations
+      renderProjects("Tout voir");
+
+      // Gestion des boutons filtres
+      filterButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const cat = btn.getAttribute("data-filter") || "Tout voir";
+          filterButtons.forEach((b) => {
+            const isSelected = b === btn;
+            b.className = isSelected
+              ? "project-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-900 text-white shadow-sm transition-all"
+              : "project-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-amber-400 transition-all";
+          });
+          renderProjects(cat);
+        });
+      });
+
+      /* =========================================================================
+       * BLOC 2 : MODALE, MENU MOBILE, FAQ & FORMULAIRE DE DEVIS
+       * ========================================================================= */
+      function openModal(projectId) {
+        const item = portfolioItems.find((p) => p.id === projectId);
+        if (!item || !modalEl) return;
+        activeProjectInModal = item;
+
+        if (modalImgEl) {
+          modalImgEl.src = item.image;
+          modalImgEl.alt = `${item.title} — ${item.location}`;
+        }
+        if (modalBadgeEl) modalBadgeEl.textContent = item.category;
+        if (modalLocEl) modalLocEl.textContent = `${item.location}, Bénin`;
+        if (modalScopeEl) modalScopeEl.textContent = item.scope;
+        if (modalTitleEl) modalTitleEl.textContent = item.title;
+        if (modalDescEl) modalDescEl.textContent = item.description;
+
+        if (modalPointsEl) {
+          modalPointsEl.innerHTML = "";
+          item.points.forEach((pt) => {
+            const li = document.createElement("li");
+            li.className = "flex items-start gap-2";
+            li.innerHTML = `<span class="text-amber-600 font-bold">✓</span><span>${pt}</span>`;
+            modalPointsEl.appendChild(li);
+          });
+        }
+
+        modalEl.classList.remove("hidden");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeModal() {
+        if (!modalEl) return;
+        modalEl.classList.add("hidden");
+        document.body.style.overflow = "";
+        activeProjectInModal = null;
+      }
+
+      if (modalCloseTop) modalCloseTop.addEventListener("click", closeModal);
+      if (modalCloseBottom) modalCloseBottom.addEventListener("click", closeModal);
+      if (modalEl) {
+        modalEl.addEventListener("click", (e) => {
+          if (e.target === modalEl) closeModal();
+        });
+      }
+      if (modalSimilarBtn) {
+        modalSimilarBtn.addEventListener("click", () => {
+          if (!activeProjectInModal) return;
+          const { presetDomain, presetType, presetDesc } = activeProjectInModal;
+          closeModal();
+          applyQuotePreset(presetDomain, presetType, presetDesc);
+          scrollToSection("devis");
+        });
+      }
+
+      function scrollToSection(id) {
+        const el = document.getElementById(id);
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+
+      function applyQuotePreset(domainValue, projectTypeValue, descriptionValue) {
+        const formEl = document.getElementById("devis-form");
+        const recapBoxEl = document.getElementById("devis-recap-box");
+        const domainSelectEl = document.getElementById("devis-domaine");
+        const typeInputEl = document.getElementById("devis-type-projet");
+        const descTextareaEl = document.getElementById("devis-description");
+
+        if (recapBoxEl && formEl && !recapBoxEl.classList.contains("hidden")) {
+          recapBoxEl.classList.add("hidden");
+          formEl.classList.remove("hidden");
+        }
+
+        if (domainSelectEl && domainValue) {
+          const found = Array.from(domainSelectEl.options).find((o) => o.value === domainValue);
+          if (found) domainSelectEl.value = domainValue;
+        }
+        if (typeInputEl && projectTypeValue) {
+          typeInputEl.value = projectTypeValue;
+        }
+        if (descTextareaEl && descriptionValue) {
+          const existing = descTextareaEl.value.trim();
+          if (!existing) {
+            descTextareaEl.value = descriptionValue;
+          } else if (!existing.includes(descriptionValue)) {
+            descTextareaEl.value = `${existing}\n${descriptionValue}`;
+          }
+        }
+      }
+
+      window.prefillQuoteFromDomain = function (domainValue, projectTypeValue, descriptionValue) {
+        applyQuotePreset(domainValue, projectTypeValue, descriptionValue);
+        scrollToSection("devis");
+      };
+
+      // Menu mobile
+      const mobileBtn = document.getElementById("mobile-menu-btn");
+      const mobileDrawer = document.getElementById("mobile-nav-drawer");
+      const menuOpenIcon = document.getElementById("menu-open-icon");
+      const menuCloseIcon = document.getElementById("menu-close-icon");
+
+      function setMobileMenuOpen(open) {
+        if (!mobileDrawer || !mobileBtn) return;
+        mobileDrawer.classList.toggle("hidden", !open);
+        mobileBtn.setAttribute("aria-expanded", open ? "true" : "false");
+        if (menuOpenIcon) menuOpenIcon.classList.toggle("hidden", open);
+        if (menuCloseIcon) menuCloseIcon.classList.toggle("hidden", !open);
+      }
+
+      if (mobileBtn) {
+        mobileBtn.addEventListener("click", () => {
+          const isOpen = mobileDrawer && !mobileDrawer.classList.contains("hidden");
+          setMobileMenuOpen(!isOpen);
+        });
+      }
+
+      document.querySelectorAll(".mobile-link").forEach((link) => {
+        link.addEventListener("click", () => setMobileMenuOpen(false));
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeModal();
+          setMobileMenuOpen(false);
+        }
+      });
+
+      // FAQ Accordéon
+      document.querySelectorAll(".faq-trigger").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const item = btn.closest(".faq-item");
+          if (!item) return;
+          const isOpen = item.getAttribute("data-open") === "true";
+          item.setAttribute("data-open", isOpen ? "false" : "true");
+          btn.setAttribute("aria-expanded", isOpen ? "false" : "true");
+        });
+      });
+
+      // Formulaire de devis (2 boutons uniquement)
+      const devisFormEl = document.getElementById("devis-form");
+      const validationMsgEl = document.getElementById("devis-validation-msg");
+      const recapBoxEl = document.getElementById("devis-recap-box");
+      const recapTextEl = document.getElementById("devis-recap-text");
+      const recapEmailLinkEl = document.getElementById("devis-recap-email-link");
+      const recapWhatsappLinkEl = document.getElementById("devis-recap-whatsapp-link");
+      const copyDirectBtnEl = document.getElementById("devis-copy-direct-btn");
+      const directCopyStatusEl = document.getElementById("devis-direct-copy-status");
+      const editBtnEl = document.getElementById("devis-edit-btn");
+
+      function readFormValues() {
+        return {
+          nom: (document.getElementById("devis-nom")?.value || "").trim(),
+          telephone: (document.getElementById("devis-telephone")?.value || "").trim(),
+          ville: (document.getElementById("devis-ville")?.value || "").trim(),
+          domaine: document.getElementById("devis-domaine")?.value || "Métallurgie & Ferronnerie",
+          typeProjet: (document.getElementById("devis-type-projet")?.value || "").trim(),
+          budgetSurface: (document.getElementById("devis-budget-surface")?.value || "").trim(),
+          delai: document.getElementById("devis-delai")?.value || "À discuter",
+          description: (document.getElementById("devis-description")?.value || "").trim()
+        };
+      }
+
+      function validateFormValues(vals) {
+        const valid = Boolean(vals.nom && vals.telephone && vals.ville && vals.description);
+        if (validationMsgEl) {
+          validationMsgEl.classList.toggle("hidden", valid);
+        }
+        return valid;
+      }
+
+      function buildSummaryText(vals) {
+        return [
+          "DEMANDE DE DEVIS — GÉNIE MÉTAL PLUS (BÉNIN)",
+          `Nom complet : ${vals.nom}`,
+          `Téléphone / WhatsApp : ${vals.telephone}`,
+          `Ville / Quartier (Bénin) : ${vals.ville}`,
+          `Domaine d'intervention : ${vals.domaine}`,
+          `Type de projet : ${vals.typeProjet || "Non précisé"}`,
+          `Surface / Budget estimatif : ${vals.budgetSurface || "À évaluer sur devis"}`,
+          `Délai souhaité : ${vals.delai}`,
+          `Description du besoin : ${vals.description}`
+        ].join("\n");
+      }
+
+      function copyToClipboard(text, statusEl) {
+        if (!text) return;
+        try {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+          if (statusEl) statusEl.classList.remove("hidden");
+        } catch (err) {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(() => {
+              if (statusEl) statusEl.classList.remove("hidden");
+            });
+          }
+        }
+      }
+
+      if (devisFormEl) {
+        devisFormEl.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const vals = readFormValues();
+          if (!validateFormValues(vals)) return;
+
+          const message = buildSummaryText(vals);
+          if (recapTextEl) recapTextEl.textContent = message;
+          if (recapEmailLinkEl) {
+            const subject = `Demande de devis (${vals.domaine}) — ${vals.nom}`;
+            recapEmailLinkEl.href = `mailto:geniemetalplus@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
+          }
+          if (recapWhatsappLinkEl) {
+            recapWhatsappLinkEl.href = `https://wa.me/2290163508582?text=${encodeURIComponent(message)}`;
+          }
+          if (directCopyStatusEl) directCopyStatusEl.classList.add("hidden");
+
+          if (recapBoxEl) {
+            recapBoxEl.classList.remove("hidden");
+            devisFormEl.classList.add("hidden");
+            recapBoxEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          }
+        });
+      }
+
+      if (copyDirectBtnEl) {
+        copyDirectBtnEl.addEventListener("click", () => {
+          const vals = readFormValues();
+          if (!validateFormValues(vals)) return;
+          copyToClipboard(buildSummaryText(vals), directCopyStatusEl);
+        });
+      }
+
+      if (editBtnEl) {
+        editBtnEl.addEventListener("click", () => {
+          if (recapBoxEl) recapBoxEl.classList.add("hidden");
+          if (devisFormEl) devisFormEl.classList.remove("hidden");
+        });
+      }
+
+      const yearSpan = document.getElementById("copyright-year");
+      if (yearSpan) yearSpan.textContent = String(new Date().getFullYear());
+    })();
+  </script>
+</body>
+</html>

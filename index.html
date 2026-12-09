@@ -2168,35 +2168,38 @@ async function uploadMediaToSupabaseOrFallback(file, urlInput, fallbackType = 'p
     let activeBlogFilter = 'all';
 
     function navigateTo(pageId) {
-      if (pageId !== 'gerant' && currentSession) {
-        forceLogoutOnLeave();
-      }
-      activePage = pageId;
-      document.querySelectorAll('.page-view').forEach(view => view.classList.remove('active'));
-      const targetView = document.getElementById('page-' + pageId);
-      if (targetView) targetView.classList.add('active');
+  if (pageId !== 'gerant' && currentSession) {
+    forceLogoutOnLeave();
+  }
+  if (pageId !== 'gerant') {
+    sessionStorage.setItem('gmp_current_page', pageId);
+  }
+  activePage = pageId;
+  document.querySelectorAll('.page-view').forEach(view => view.classList.remove('active'));
+  const targetView = document.getElementById('page-' + pageId);
+  if (targetView) targetView.classList.add('active');
 
-      document.querySelectorAll('.nav-item').forEach(btn => {
-        if (btn.getAttribute('data-nav') === pageId) btn.classList.add('active-nav');
-        else btn.classList.remove('active-nav');
-      });
+  document.querySelectorAll('.nav-item').forEach(btn => {
+    if (btn.getAttribute('data-nav') === pageId) btn.classList.add('active-nav');
+    else btn.classList.remove('active-nav');
+  });
 
-      const mobileMenu = document.getElementById('mobileMenu');
-      if (mobileMenu) mobileMenu.classList.add('hidden');
+  const mobileMenu = document.getElementById('mobileMenu');
+  if (mobileMenu) mobileMenu.classList.add('hidden');
 
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 
-      if (pageId === 'catalogue') {
-        renderSubdomainTabs();
-        renderCatalogGrid();
-      } else if (pageId === 'realisations') {
-        renderPortfolio(activeBlogFilter);
-      } else if (pageId === 'gerant') {
-        updateAuthUI();
-        populateManagerSubdomains();
-        renderManagerRecentList();
-      }
-    }
+  if (pageId === 'catalogue') {
+    renderSubdomainTabs();
+    renderCatalogGrid();
+  } else if (pageId === 'realisations') {
+    renderPortfolio(activeBlogFilter);
+  } else if (pageId === 'gerant') {
+    updateAuthUI();
+    populateManagerSubdomains();
+    renderManagerRecentList();
+  }
+}
 
     // Rendu Fil d'Actualité / Mini-Blog Réalisations
     const portfolioGrid = document.getElementById('portfolioGrid');
@@ -2827,20 +2830,26 @@ async function uploadMediaToSupabaseOrFallback(file, urlInput, fallbackType = 'p
 
     // Initialisation
         document.addEventListener('DOMContentLoaded', async () => {
-      //const heroSection = document.getElementById('heroBannerSection');
-      //if (heroSection) {
-        //heroSection.style.backgroundImage = `url('${generateHeroBannerDataURL()}')`;
-      //}
-      renderPortfolio('all');
-      updateCatalogBadges();
-      renderSubdomainTabs();
-      renderCatalogGrid();
-      populateManagerSubdomains();
-      renderManagerRecentList();
-      document.getElementById('currentYear').textContent = new Date().getFullYear();
-      await initSupabaseAuth();
-      syncFromSupabase();
-    });
+  //const heroSection = document.getElementById('heroBannerSection');
+  //if (heroSection) {
+    //heroSection.style.backgroundImage = `url('${generateHeroBannerDataURL()}')`;
+  //}
+  renderPortfolio('all');
+  updateCatalogBadges();
+  renderSubdomainTabs();
+  renderCatalogGrid();
+  populateManagerSubdomains();
+  renderManagerRecentList();
+  document.getElementById('currentYear').textContent = new Date().getFullYear();
+  await initSupabaseAuth();
+
+  const savedPage = sessionStorage.getItem('gmp_current_page');
+  if (savedPage && savedPage !== 'gerant') {
+    navigateTo(savedPage);
+  }
+
+  syncFromSupabase();
+});
 
   </script>
   <a

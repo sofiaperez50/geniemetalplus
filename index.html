@@ -602,21 +602,22 @@
     <div id="page-realisations" class="page-view">
       <section class="py-14 lg:py-20 bg-slate-100">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="bg-white rounded-3xl p-7 sm:p-10 border border-slate-200 shadow-sm mb-8">
+          <div class="bg-slate-900 rounded-3xl p-7 sm:p-10 border border-slate-200 shadow-sm mb-8">
             <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
               <div>
-                <span class="text-amber-600 font-bold text-xs uppercase tracking-widest">Fil d'Actualité &amp; Journal de Chantiers</span>
-                <h1 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 mt-1.5">
-                  Actualités &amp; Réalisations au Bénin
+                <span class="text-amber-400 font-bold text-xs uppercase tracking-widest">Fil d'Actualité & Journal de Chantiers</span>
+                <h1 class="font-display text-3xl sm:text-4xl font-extrabold text-white mt-1.5">
+                  Actualités & Réalisations au Bénin
                 </h1>
-                <p class="mt-2 text-slate-600 text-sm sm:text-base max-w-2xl">
+                <p class="mt-2 text-white text-sm sm:text-base max-w-2xl">
                   Suivez nos derniers chantiers livrés, poses d'ouvrages métalliques, travaux BTP, installations électriques et études de plans à Cotonou et dans tout le Bénin.
                 </p>
               </div>
             </div>
 
+            <!-- Filtres Fil d'actualité -->
             <div class="mt-6 pt-5 border-t border-slate-100 flex flex-wrap gap-2" id="filterButtons">
-              <button type="button" data-filter="all" class="filter-btn active bg-slate-900 text-white px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition">Tout le fil</button>
+              <button type="button" data-filter="all" class="filter-btn active bg-slate-100 text-slate-700 px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition">Tout le fil</button>
               <button type="button" data-filter="metallurgie" class="filter-btn bg-slate-100 text-slate-700 hover:bg-slate-200 px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition">Métallurgie</button>
               <button type="button" data-filter="btp" class="filter-btn bg-slate-100 text-slate-700 hover:bg-slate-200 px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition">BTP</button>
               <button type="button" data-filter="electricite" class="filter-btn bg-slate-100 text-slate-700 hover:bg-slate-200 px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition">Électricité</button>
@@ -624,6 +625,7 @@
             </div>
           </div>
 
+          <!-- Fil d'actualité style Mini-Blog -->
           <div id="portfolioGrid" class="space-y-8"></div>
 
           <div class="mt-12 text-center">
@@ -2340,17 +2342,26 @@
       `).join('');
     }
 
+    const activeInit = document.querySelector('#filterButtons .filter-btn.active');
+if (activeInit) {
+  activeInit.classList.remove('bg-slate-100', 'text-slate-700', 'hover:bg-slate-200');
+  activeInit.classList.add('bg-amber-400', 'hover:bg-amber-500', 'text-black');
+}
+
+
     filterButtons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        filterButtons.forEach(b => {
-          b.classList.remove('bg-slate-900', 'text-white', 'active');
-          b.classList.add('bg-slate-100', 'text-slate-700');
-        });
-        btn.classList.add('bg-slate-900', 'text-white', 'active');
-        btn.classList.remove('bg-slate-100', 'text-slate-700');
-        renderPortfolio(btn.dataset.filter);
-      });
+  btn.addEventListener('click', () => {
+    filterButtons.forEach(b => {
+      b.classList.remove('bg-amber-400', 'hover:bg-amber-500', 'text-black', 'active');
+      b.classList.add('bg-slate-100', 'text-slate-700', 'hover:bg-slate-200');
     });
+
+    btn.classList.remove('bg-slate-100', 'text-slate-700', 'hover:bg-slate-200');
+    btn.classList.add('bg-amber-400', 'hover:bg-amber-500', 'text-black', 'active');
+
+    renderPortfolio(btn.dataset.filter);
+  });
+});
 
     // Rendu Catalogue Métallurgie
     function updateCatalogBadges() {

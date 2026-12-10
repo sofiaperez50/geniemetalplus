@@ -174,8 +174,9 @@
             </button>
             <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all duration-150 absolute left-0 top-full pt-2 w-72 z-50">
               <div class="bg-white rounded-2xl shadow-xl border border-slate-200 p-2 space-y-1">
-                <button type="button" data-nav="catalogue" onclick="navigateTo('catalogue')" class="nav-item w-full text-left px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-amber-50 hover:text-amber-700 transition block">
-                  Métallurgie &amp; Ferronnerie
+                <button type="button" data-nav="catalogue" onclick="navigateTo('catalogue')" class="nav-item w-full text-left px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-amber-50 hover:text-amber-700 transition flex items-center justify-between">
+                  <span>Métallurgie &amp; Ferronnerie</span>
+                  <span id="navCatalogBadge" class="bg-amber-100 text-amber-800 text-xs font-bold px-2 py-0.5 rounded-full">24</span>
                 </button>
                 <button type="button" data-nav="catalogue-btp" onclick="navigateTo('catalogue-btp')" class="nav-item w-full text-left px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-amber-50 hover:text-amber-700 transition block">
                   BTP &amp; Maçonnerie Générale
@@ -250,7 +251,6 @@
     <!-- PAGE 1 : ACCUEIL                                          -->
     <!-- ========================================================= -->
     <div id="page-accueil" class="page-view active">
-      <!-- HERO BANNER -->
       <section id="heroBannerSection" class="hero-banner-bg relative text-white overflow-hidden">
         <div class="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-900/75 to-slate-900/55"></div>
         <div class="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-transparent to-slate-950/40"></div>
@@ -265,7 +265,6 @@
               Basée à <strong class="text-white">Cotonou</strong>, <strong class="text-amber-300">Génie Métal Plus</strong> conçoit, fabrique et installe vos ouvrages métalliques sur mesure (portails, escaliers, charpentes, châteaux d'eau), réalise vos chantiers de construction BTP, vos installations électriques et vos plans architecturaux partout au Bénin.
             </p>
 
-            <!-- Boutons d'action -->
             <div class="mt-9 flex flex-wrap items-center gap-4">
               <button type="button" onclick="navigateTo('devis')" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-7 py-4 rounded-xl shadow-lg shadow-amber-500/25 transition text-sm sm:text-base">
                 Demander un devis gratuit
@@ -278,7 +277,6 @@
               </button>
             </div>
 
-            <!-- Chiffres clés -->
             <div class="mt-12 pt-8 border-t border-white/20 grid grid-cols-2 sm:grid-cols-4 gap-6">
               <div class="bg-slate-950/55 backdrop-blur-sm px-4 py-3 rounded-xl border border-white/10">
                 <p class="font-display text-2xl sm:text-3xl font-extrabold text-amber-400">4</p>
@@ -301,7 +299,6 @@
         </div>
       </section>
 
-      <!-- APERÇU RAPIDE DES 4 PÔLES + ACCÈS AU CATALOGUE -->
       <section class="py-16 bg-white border-b border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
@@ -345,7 +342,6 @@
             </div>
           </div>
 
-          <!-- Bannière incitative Catalogue Métallurgie -->
           <div class="mt-12 bg-slate-900 rounded-3xl p-8 sm:p-10 text-white flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 border border-slate-800">
             <div>
               <span class="bg-amber-500/20 text-amber-300 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">Catalogue Spécialisé</span>
@@ -361,7 +357,6 @@
         </div>
       </section>
 
-      <!-- PROCESSUS EN 5 ÉTAPES -->
       <section class="py-16 lg:py-20 bg-slate-50 text-slate-900">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center max-w-3xl mx-auto">
@@ -418,7 +413,6 @@
         </div>
       </section>
 
-      <!-- FAQ INTERACTIVE -->
       <section class="py-16 lg:py-20 bg-white">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
@@ -621,7 +615,6 @@
               </div>
             </div>
 
-            <!-- Filtres Fil d'actualité -->
             <div class="mt-6 pt-5 border-t border-slate-100 flex flex-wrap gap-2" id="filterButtons">
               <button type="button" data-filter="all" class="filter-btn active bg-slate-900 text-white px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition">Tout le fil</button>
               <button type="button" data-filter="metallurgie" class="filter-btn bg-slate-100 text-slate-700 hover:bg-slate-200 px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition">Métallurgie</button>
@@ -631,7 +624,6 @@
             </div>
           </div>
 
-          <!-- Fil d'actualité style Mini-Blog -->
           <div id="portfolioGrid" class="space-y-8"></div>
 
           <div class="mt-12 text-center">
@@ -651,7 +643,6 @@
       <section class="py-12 lg:py-16 bg-slate-100 min-h-screen">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-          <!-- En-tête du Catalogue Métallurgie -->
           <div class="bg-slate-900 text-white rounded-3xl p-7 sm:p-10 shadow-xl border border-slate-800 relative overflow-hidden">
             <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
               <div>
@@ -667,7 +658,6 @@
               </div>
             </div>
 
-            <!-- Barre de recherche & statistiques -->
             <div class="relative z-10 mt-7 pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
               <div class="relative flex-1 max-w-xl">
                 <svg class="w-5 h-5 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -684,7 +674,6 @@
             </div>
           </div>
 
-          <!-- Onglets des 7 Sous-Domaines Métallurgie -->
           <div class="mt-7">
             <div class="flex items-center justify-between mb-2.5">
               <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Filtrer par sous-domaine métallurgique :</span>
@@ -693,10 +682,8 @@
             <div id="subdomainTabs" class="flex flex-wrap gap-2"></div>
           </div>
 
-          <!-- Grille des photos du Catalogue -->
           <div id="catalogGrid" class="mt-7 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"></div>
 
-          <!-- État vide si aucun résultat -->
           <div id="catalogEmptyState" class="hidden mt-10 bg-white border border-slate-200 rounded-2xl p-10 text-center">
             <p class="font-display text-lg font-bold text-slate-900">Aucun modèle trouvé pour cette recherche</p>
             <p class="text-sm text-slate-500 mt-1">Essayez un autre mot-clé ou réinitialisez les filtres de sous-domaine.</p>
@@ -705,7 +692,6 @@
             </button>
           </div>
 
-          <!-- Pagination haute performance -->
           <div id="catalogPagination" class="mt-10 flex flex-wrap items-center justify-between gap-4 bg-white border border-slate-200 rounded-2xl px-5 py-4 shadow-sm">
             <div class="text-xs sm:text-sm text-slate-600">
               Page <strong id="currentPageNum" class="text-slate-900">1</strong> sur <strong id="totalPagesNum" class="text-slate-900">1</strong>
@@ -875,20 +861,31 @@
               </div>
             </div>
 
-            <!-- Deux formulaires côte à côte : Catalogue Métallurgie & Mini-Blog Réalisations -->
+            <!-- Deux formulaires côte à côte : Catalogues (Sélecteur) & Mini-Blog Réalisations -->
             <div class="grid lg:grid-cols-2 gap-8 items-start">
 
-              <!-- FORMULAIRE 1 : AJOUTER AU CATALOGUE MÉTALLURGIE -->
+              <!-- FORMULAIRE 1 : AJOUTER DANS LE CATALOGUE SÉLECTIONNÉ -->
               <div class="bg-white rounded-3xl p-7 sm:p-8 border border-slate-200 shadow-sm">
                 <div class="flex items-center justify-between gap-2 mb-5">
                   <div>
-                    <span class="text-amber-600 font-bold text-xs uppercase tracking-wider">Page Catalogue Métallurgie</span>
-                    <h2 class="font-display text-xl sm:text-2xl font-extrabold text-slate-900 mt-0.5">Ajouter un modèle métallurgique</h2>
+                    <span class="text-amber-600 font-bold text-xs uppercase tracking-wider">Gestion des 4 Catalogues</span>
+                    <h2 class="font-display text-xl sm:text-2xl font-extrabold text-slate-900 mt-0.5">Ajouter un modèle / une offre</h2>
                   </div>
-                  <span class="text-xs font-bold bg-amber-100 text-amber-800 px-3 py-1 rounded-full">Catalogue</span>
+                  <span id="mgrTargetBadge" class="text-xs font-bold bg-amber-100 text-amber-800 px-3 py-1 rounded-full">Métallurgie</span>
                 </div>
 
                 <form id="managerCatalogForm" class="space-y-4">
+                  <!-- Sélecteur de Catalogue -->
+                  <div>
+                    <label for="mgrTargetCatalog" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Catalogue cible *</label>
+                    <select id="mgrTargetCatalog" required class="w-full rounded-xl border border-amber-400 bg-amber-50/40 px-3.5 py-2.5 text-sm font-bold text-slate-900 focus:border-amber-500 outline-none">
+                      <option value="metallurgie">Métallurgie &amp; Ferronnerie (catalogue_metallurgie)</option>
+                      <option value="btp">BTP &amp; Maçonnerie Générale (catalogue_btp)</option>
+                      <option value="electricite">Électricité Bâtiment (catalogue_electricite)</option>
+                      <option value="plans">Réalisation de Plans (catalogue_plans)</option>
+                    </select>
+                  </div>
+
                   <div class="grid sm:grid-cols-2 gap-4">
                     <div>
                       <label for="mgrCatSubdomain" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Sous-domaine *</label>
@@ -896,23 +893,23 @@
                     </div>
                     <div>
                       <label for="mgrCatRef" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Référence (optionnel)</label>
-                      <input id="mgrCatRef" type="text" placeholder="Ex: GMP-025" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-amber-500 outline-none" />
+                      <input id="mgrCatRef" type="text" placeholder="Ex: GMP-025 ou BTP-010" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-amber-500 outline-none" />
                     </div>
                   </div>
 
                   <div>
-                    <label for="mgrCatTitle" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Titre du modèle *</label>
+                    <label for="mgrCatTitle" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Titre du modèle / de l'offre *</label>
                     <input id="mgrCatTitle" type="text" required placeholder="Ex: Portail Coulissant Moderne Acier & Bois" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-amber-500 outline-none" />
                   </div>
 
                   <div>
                     <label for="mgrCatLocation" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Atelier / Zone d'intervention</label>
-                    <input id="mgrCatLocation" type="text" placeholder="Ex: Atelier Cotonou • Pose tout le Bénin" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-amber-500 outline-none" />
+                    <input id="mgrCatLocation" type="text" placeholder="Ex: Cotonou • Intervention tout le Bénin" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-amber-500 outline-none" />
                   </div>
 
                   <div>
                     <label for="mgrCatDescription" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Description détaillée *</label>
-                    <textarea id="mgrCatDescription" rows="3" required placeholder="Décrivez le modèle, les finitions, la résistance et les options disponibles..." class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-amber-500 outline-none"></textarea>
+                    <textarea id="mgrCatDescription" rows="3" required placeholder="Décrivez le modèle ou la prestation, les finitions et les options disponibles..." class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:border-amber-500 outline-none"></textarea>
                   </div>
 
                   <div>
@@ -932,7 +929,7 @@
                   </div>
 
                   <button type="submit" id="mgrCatSubmitBtn" class="w-full bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold py-3.5 px-5 rounded-xl shadow transition text-sm">
-                    Publier dans le Catalogue Métallurgie
+                    Publier dans le Catalogue sélectionné
                   </button>
                   <p id="mgrCatFeedback" class="hidden text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl p-3"></p>
                 </form>
@@ -1026,7 +1023,6 @@
     <!-- PAGE 6 : COMMENT ÇA MARCHE & FAQ                          -->
     <!-- ========================================================= -->
     <div id="page-processus" class="page-view">
-      <!-- PROCESSUS EN 5 ÉTAPES -->
       <section class="py-16 lg:py-20 bg-slate-900 text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center max-w-3xl mx-auto">
@@ -1083,7 +1079,6 @@
         </div>
       </section>
 
-      <!-- FAQ INTERACTIVE -->
       <section class="py-16 lg:py-20 bg-white">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center">
@@ -1142,7 +1137,6 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="grid lg:grid-cols-12 gap-10 items-start">
 
-            <!-- Colonne Coordonnées -->
             <div class="lg:col-span-5 bg-slate-900 text-white rounded-3xl p-8 sm:p-10 shadow-xl">
               <span class="text-amber-400 font-bold text-xs uppercase tracking-widest">Contact &amp; Devis</span>
               <h1 class="font-display text-2xl sm:text-3xl font-extrabold mt-2">
@@ -1186,7 +1180,6 @@
               </div>
             </div>
 
-            <!-- Colonne Formulaire de Devis -->
             <div class="lg:col-span-7 bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-slate-200">
               <h2 class="font-display text-2xl font-extrabold text-slate-900">Formulaire de Demande de Devis</h2>
               <p class="text-sm text-slate-500 mt-1">Tous les champs marqués d'un * sont obligatoires.</p>
@@ -1241,7 +1234,6 @@
                   <textarea id="projectDetails" name="projectDetails" rows="4" required placeholder="Décrivez votre ouvrage (type de portail, modèle du catalogue choisi, escalier, charpente, construction, installation électrique, plans souhaités...)" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 outline-none"></textarea>
                 </div>
 
-                <!-- Les deux boutons en bas du formulaire -->
                 <div class="pt-2 flex flex-col sm:flex-row gap-3">
                   <button type="submit" class="flex-1 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold py-3.5 px-6 rounded-xl shadow-md transition text-sm sm:text-base">
                     Générer &amp; Envoyer le devis
@@ -1252,7 +1244,6 @@
                 </div>
               </form>
 
-              <!-- Récapitulatif généré avec Envoi par E-mail et Envoi par WhatsApp -->
               <div id="quoteResultBox" class="hidden mt-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-200">
                 <div class="flex items-center justify-between gap-2">
                   <span class="text-emerald-800 font-display font-bold text-sm">✓ Votre récapitulatif de devis est prêt !</span>
@@ -1333,35 +1324,29 @@
           <li>E-mail : <a class="text-slate-200">geniemetalplus@gmail.com</a></li>
         </ul>
         <div>
+          <div class="mt-4 flex items-center gap-2.5">
+            <a href="https://www.facebook.com/1237871592742925/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook"
+               class="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-300 hover:text-amber-400 hover:border-amber-400/50 transition">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M13.5 9H16V6h-2.5C11.57 6 10 7.57 10 9.5V12H8v3h2v7h3v-7h2.2l.8-3H13v-2.5c0-.28.22-.5.5-.5z"/>
+              </svg>
+            </a>
 
-  <!-- Réseaux sociaux -->
-  <div class="mt-4 flex items-center gap-2.5">
-    <!-- Facebook -->
-    <a href="https://www.facebook.com/1237871592742925/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook"
-       class="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-300 hover:text-amber-400 hover:border-amber-400/50 transition">
-      <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M13.5 9H16V6h-2.5C11.57 6 10 7.57 10 9.5V12H8v3h2v7h3v-7h2.2l.8-3H13v-2.5c0-.28.22-.5.5-.5z"/>
-      </svg>
-    </a>
+            <a href="https://www.tiktok.com/@genie.metal1" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok"
+               class="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-300 hover:text-amber-400 hover:border-amber-400/50 transition">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05A6.34 6.34 0 003.15 15.3a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V8.73a8.28 8.28 0 004.76 1.5V6.79a4.84 4.84 0 01-1-.1z"/>
+              </svg>
+            </a>
 
-    <!-- TikTok -->
-    <a href="https://www.tiktok.com/@genie.metal1" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok"
-       class="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-300 hover:text-amber-400 hover:border-amber-400/50 transition">
-      <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05A6.34 6.34 0 003.15 15.3a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V8.73a8.28 8.28 0 004.76 1.5V6.79a4.84 4.84 0 01-1-.1z"/>
-      </svg>
-    </a>
-
-    <!-- Instagram -->
-    <a href="https://www.instagram.com/geniemetalplus/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"
-       class="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-300 hover:text-amber-400 hover:border-amber-400/50 transition">
-      <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 01-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 017.8 2zm-.2 2A3.6 3.6 0 004 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 003.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 011.25 1.25A1.25 1.25 0 0117.25 8 1.25 1.25 0 0116 6.75a1.25 1.25 0 011.25-1.25zM12 7a5 5 0 015 5 5 5 0 01-5 5 5 5 0 01-5-5 5 5 0 015-5zm0 2a3 3 0 00-3 3 3 3 0 003 3 3 3 0 003-3 3 3 0 00-3-3z"/>
-      </svg>
-    </a>
-  </div>
-</div>
-
+            <a href="https://www.instagram.com/geniemetalplus/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"
+               class="w-9 h-9 rounded-lg bg-slate-900 border border-slate-800 flex items-center justify-center text-slate-300 hover:text-amber-400 hover:border-amber-400/50 transition">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 01-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 017.8 2zm-.2 2A3.6 3.6 0 004 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 003.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 011.25 1.25A1.25 1.25 0 0117.25 8 1.25 1.25 0 0116 6.75a1.25 1.25 0 011.25-1.25zM12 7a5 5 0 015 5 5 5 0 01-5 5 5 5 0 01-5-5 5 5 0 015-5zm0 2a3 3 0 00-3 3 3 3 0 003 3 3 3 0 003-3 3 3 0 00-3-3z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -1411,10 +1396,10 @@
     </div>
   </div>
 
-  <!-- SCRIPT APPLICATION MULTIPAGE + SUPABASE + CATALOGUES + MINI-BLOG RÉALISATIONS -->
+  <!-- SCRIPT APPLICATION MULTIPAGE + SUPABASE + 4 CATALOGUES + MINI-BLOG RÉALISATIONS -->
   <script>
     // =========================================================================
-    // CONFIGURATION SUPABASE (Remplacez par vos propres clés du projet Supabase)
+    // CONFIGURATION SUPABASE
     // =========================================================================
     const SUPABASE_URL = 'https://ifcbcjbqxsunesmydjxc.supabase.co';
     const SUPABASE_ANON_KEY = 'sb_publishable_y7Y7QyYddg9k_Ai0Co29ig_8ZJXyS3D';
@@ -1453,27 +1438,16 @@
       if (supabaseClient) {
         try {
           await supabaseClient.auth.signOut({ scope: 'local' });
-        } catch (_err) {
-          // Ignore les erreurs lors de la fermeture de la page
-        }
+        } catch (_err) {}
       }
       isLeavingPage = false;
     }
 
     document.addEventListener('visibilitychange', () => {
-      if (document.hidden) {
-        forceLogoutOnLeave();
-      }
+      if (document.hidden) forceLogoutOnLeave();
     });
-
-    window.addEventListener('pagehide', () => {
-      forceLogoutOnLeave();
-    });
-
-    window.addEventListener('beforeunload', () => {
-      forceLogoutOnLeave();
-    });
-
+    window.addEventListener('pagehide', () => forceLogoutOnLeave());
+    window.addEventListener('beforeunload', () => forceLogoutOnLeave());
     window.addEventListener('pageshow', (event) => {
       if (event.persisted) {
         currentSession = null;
@@ -1542,13 +1516,13 @@
 
       currentSession = data.session;
       updateAuthUI();
+      populateManagerSubdomains();
+      renderManagerRecentList();
       e.target.reset();
     });
 
     document.getElementById('logoutBtn').addEventListener('click', async () => {
-      if (supabaseClient) {
-        await supabaseClient.auth.signOut();
-      }
+      if (supabaseClient) await supabaseClient.auth.signOut();
       currentSession = null;
       updateAuthUI();
     });
@@ -1769,7 +1743,7 @@
       }
     ];
 
-    // CATALOGUE 1 : MÉTALLURGIE & FERRONNERIE
+    // Sous-domaines et données par défaut des 4 catalogues
     const METALLURGIE_SUBDOMAINS = [
       { id: 'all', label: 'Tous les modèles' },
       { id: 'portails', label: 'Portails & Portes' },
@@ -1808,7 +1782,6 @@
       { id: 'GMP-024', subdomain: 'chateaux', title: "Château d'Eau Communautaire & Ferme Agricole", location: 'Tout le Bénin', description: "Ouvrage hydraulique métallique adapté aux exploitations agricoles, élevages et collectivités.", image: ARTWORK_CACHE.chateau_0, specs: ['Calcul structure aux vents', 'Peinture époxy intérieure', 'Trou d’homme & vanne vidange', 'Livraison et montage sur site'] }
     ];
 
-    // CATALOGUE 2 : BTP & MAÇONNERIE GÉNÉRALE
     const BTP_SUBDOMAINS = [
       { id: 'all', label: 'Toutes les prestations' },
       { id: 'gros-oeuvre', label: 'Gros Œuvre & Villas' },
@@ -1824,7 +1797,6 @@
       { id: 'BTP-005', subdomain: 'renovation', title: 'Rénovation Complète & Réhabilitation Bâtiment', location: 'Cotonou & Tout le Bénin', description: "Remise à neuf de logements, bureaux et locaux commerciaux : enduits, reprises de fissures, carrelage et peinture.", image: ARTWORK_CACHE.btp_0, specs: ['Diagnostic préalable sur site', 'Reprise maçonnerie & enduits', 'Carrelage & finitions propres', 'Intervention par phases possible'] }
     ];
 
-    // CATALOGUE 3 : ÉLECTRICITÉ BÂTIMENT
     const ELEC_SUBDOMAINS = [
       { id: 'all', label: 'Toutes les prestations' },
       { id: 'installation', label: 'Câblage & Tableaux TGBT' },
@@ -1839,7 +1811,6 @@
       { id: 'ELC-004', subdomain: 'automatisme', title: 'Motorisation de Portail Coulissant / Battant & Visiophone', location: 'Cotonou & Tout le Bénin', description: "Installation de moteurs de portail avec télécommandes, photocellules de sécurité et interphone/visiophone.", image: ARTWORK_CACHE.electricite_0, specs: ['Ouverture télécommandée', 'Capteurs anti-écrasement', 'Déverrouillage manuel secours', 'Réglage & essais complets'] }
     ];
 
-    // CATALOGUE 4 : RÉALISATION DE PLANS
     const PLANS_SUBDOMAINS = [
       { id: 'all', label: 'Tous les dossiers' },
       { id: 'architecture', label: 'Plans 2D & Vues 3D' },
@@ -1853,7 +1824,58 @@
       { id: 'PLN-003', subdomain: 'devis-dqe', title: 'Devis Quantitatif & Estimatif (DQE) Complet', location: 'Tout le Bénin', description: "Estimation détaillée des quantités de matériaux (fer, ciment, acier, câbles, peinture) pour maîtriser votre budget.", image: ARTWORK_CACHE.plans_0, specs: ['Quantités poste par poste', 'Base de chiffrage claire', 'Aide à la planification financière', 'Livraison rapide sous 24h–48h'] }
     ];
 
-    const STORAGE_KEY_CATALOG = 'gmp_custom_metallurgie_catalog_v2';
+    // Configuration centralisée des 4 tables catalogues reliées à Supabase
+    const CATALOG_CONFIGS = {
+      metallurgie: {
+        key: 'metallurgie',
+        label: 'Métallurgie & Ferronnerie',
+        shortBadge: 'Métallurgie',
+        table: 'catalogue_metallurgie',
+        prefix: 'GMP',
+        fallbackType: 'portail',
+        quoteService: 'Métallurgie & Ferronnerie',
+        subdomains: METALLURGIE_SUBDOMAINS,
+        defaults: DEFAULT_CATALOG_ITEMS,
+        storageKey: 'gmp_custom_metallurgie_catalog_v2'
+      },
+      btp: {
+        key: 'btp',
+        label: 'BTP & Maçonnerie Générale',
+        shortBadge: 'BTP',
+        table: 'catalogue_btp',
+        prefix: 'BTP',
+        fallbackType: 'btp',
+        quoteService: 'BTP & Maçonnerie Générale',
+        subdomains: BTP_SUBDOMAINS,
+        defaults: BTP_CATALOG_ITEMS,
+        storageKey: 'gmp_custom_btp_catalog_v1'
+      },
+      electricite: {
+        key: 'electricite',
+        label: 'Électricité Bâtiment',
+        shortBadge: 'Électricité',
+        table: 'catalogue_electricite',
+        prefix: 'ELC',
+        fallbackType: 'electricite',
+        quoteService: 'Électricité Bâtiment',
+        subdomains: ELEC_SUBDOMAINS,
+        defaults: ELEC_CATALOG_ITEMS,
+        storageKey: 'gmp_custom_electricite_catalog_v1'
+      },
+      plans: {
+        key: 'plans',
+        label: 'Réalisation de Plans',
+        shortBadge: 'Plans',
+        table: 'catalogue_plans',
+        prefix: 'PLN',
+        fallbackType: 'plans',
+        quoteService: 'Réalisation de Plans & Études',
+        subdomains: PLANS_SUBDOMAINS,
+        defaults: PLANS_CATALOG_ITEMS,
+        storageKey: 'gmp_custom_plans_catalog_v1'
+      }
+    };
+
     const STORAGE_KEY_BLOG = 'gmp_custom_realisations_blog_v1';
 
     function loadStorageArray(key) {
@@ -1876,53 +1898,93 @@
       }
     }
 
-    let customCatalogItems = loadStorageArray(STORAGE_KEY_CATALOG);
+    let customCatalogs = {
+      metallurgie: loadStorageArray(CATALOG_CONFIGS.metallurgie.storageKey),
+      btp: loadStorageArray(CATALOG_CONFIGS.btp.storageKey),
+      electricite: loadStorageArray(CATALOG_CONFIGS.electricite.storageKey),
+      plans: loadStorageArray(CATALOG_CONFIGS.plans.storageKey)
+    };
+
+    let dbCatalogRows = {
+      metallurgie: null,
+      btp: null,
+      electricite: null,
+      plans: null
+    };
+
     let customBlogPosts = loadStorageArray(STORAGE_KEY_BLOG);
 
+    function getCatalogItems(catalogKey) {
+      const cfg = CATALOG_CONFIGS[catalogKey];
+      if (!cfg) return [];
+      if (Array.isArray(dbCatalogRows[catalogKey]) && dbCatalogRows[catalogKey].length > 0) {
+        return dbCatalogRows[catalogKey];
+      }
+      return [...customCatalogs[catalogKey], ...cfg.defaults];
+    }
+
     function getAllCatalogItems() {
-      return [...customCatalogItems, ...DEFAULT_CATALOG_ITEMS];
+      return getCatalogItems('metallurgie');
     }
 
     function getAllBlogPosts() {
       return [...customBlogPosts, ...DEFAULT_BLOG_POSTS];
     }
 
-    // Chargement depuis Supabase si configuré
+    async function syncSingleCatalogFromSupabase(catalogKey) {
+      const cfg = CATALOG_CONFIGS[catalogKey];
+      if (!cfg || !isSupabaseConfigured || !supabaseClient) return;
+
+      const { data, error } = await supabaseClient
+        .from(cfg.table)
+        .select('*')
+        .order('created_at', { ascending: false });
+
+      if (!error && Array.isArray(data) && data.length > 0) {
+        dbCatalogRows[catalogKey] = data.map(r => ({
+          id: r.id,
+          subdomain: r.subdomain,
+          title: r.title,
+          location: r.location || 'Cotonou • Tout le Bénin',
+          description: r.description || '',
+          image: r.image,
+          specs: Array.isArray(r.specs) ? r.specs : [],
+          fromSupabase: true
+        }));
+      }
+    }
+
+    async function syncAllCatalogsFromSupabase() {
+      if (!isSupabaseConfigured || !supabaseClient) return;
+      await Promise.all([
+        syncSingleCatalogFromSupabase('metallurgie'),
+        syncSingleCatalogFromSupabase('btp'),
+        syncSingleCatalogFromSupabase('electricite'),
+        syncSingleCatalogFromSupabase('plans')
+      ]);
+
+      updateCatalogBadges();
+      renderSubdomainTabs();
+      renderCatalogGrid();
+      renderSecondaryCatalog('btp');
+      renderSecondaryCatalog('electricite');
+      renderSecondaryCatalog('plans');
+    }
+
     async function syncFromSupabase() {
       const badge = document.getElementById('supabaseStatusBadge');
       if (!isSupabaseConfigured || !supabaseClient) {
-        if (badge) {
-          badge.textContent = 'Mode local actif (renseignez SUPABASE_URL & SUPABASE_ANON_KEY dans le script pour activer Supabase)';
-        }
+        if (badge) badge.textContent = 'Mode local actif';
         return;
       }
 
       if (badge) {
         badge.className = 'px-4 py-2.5 rounded-xl bg-emerald-500/20 border border-emerald-400/50 text-emerald-200 text-xs font-semibold shrink-0';
-        badge.textContent = '✓ Connecté à Supabase (Catalogue & Fil Réalisations)';
+        badge.textContent = '✓ Connecté à Supabase (4 Catalogues & Fil Réalisations)';
       }
 
       try {
-        const { data: catRows, error: catErr } = await supabaseClient
-          .from('catalogue_metallurgie')
-          .select('*')
-          .order('created_at', { ascending: false });
-
-        if (!catErr && Array.isArray(catRows) && catRows.length > 0) {
-          customCatalogItems = catRows.map(r => ({
-            id: r.id,
-            subdomain: r.subdomain,
-            title: r.title,
-            location: r.location || 'Atelier Cotonou • Bénin',
-            description: r.description || '',
-            image: r.image,
-            specs: Array.isArray(r.specs) ? r.specs : [],
-            fromSupabase: true
-          }));
-          updateCatalogBadges();
-          renderSubdomainTabs();
-          renderCatalogGrid();
-        }
+        await syncAllCatalogsFromSupabase();
 
         const { data: blogRows, error: blogErr } = await supabaseClient
           .from('realisations_blog')
@@ -2027,12 +2089,11 @@
     const CATALOG_ITEMS_PER_PAGE = 12;
     let activeBlogFilter = 'all';
 
-    let activeBtpSub = 'all';
-    let btpSearchQuery = '';
-    let activeElecSub = 'all';
-    let elecSearchQuery = '';
-    let activePlansSub = 'all';
-    let plansSearchQuery = '';
+    let secondaryState = {
+      btp: { sub: 'all', query: '' },
+      electricite: { sub: 'all', query: '' },
+      plans: { sub: 'all', query: '' }
+    };
 
     const CATALOG_PAGE_IDS = ['catalogue', 'catalogue-btp', 'catalogue-electricite', 'catalogue-plans'];
 
@@ -2068,7 +2129,7 @@
       } else if (pageId === 'catalogue-btp') {
         renderSecondaryCatalog('btp');
       } else if (pageId === 'catalogue-electricite') {
-        renderSecondaryCatalog('elec');
+        renderSecondaryCatalog('electricite');
       } else if (pageId === 'catalogue-plans') {
         renderSecondaryCatalog('plans');
       } else if (pageId === 'realisations') {
@@ -2080,64 +2141,32 @@
       }
     }
 
-    // Rendu des catalogues secondaires (BTP, Électricité, Plans)
-    function getSecondaryConfig(kind) {
+    function getSecondaryDomIds(kind) {
       if (kind === 'btp') {
-        return {
-          subs: BTP_SUBDOMAINS,
-          items: BTP_CATALOG_ITEMS,
-          activeSub: activeBtpSub,
-          setSub: (v) => { activeBtpSub = v; },
-          query: btpSearchQuery,
-          tabsId: 'btpTabs',
-          gridId: 'btpGrid',
-          countId: 'btpVisibleCount',
-          serviceQuote: 'BTP & Maçonnerie Générale',
-          badgeLabel: 'BTP & Maçonnerie'
-        };
+        return { tabsId: 'btpTabs', gridId: 'btpGrid', countId: 'btpVisibleCount' };
       }
-      if (kind === 'elec') {
-        return {
-          subs: ELEC_SUBDOMAINS,
-          items: ELEC_CATALOG_ITEMS,
-          activeSub: activeElecSub,
-          setSub: (v) => { activeElecSub = v; },
-          query: elecSearchQuery,
-          tabsId: 'elecTabs',
-          gridId: 'elecGrid',
-          countId: 'elecVisibleCount',
-          serviceQuote: 'Électricité Bâtiment',
-          badgeLabel: 'Électricité Bâtiment'
-        };
+      if (kind === 'electricite') {
+        return { tabsId: 'elecTabs', gridId: 'elecGrid', countId: 'elecVisibleCount' };
       }
-      return {
-        subs: PLANS_SUBDOMAINS,
-        items: PLANS_CATALOG_ITEMS,
-        activeSub: activePlansSub,
-        setSub: (v) => { activePlansSub = v; },
-        query: plansSearchQuery,
-        tabsId: 'plansTabs',
-        gridId: 'plansGrid',
-        countId: 'plansVisibleCount',
-        serviceQuote: 'Réalisation de Plans & Études',
-        badgeLabel: 'Réalisation de Plans'
-      };
+      return { tabsId: 'plansTabs', gridId: 'plansGrid', countId: 'plansVisibleCount' };
     }
 
     function selectSecondarySubdomain(kind, subId) {
-      const cfg = getSecondaryConfig(kind);
-      cfg.setSub(subId);
+      if (!secondaryState[kind]) return;
+      secondaryState[kind].sub = subId;
       renderSecondaryCatalog(kind);
     }
 
     function openSecondaryModal(kind, itemId) {
-      const cfg = getSecondaryConfig(kind);
-      const item = cfg.items.find(i => i.id === itemId);
+      const cfg = CATALOG_CONFIGS[kind];
+      if (!cfg) return;
+      const items = getCatalogItems(kind);
+      const item = items.find(i => i.id === itemId);
       if (!item) return;
-      const subObj = cfg.subs.find(s => s.id === item.subdomain);
-      const subLabel = subObj ? subObj.label : cfg.badgeLabel;
+      const subObj = cfg.subdomains.find(s => s.id === item.subdomain);
+      const subLabel = subObj ? subObj.label : cfg.label;
 
-      currentModalProject = { title: `${item.title} (${item.id})`, categoryLabel: cfg.serviceQuote };
+      currentModalProject = { title: `${item.title} (${item.id})`, categoryLabel: cfg.quoteService };
       document.getElementById('modalMediaContainer').innerHTML = renderMediaElement(item.image, item.title);
       document.getElementById('modalCategory').textContent = subLabel;
       const refBadge = document.getElementById('modalRefBadge');
@@ -2145,7 +2174,7 @@
       refBadge.classList.remove('hidden');
 
       document.getElementById('modalLocation').textContent = item.location || 'Cotonou • Tout le Bénin';
-      document.getElementById('modalDuration').textContent = cfg.badgeLabel;
+      document.getElementById('modalDuration').textContent = cfg.label;
       document.getElementById('modalTitle').textContent = item.title;
       document.getElementById('modalDescription').textContent = item.description;
       document.getElementById('modalSpecs').innerHTML = (item.specs || []).map(s => `<li class="flex items-center gap-2"><span class="text-amber-500 font-bold">•</span> ${s}</li>`).join('');
@@ -2155,22 +2184,29 @@
     }
 
     function orderSecondaryItem(kind, itemId) {
-      const cfg = getSecondaryConfig(kind);
-      const item = cfg.items.find(i => i.id === itemId);
+      const cfg = CATALOG_CONFIGS[kind];
+      if (!cfg) return;
+      const item = getCatalogItems(kind).find(i => i.id === itemId);
       if (!item) return;
-      requestSimilarProject(`${item.title} [Réf: ${item.id} - ${cfg.badgeLabel}]`, cfg.serviceQuote);
+      requestSimilarProject(`${item.title} [Réf: ${item.id} - ${cfg.label}]`, cfg.quoteService);
     }
 
     function renderSecondaryCatalog(kind) {
-      const cfg = getSecondaryConfig(kind);
-      const tabsEl = document.getElementById(cfg.tabsId);
-      const gridEl = document.getElementById(cfg.gridId);
-      const countEl = document.getElementById(cfg.countId);
+      const cfg = CATALOG_CONFIGS[kind];
+      const state = secondaryState[kind];
+      const dom = getSecondaryDomIds(kind);
+      if (!cfg || !state) return;
+
+      const tabsEl = document.getElementById(dom.tabsId);
+      const gridEl = document.getElementById(dom.gridId);
+      const countEl = document.getElementById(dom.countId);
       if (!tabsEl || !gridEl) return;
 
-      tabsEl.innerHTML = cfg.subs.map(sub => {
-        const count = sub.id === 'all' ? cfg.items.length : cfg.items.filter(i => i.subdomain === sub.id).length;
-        const isActive = cfg.activeSub === sub.id;
+      const items = getCatalogItems(kind);
+
+      tabsEl.innerHTML = cfg.subdomains.map(sub => {
+        const count = sub.id === 'all' ? items.length : items.filter(i => i.subdomain === sub.id).length;
+        const isActive = state.sub === sub.id;
         return `
           <button type="button" onclick="selectSecondarySubdomain('${kind}', '${sub.id}')"
             class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center gap-2 border ${
@@ -2186,15 +2222,15 @@
         `;
       }).join('');
 
-      const q = (cfg.query || '').toLowerCase();
-      const filtered = cfg.items.filter(item => {
-        const matchSub = cfg.activeSub === 'all' || item.subdomain === cfg.activeSub;
+      const q = (state.query || '').toLowerCase();
+      const filtered = items.filter(item => {
+        const matchSub = state.sub === 'all' || item.subdomain === state.sub;
         if (!matchSub) return false;
         if (!q) return true;
         return (
           item.title.toLowerCase().includes(q) ||
           item.id.toLowerCase().includes(q) ||
-          item.description.toLowerCase().includes(q)
+          (item.description && item.description.toLowerCase().includes(q))
         );
       });
 
@@ -2206,8 +2242,8 @@
       }
 
       gridEl.innerHTML = filtered.map(item => {
-        const subObj = cfg.subs.find(s => s.id === item.subdomain);
-        const subLabel = subObj ? subObj.label : cfg.badgeLabel;
+        const subObj = cfg.subdomains.find(s => s.id === item.subdomain);
+        const subLabel = subObj ? subObj.label : cfg.label;
         return `
           <article class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm card-hover flex flex-col justify-between">
             <div>
@@ -2224,7 +2260,7 @@
                 <h3 class="font-display text-sm sm:text-base font-extrabold text-slate-900 leading-snug line-clamp-2">
                   ${item.title}
                 </h3>
-                <p class="text-xs text-slate-600 mt-1.5 line-clamp-2">${item.description}</p>
+                <p class="text-xs text-slate-600 mt-1.5 line-clamp-2">${item.description || ''}</p>
                 <p class="text-[11px] text-slate-400 mt-1.5">${item.location || 'Cotonou • Tout le Bénin'}</p>
               </div>
             </div>
@@ -2312,7 +2348,7 @@
 
     // Rendu Catalogue Métallurgie
     function updateCatalogBadges() {
-      const total = getAllCatalogItems().length;
+      const total = getCatalogItems('metallurgie').length;
       const navBadge = document.getElementById('navCatalogBadge');
       const mobBadge = document.getElementById('mobileCatalogBadge');
       if (navBadge) navBadge.textContent = total;
@@ -2327,7 +2363,7 @@
     function renderSubdomainTabs() {
       const container = document.getElementById('subdomainTabs');
       if (!container) return;
-      const allItems = getAllCatalogItems();
+      const allItems = getCatalogItems('metallurgie');
 
       container.innerHTML = METALLURGIE_SUBDOMAINS.map(sub => {
         const count = sub.id === 'all'
@@ -2372,7 +2408,7 @@
     }
 
     function getFilteredCatalogItems() {
-      const allItems = getAllCatalogItems();
+      const allItems = getCatalogItems('metallurgie');
       return allItems.filter(item => {
         const matchSub = activeSubdomain === 'all' || item.subdomain === activeSubdomain;
         if (!matchSub) return false;
@@ -2498,7 +2534,7 @@
     const btpSearchInput = document.getElementById('btpSearchInput');
     if (btpSearchInput) {
       btpSearchInput.addEventListener('input', (e) => {
-        btpSearchQuery = e.target.value.trim();
+        secondaryState.btp.query = e.target.value.trim();
         renderSecondaryCatalog('btp');
       });
     }
@@ -2506,15 +2542,15 @@
     const elecSearchInput = document.getElementById('elecSearchInput');
     if (elecSearchInput) {
       elecSearchInput.addEventListener('input', (e) => {
-        elecSearchQuery = e.target.value.trim();
-        renderSecondaryCatalog('elec');
+        secondaryState.electricite.query = e.target.value.trim();
+        renderSecondaryCatalog('electricite');
       });
     }
 
     const plansSearchInput = document.getElementById('plansSearchInput');
     if (plansSearchInput) {
       plansSearchInput.addEventListener('input', (e) => {
-        plansSearchQuery = e.target.value.trim();
+        secondaryState.plans.query = e.target.value.trim();
         renderSecondaryCatalog('plans');
       });
     }
@@ -2543,7 +2579,7 @@
     }
 
     function openCatalogItemModal(itemId) {
-      const item = getAllCatalogItems().find(p => p.id === itemId);
+      const item = getCatalogItems('metallurgie').find(p => p.id === itemId);
       if (!item) return;
       const subLabel = getSubdomainLabel(item.subdomain);
       currentModalProject = { title: `${item.title} (${item.id})`, categoryLabel: 'Métallurgie & Ferronnerie' };
@@ -2566,7 +2602,7 @@
     }
 
     function orderCatalogModel(itemId) {
-      const item = getAllCatalogItems().find(p => p.id === itemId);
+      const item = getCatalogItems('metallurgie').find(p => p.id === itemId);
       if (!item) return;
       requestSimilarProject(`${item.title} [Réf: ${item.id} - ${getSubdomainLabel(item.subdomain)}]`, 'Métallurgie & Ferronnerie');
     }
@@ -2590,15 +2626,32 @@
     });
 
     // =========================================================================
-    // LOGIQUE ESPACE GÉRANT (CATALOGUE MÉTALLURGIE + MINI-BLOG RÉALISATIONS)
+    // LOGIQUE ESPACE GÉRANT (SÉLECTEUR DE CATALOGUE + SUPABASE + MINI-BLOG)
     // =========================================================================
+    function getSelectedManagerCatalogKey() {
+      const sel = document.getElementById('mgrTargetCatalog');
+      return sel && CATALOG_CONFIGS[sel.value] ? sel.value : 'metallurgie';
+    }
+
     function populateManagerSubdomains() {
+      const catalogKey = getSelectedManagerCatalogKey();
+      const cfg = CATALOG_CONFIGS[catalogKey];
       const sel = document.getElementById('mgrCatSubdomain');
-      if (!sel) return;
-      sel.innerHTML = METALLURGIE_SUBDOMAINS
+      const badge = document.getElementById('mgrTargetBadge');
+      if (badge && cfg) badge.textContent = cfg.shortBadge;
+      if (!sel || !cfg) return;
+
+      sel.innerHTML = cfg.subdomains
         .filter(s => s.id !== 'all')
         .map(s => `<option value="${s.id}">${s.label}</option>`)
         .join('');
+    }
+
+    const mgrTargetCatalogEl = document.getElementById('mgrTargetCatalog');
+    if (mgrTargetCatalogEl) {
+      mgrTargetCatalogEl.addEventListener('change', () => {
+        populateManagerSubdomains();
+      });
     }
 
     function parseSpecsLines(raw) {
@@ -2615,17 +2668,20 @@
       btn.disabled = true;
       btn.textContent = 'Enregistrement en cours...';
 
+      const catalogKey = getSelectedManagerCatalogKey();
+      const cfg = CATALOG_CONFIGS[catalogKey];
       const subdomain = document.getElementById('mgrCatSubdomain').value;
       const customRef = document.getElementById('mgrCatRef').value.trim();
-      const id = customRef || ('GMP-' + String(getAllCatalogItems().length + 1).padStart(3, '0'));
+      const currentCount = getCatalogItems(catalogKey).length;
+      const id = customRef || `${cfg.prefix}-${String(currentCount + 1).padStart(3, '0')}`;
       const title = document.getElementById('mgrCatTitle').value.trim();
-      const location = document.getElementById('mgrCatLocation').value.trim() || 'Atelier Cotonou • Bénin';
+      const location = document.getElementById('mgrCatLocation').value.trim() || 'Cotonou • Tout le Bénin';
       const description = document.getElementById('mgrCatDescription').value.trim();
       const specs = parseSpecsLines(document.getElementById('mgrCatSpecs').value);
       const file = document.getElementById('mgrCatFile').files[0];
       const urlInput = document.getElementById('mgrCatUrl').value.trim();
 
-      const image = await uploadMediaToSupabaseOrFallback(file, urlInput, 'portail');
+      const image = await uploadMediaToSupabaseOrFallback(file, urlInput, cfg.fallbackType);
 
       const newItem = {
         id,
@@ -2638,7 +2694,7 @@
       };
 
       if (isSupabaseConfigured && supabaseClient) {
-        const { error } = await supabaseClient.from('catalogue_metallurgie').insert({
+        const { error } = await supabaseClient.from(cfg.table).insert({
           id: newItem.id,
           subdomain: newItem.subdomain,
           title: newItem.title,
@@ -2648,22 +2704,34 @@
           specs: newItem.specs
         });
         if (error) {
-          alert('Erreur Supabase Catalogue : ' + error.message);
+          alert(`Erreur Supabase (${cfg.table}) : ` + error.message);
+          btn.disabled = false;
+          btn.textContent = 'Publier dans le Catalogue sélectionné';
+          return;
         }
+        await syncSingleCatalogFromSupabase(catalogKey);
+      } else {
+        customCatalogs[catalogKey] = [newItem, ...customCatalogs[catalogKey]];
+        saveStorageArray(cfg.storageKey, customCatalogs[catalogKey]);
       }
 
-      customCatalogItems = [newItem, ...customCatalogItems];
-      saveStorageArray(STORAGE_KEY_CATALOG, customCatalogItems);
       updateCatalogBadges();
       renderSubdomainTabs();
       renderCatalogGrid();
+      renderSecondaryCatalog('btp');
+      renderSecondaryCatalog('electricite');
+      renderSecondaryCatalog('plans');
       renderManagerRecentList();
 
+      const prevCatalog = catalogKey;
       e.target.reset();
+      document.getElementById('mgrTargetCatalog').value = prevCatalog;
+      populateManagerSubdomains();
+
       btn.disabled = false;
-      btn.textContent = 'Publier dans le Catalogue Métallurgie';
+      btn.textContent = 'Publier dans le Catalogue sélectionné';
       feedback.classList.remove('hidden');
-      feedback.textContent = `✓ Modèle "${title}" (${id}) ajouté au Catalogue Métallurgie !`;
+      feedback.textContent = `✓ "${title}" (${id}) publié dans ${cfg.label} (${cfg.table}) !`;
     });
 
     document.getElementById('managerBlogForm').addEventListener('submit', async (e) => {
@@ -2673,8 +2741,8 @@
       btn.disabled = true;
       btn.textContent = 'Publication en cours...';
 
-      const category = document.getElementById('mgrBlogCategory').value;
       const catSelect = document.getElementById('mgrBlogCategory');
+      const category = catSelect.value;
       const categoryLabel = catSelect.options[catSelect.selectedIndex].text;
       const location = document.getElementById('mgrBlogLocation').value.trim();
       const title = document.getElementById('mgrBlogTitle').value.trim();
@@ -2737,16 +2805,29 @@
       feedback.textContent = `✓ Article "${title}" publié sur le fil d'actualité Réalisations !`;
     });
 
-    async function deleteCustomCatalogItem(itemId) {
-      if (!confirm('Supprimer ce modèle du catalogue ?')) return;
+    async function deleteCatalogEntry(catalogKey, itemId) {
+      const cfg = CATALOG_CONFIGS[catalogKey];
+      if (!cfg) return;
+      if (!confirm(`Supprimer "${itemId}" de ${cfg.label} ?`)) return;
+
       if (isSupabaseConfigured && supabaseClient) {
-        await supabaseClient.from('catalogue_metallurgie').delete().eq('id', itemId);
+        const { error } = await supabaseClient.from(cfg.table).delete().eq('id', itemId);
+        if (error) {
+          alert(`Erreur suppression Supabase (${cfg.table}) : ` + error.message);
+          return;
+        }
+        await syncSingleCatalogFromSupabase(catalogKey);
+      } else {
+        customCatalogs[catalogKey] = customCatalogs[catalogKey].filter(i => i.id !== itemId);
+        saveStorageArray(cfg.storageKey, customCatalogs[catalogKey]);
       }
-      customCatalogItems = customCatalogItems.filter(i => i.id !== itemId);
-      saveStorageArray(STORAGE_KEY_CATALOG, customCatalogItems);
+
       updateCatalogBadges();
       renderSubdomainTabs();
       renderCatalogGrid();
+      renderSecondaryCatalog('btp');
+      renderSecondaryCatalog('electricite');
+      renderSecondaryCatalog('plans');
       renderManagerRecentList();
     }
 
@@ -2754,7 +2835,11 @@
       if (!confirm('Supprimer cet article du fil d\'actualité ?')) return;
       const target = customBlogPosts.find(p => String(p.id) === String(postId));
       if (isSupabaseConfigured && supabaseClient && target && target.rawId) {
-        await supabaseClient.from('realisations_blog').delete().eq('id', target.rawId);
+        const { error } = await supabaseClient.from('realisations_blog').delete().eq('id', target.rawId);
+        if (error) {
+          alert('Erreur suppression Supabase (realisations_blog) : ' + error.message);
+          return;
+        }
       }
       customBlogPosts = customBlogPosts.filter(p => String(p.id) !== String(postId));
       saveStorageArray(STORAGE_KEY_BLOG, customBlogPosts);
@@ -2766,16 +2851,28 @@
       const container = document.getElementById('managerRecentList');
       if (!container) return;
 
-      const catRows = customCatalogItems.map(i => `
-        <div class="flex items-center justify-between gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
-          <div>
-            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-amber-100 text-amber-800 mr-2">Catalogue • ${getSubdomainLabel(i.subdomain)}</span>
-            <strong class="text-slate-900">${i.title}</strong>
-            <span class="text-xs text-slate-500 ml-2">(${i.id})</span>
-          </div>
-          <button type="button" onclick="deleteCustomCatalogItem('${i.id}')" class="text-xs font-bold text-rose-600 hover:underline shrink-0">Supprimer</button>
-        </div>
-      `);
+      const catRows = [];
+      Object.keys(CATALOG_CONFIGS).forEach(key => {
+        const cfg = CATALOG_CONFIGS[key];
+        const items = Array.isArray(dbCatalogRows[key]) && dbCatalogRows[key].length > 0
+          ? dbCatalogRows[key]
+          : customCatalogs[key];
+
+        (items || []).forEach(i => {
+          const subObj = cfg.subdomains.find(s => s.id === i.subdomain);
+          const subLabel = subObj ? subObj.label : i.subdomain;
+          catRows.push(`
+            <div class="flex items-center justify-between gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+              <div>
+                <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-amber-100 text-amber-800 mr-2">${cfg.shortBadge} • ${subLabel}</span>
+                <strong class="text-slate-900">${i.title}</strong>
+                <span class="text-xs text-slate-500 ml-2">(${i.id})</span>
+              </div>
+              <button type="button" onclick="deleteCatalogEntry('${key}', '${i.id}')" class="text-xs font-bold text-rose-600 hover:underline shrink-0">Supprimer</button>
+            </div>
+          `);
+        });
+      });
 
       const blogRows = customBlogPosts.map(p => `
         <div class="flex items-center justify-between gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
@@ -2791,7 +2888,7 @@
       const allRows = [...blogRows, ...catRows];
       container.innerHTML = allRows.length
         ? allRows.join('')
-        : `<p class="text-xs text-slate-500">Aucun ajout personnalisé pour le moment. Utilisez les formulaires ci-dessus pour publier un modèle métallurgique ou un article de réalisation.</p>`;
+        : `<p class="text-xs text-slate-500">Aucun élément ajouté pour le moment. Utilisez le formulaire ci-dessus pour publier dans le catalogue choisi ou sur le fil Réalisations.</p>`;
     }
 
     // Pré-remplissage Devis
@@ -2906,7 +3003,7 @@
       renderSubdomainTabs();
       renderCatalogGrid();
       renderSecondaryCatalog('btp');
-      renderSecondaryCatalog('elec');
+      renderSecondaryCatalog('electricite');
       renderSecondaryCatalog('plans');
       populateManagerSubdomains();
       renderManagerRecentList();
@@ -2936,4 +3033,3 @@
   </a>
 </body>
 </html>
- 

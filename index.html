@@ -176,7 +176,7 @@
               <div class="bg-white rounded-2xl shadow-xl border border-slate-200 p-2 space-y-1">
                 <button type="button" data-nav="catalogue" onclick="navigateTo('catalogue')" class="nav-item w-full text-left px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-amber-50 hover:text-amber-700 transition flex items-center justify-between">
                   <span>Métallurgie &amp; Ferronnerie</span>
-                  <span id="navCatalogBadge" class="bg-amber-100 text-amber-800 text-xs font-bold px-2 py-0.5 rounded-full">24</span>
+                  <span id="navCatalogBadge" class="bg-amber-100 text-amber-800 text-xs font-bold px-2 py-0.5 rounded-full">327</span>
                 </button>
                 <button type="button" data-nav="catalogue-btp" onclick="navigateTo('catalogue-btp')" class="nav-item w-full text-left px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-amber-50 hover:text-amber-700 transition block">
                   BTP &amp; Maçonnerie Générale
@@ -223,7 +223,7 @@
         <div id="mobileCatalogSubmenu" class="mt-1 pl-3 space-y-1 border-l-2 border-amber-400 ml-3">
           <button type="button" data-nav="catalogue" onclick="navigateTo('catalogue')" class="nav-item flex items-center justify-between w-full text-left py-2 px-3 rounded-lg text-sm font-semibold text-slate-700">
             <span>Métallurgie &amp; Ferronnerie</span>
-            <span id="mobileCatalogBadge" class="bg-amber-100 text-amber-800 text-xs font-bold px-2 py-0.5 rounded-full">24</span>
+            <span id="mobileCatalogBadge" class="bg-amber-100 text-amber-800 text-xs font-bold px-2 py-0.5 rounded-full">327</span>
           </button>
           <button type="button" data-nav="catalogue-btp" onclick="navigateTo('catalogue-btp')" class="nav-item block w-full text-left py-2 px-3 rounded-lg text-sm font-semibold text-slate-700">
             BTP &amp; Maçonnerie Générale
@@ -669,7 +669,7 @@
               </div>
 
               <div class="flex items-center gap-4 text-xs sm:text-sm text-slate-300">
-                <span>Affichage : <strong id="catalogVisibleCount" class="text-amber-400">24</strong> modèles</span>
+                <span>Affichage : <strong id="catalogVisibleCount" class="text-amber-400">327</strong> modèles</span>
                 <span class="text-slate-600">|</span>
                 <span>Sous-domaines : <strong class="text-white">7</strong></span>
               </div>
@@ -697,7 +697,7 @@
           <div id="catalogPagination" class="mt-10 flex flex-wrap items-center justify-between gap-4 bg-white border border-slate-200 rounded-2xl px-5 py-4 shadow-sm">
             <div class="text-xs sm:text-sm text-slate-600">
               Page <strong id="currentPageNum" class="text-slate-900">1</strong> sur <strong id="totalPagesNum" class="text-slate-900">1</strong>
-              (<span id="rangeStartNum">1</span>–<span id="rangeEndNum">12</span> sur <span id="totalFilteredNum">24</span> photos)
+              (<span id="rangeStartNum">1</span>–<span id="rangeEndNum">12</span> sur <span id="totalFilteredNum">327</span> photos)
             </div>
             <div id="paginationButtons" class="flex flex-wrap items-center gap-1.5"></div>
           </div>
@@ -1764,31 +1764,4585 @@
     ];
 
     const DEFAULT_CATALOG_ITEMS = [
-      { id: 'GMP-001', subdomain: 'portails', title: 'Portail Double Battant Ferronnerie Classique', location: 'Atelier Cotonou', description: "Portail double battant robuste en acier avec ferronnerie traditionnelle et protection antirouille adaptée au climat béninois.", image: ARTWORK_CACHE.portail_0, specs: ['Acier plein & tôle 20/10e', 'Traitement antirouille marin', 'Pose sur piliers béton ou métal', 'Motorisation en option'] },
-      { id: 'GMP-002', subdomain: 'portails', title: 'Portail Coulissant Contemporain Lames Pleines', location: 'Atelier Cotonou', description: "Portail coulissant moderne gain de place à lames horizontales, idéal pour les cours à accès dégagé.", image: ARTWORK_CACHE.portail_1, specs: ['Rail acier galvanisé lourd', 'Lames horizontales ajourées', 'Serrure à crochet sécurité', 'Peinture polyuréthane au choix'] },
-      { id: 'GMP-003', subdomain: 'portails', title: 'Portail Piéton & Portail Garage Coordonnés', location: 'Atelier Cotonou', description: "Ensemble assorti portillon piéton et grand portail pour une façade harmonieuse et sécurisée.", image: ARTWORK_CACHE.portail_0, specs: ['Ensemble harmonisé façade', 'Gâche électrique compatible', 'Charnières renforcées sur roulement', 'Finition gris anthracite ou noir'] },
-      { id: 'GMP-004', subdomain: 'portails', title: 'Porte Blindée Métallique Haute Sécurité', location: 'Atelier Cotonou', description: "Porte métallique renforcée conçue pour les entrées principales, boutiques, bureaux et zones sensibles.", image: ARTWORK_CACHE.portail_1, specs: ['Double paroi tôle 25/10e', 'Serrure multipoints encastrée', 'Cadre cornière renforcée', 'Isolation phonique interne'] },
-      { id: 'GMP-005', subdomain: 'escaliers', title: 'Escalier Droit Limon Central Acier & Bois', location: 'Atelier Cotonou', description: "Escalier design à limon central métallique et marches bois, alliant solidité structurelle et élégance intérieure.", image: ARTWORK_CACHE.escalier_0, specs: ['Limon central UPN 180', 'Marches bois massif verni', 'Garde-corps câbles ou lisses', 'Conception sur mesure'] },
-      { id: 'GMP-006', subdomain: 'escaliers', title: 'Escalier Quart-Tournant Moderne Duplex', location: 'Atelier Cotonou', description: "Escalier quart-tournant optimisé pour villas duplex et étages avec garde-corps assorti.", image: ARTWORK_CACHE.escalier_1, specs: ['Structure acier découpé', 'Marches antidérapantes', 'Main courante ergonomique', 'Installation propre en 48h'] },
-      { id: 'GMP-007', subdomain: 'escaliers', title: 'Garde-Corps Mezzanine & Cage d’Escalier', location: 'Atelier Cotonou', description: "Garde-corps sécurisé et esthétique pour paliers, mezzanines, balcons et trémies d'escalier.", image: ARTWORK_CACHE.escalier_0, specs: ['Hauteur réglementaire 1,02 m', 'Barreaudage vertical ou horizontal', 'Platines de fixation invisibles', 'Thermolaquage haute résistance'] },
-      { id: 'GMP-008', subdomain: 'escaliers', title: 'Escalier Extérieur Galvanisé de Secours', location: 'Atelier Cotonou', description: "Escalier extérieur résistant aux intempéries pour accès toiture, terrasse ou issue de secours.", image: ARTWORK_CACHE.escalier_1, specs: ['Marches caillebotis antidérapants', 'Galvanisation anti-corrosion', 'Rampe double hauteur', 'Adapté immeubles & entrepôts'] },
-      { id: 'GMP-009', subdomain: 'charpentes', title: 'Charpente Métallique Entrepôt Portée 15m', location: 'Tout le Bénin', description: "Charpente métallique industrielle dimensionnée pour entrepôts, ateliers de production et grandes surfaces.", image: ARTWORK_CACHE.charpente_0, specs: ['Profilés IPN / IPE calculés', 'Pannes Z galvanisées', 'Couverture bac acier aluzinc', 'Montage par grue sur site'] },
-      { id: 'GMP-010', subdomain: 'charpentes', title: 'Hangar Agricole & Stockage Industriel', location: 'Tout le Bénin', description: "Hangar métallique ventilé et durable pour stockage agricole, matériel ou activités logistiques.", image: ARTWORK_CACHE.charpente_0, specs: ['Structure boulonnée démontable', 'Ventilation faîtière intégrée', 'Résistance vents forts', 'Délai fabrication rapide'] },
-      { id: 'GMP-011', subdomain: 'charpentes', title: 'Auvent & Préau Métallique Parking Entreprise', location: 'Atelier Cotonou', description: "Abri métallique de protection contre le soleil et la pluie pour véhicules, cours ou zones de chargement.", image: ARTWORK_CACHE.charpente_0, specs: ['Poteaux tubes carrés 120x120', 'Toiture bac acier isolée', 'Gouttières intégrées', 'Finitions soignées'] },
-      { id: 'GMP-012', subdomain: 'grilles', title: 'Grilles de Protection Fenêtres Anti-Effraction', location: 'Atelier Cotonou', description: "Grilles de fenêtres soudées sur mesure offrant sécurité renforcée et esthétique soignée.", image: ARTWORK_CACHE.grille_0, specs: ['Fer carré plein 14x14 mm', 'Scellement profond maçonnerie', 'Motifs géométriques modernes', 'Peinture antirouille 2 couches'] },
-      { id: 'GMP-013', subdomain: 'grilles', title: 'Grille Extensible & Rideau Métallique Boutique', location: 'Atelier Cotonou', description: "Fermeture métallique sécurisée pour boutiques, magasins, pharmacies et locaux commerciaux.", image: ARTWORK_CACHE.grille_0, specs: ['Lames acier galvanisé', 'Boîtier serrure renforcé', 'Ouverture fluide sur rails', 'Idéal commerces & pharmacies'] },
-      { id: 'GMP-014', subdomain: 'grilles', title: 'Clôture Barreaudée Haute Sécurité', location: 'Atelier Cotonou', description: "Panneaux de clôture métallique rigides pour sécuriser concessions, écoles et sites industriels.", image: ARTWORK_CACHE.grille_0, specs: ['Panneaux modulaires soudés', 'Pointes défensives supérieures', 'Poteaux platines ou scellés', 'Longévité garantie'] },
-      { id: 'GMP-015', subdomain: 'balcons', title: 'Garde-Corps Balcon Ferronnerie Moderne', location: 'Atelier Cotonou', description: "Garde-corps de balcon alliant sécurité et élégance pour villas et immeubles résidentiels.", image: ARTWORK_CACHE.balcon_0, specs: ['Acier traité anti-air marin', 'Design épuré ou arabesques', 'Fixation chimiquement scellée', 'Sur mesure selon longueur'] },
-      { id: 'GMP-016', subdomain: 'balcons', title: 'Pergola & Terrasse Métallique Ombragée', location: 'Atelier Cotonou', description: "Pergola métallique sur mesure pour aménager terrasses, jardins et espaces de détente.", image: ARTWORK_CACHE.balcon_0, specs: ['Structure acier tubulaire', 'Compatible polycarbonate ou tôle', 'Esthétique contemporaine', 'Installation clé en main'] },
-      { id: 'GMP-017', subdomain: 'balcons', title: 'Balcon Suspendu Métallique Rapporté', location: 'Atelier Cotonou', description: "Extension balcon en structure métallique calculée et ancrée solidement à la façade.", image: ARTWORK_CACHE.balcon_0, specs: ['Consoles acier IPN calculées', 'Plancher caillebotis ou dalle', 'Garde-corps intégré', 'Étude de charge incluse'] },
-      { id: 'GMP-018', subdomain: 'mobilier', title: 'Table Salle à Manger & Bureau Pieds Acier', location: 'Atelier Cotonou', description: "Mobilier mêlant piètement métal précis et plateau bois durable pour bureaux et intérieurs modernes.", image: ARTWORK_CACHE.mobilier_0, specs: ['Piètement acier thermolaqué', 'Plateau bois exotique verni', 'Patins réglables antidérapants', 'Dimensions personnalisables'] },
-      { id: 'GMP-019', subdomain: 'mobilier', title: 'Étagère Industrielle & Présentoir Boutique', location: 'Atelier Cotonou', description: "Rayonnages et présentoirs métalliques solides pour boutiques, showrooms et espaces de rangement.", image: ARTWORK_CACHE.mobilier_0, specs: ['Structure tubes fins 25x25 mm', 'Tablettes bois ou métal', 'Forte capacité de charge', 'Idéal showrooms & bureaux'] },
-      { id: 'GMP-020', subdomain: 'mobilier', title: 'Claustra Séparateur Intérieur Métal Découpé', location: 'Atelier Cotonou', description: "Claustra décoratif en métal pour structurer les espaces intérieurs tout en laissant passer la lumière.", image: ARTWORK_CACHE.mobilier_0, specs: ['Motifs modernes ajourés', 'Séparation salon / salle à manger', 'Finition noir mat ou doré', 'Fixation sol-plafond'] },
-      { id: 'GMP-021', subdomain: 'chateaux', title: "Château d'Eau Métallique sur Pylône Treillis", location: 'Tout le Bénin', description: "Château d'eau métallique complet sur pylône treillis pour alimentation en eau potable et réserve.", image: ARTWORK_CACHE.chateau_0, specs: ['Cuve acier traité alimentaire', 'Pylône croisillonné haute stabilité', 'Échelle à crinoline & passerelle', 'Capacité 2 000 L à 20 000 L'] },
-      { id: 'GMP-022', subdomain: 'chateaux', title: 'Support Métallique Surélevé pour Polytank', location: 'Tout le Bénin', description: "Tour métallique surélevée conçue pour supporter des cuves d'eau en toute stabilité.", image: ARTWORK_CACHE.chateau_0, specs: ['Hauteur 3m à 9m au choix', 'Plateforme renforcée IPN', 'Accès maintenance sécurisé', 'Ancrage massif béton'] },
-      { id: 'GMP-023', subdomain: 'chateaux', title: 'Cuve de Stockage Carburant / Eau Industrielle', location: 'Tout le Bénin', description: "Cuve métallique soudée étanche fabriquée selon vos besoins de capacité et d'implantation.", image: ARTWORK_CACHE.chateau_0, specs: ['Tôle acier épaisse soudée étanche', 'Berceaux de pose inclus', 'Trou d’homme & vannes', 'Test d’étanchéité en atelier'] },
-      { id: 'GMP-024', subdomain: 'chateaux', title: "Château d'Eau Communautaire & Ferme Agricole", location: 'Tout le Bénin', description: "Ouvrage hydraulique métallique adapté aux exploitations agricoles, élevages et collectivités.", image: ARTWORK_CACHE.chateau_0, specs: ['Calcul structure aux vents', 'Peinture époxy intérieure', 'Trou d’homme & vanne vidange', 'Livraison et montage sur site'] }
-    ];
+  {
+    "id": "GMP-001",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Balançoire fauteuil suspendue en métal travaillé avec pied autoportant courbe et assise confortable.",
+    "image": "./Balanc%CC%A7oire/1.jpeg",
+    "specs": [
+      "Pied autoportant acier cintré épais",
+      "Chaîne et ressort de suspension renforcés",
+      "Nacelle ajourée en acier tressé",
+      "Coussin grand confort adaptable"
+    ]
+  },
+  {
+    "id": "GMP-002",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Fauteuil œuf suspendu sur structure acier renforcée, parfait pour salon, véranda, terrasse ou jardin.",
+    "image": "./Balanc%CC%A7oire/2.jpeg",
+    "specs": [
+      "Base stable antidérapante",
+      "Peinture antirouille intérieur/extérieur",
+      "Charge supportée élevée",
+      "Montage facile et sécurisé"
+    ]
+  },
+  {
+    "id": "GMP-003",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Allada",
+    "description": "Balançoire métallique design dotée d'une chaîne de suspension robuste et d'une nacelle ajourée résistante.",
+    "image": "./Balanc%CC%A7oire/3.jpeg",
+    "specs": [
+      "Structure tube acier haute résistance",
+      "Finition thermolaquée durable",
+      "Idéale terrasse, jardin et salon",
+      "Fabrication sur mesure possible"
+    ]
+  },
+  {
+    "id": "GMP-004",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Assise suspendue en ferronnerie moderne alliant confort, stabilité de la base et finition antirouille.",
+    "image": "./Balanc%CC%A7oire/4.jpeg",
+    "specs": [
+      "Pied autoportant acier cintré épais",
+      "Chaîne et ressort de suspension renforcés",
+      "Nacelle ajourée en acier tressé",
+      "Coussin grand confort adaptable"
+    ]
+  },
+  {
+    "id": "GMP-005",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Comè",
+    "description": "Balançoire fauteuil suspendue en métal travaillé avec pied autoportant courbe et assise confortable.",
+    "image": "./Balanc%CC%A7oire/5.jpeg",
+    "specs": [
+      "Base stable antidérapante",
+      "Peinture antirouille intérieur/extérieur",
+      "Charge supportée élevée",
+      "Montage facile et sécurisé"
+    ]
+  },
+  {
+    "id": "GMP-006",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Fauteuil œuf suspendu sur structure acier renforcée, parfait pour salon, véranda, terrasse ou jardin.",
+    "image": "./Balanc%CC%A7oire/6.jpeg",
+    "specs": [
+      "Structure tube acier haute résistance",
+      "Finition thermolaquée durable",
+      "Idéale terrasse, jardin et salon",
+      "Fabrication sur mesure possible"
+    ]
+  },
+  {
+    "id": "GMP-007",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Balançoire métallique design dotée d'une chaîne de suspension robuste et d'une nacelle ajourée résistante.",
+    "image": "./Balanc%CC%A7oire/7.jpeg",
+    "specs": [
+      "Pied autoportant acier cintré épais",
+      "Chaîne et ressort de suspension renforcés",
+      "Nacelle ajourée en acier tressé",
+      "Coussin grand confort adaptable"
+    ]
+  },
+  {
+    "id": "GMP-008",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Assise suspendue en ferronnerie moderne alliant confort, stabilité de la base et finition antirouille.",
+    "image": "./Balanc%CC%A7oire/8.jpeg",
+    "specs": [
+      "Base stable antidérapante",
+      "Peinture antirouille intérieur/extérieur",
+      "Charge supportée élevée",
+      "Montage facile et sécurisé"
+    ]
+  },
+  {
+    "id": "GMP-009",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Allada",
+    "description": "Balançoire fauteuil suspendue en métal travaillé avec pied autoportant courbe et assise confortable.",
+    "image": "./Balanc%CC%A7oire/9.jpeg",
+    "specs": [
+      "Structure tube acier haute résistance",
+      "Finition thermolaquée durable",
+      "Idéale terrasse, jardin et salon",
+      "Fabrication sur mesure possible"
+    ]
+  },
+  {
+    "id": "GMP-010",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Fauteuil œuf suspendu sur structure acier renforcée, parfait pour salon, véranda, terrasse ou jardin.",
+    "image": "./Balanc%CC%A7oire/10.jpeg",
+    "specs": [
+      "Pied autoportant acier cintré épais",
+      "Chaîne et ressort de suspension renforcés",
+      "Nacelle ajourée en acier tressé",
+      "Coussin grand confort adaptable"
+    ]
+  },
+  {
+    "id": "GMP-011",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Comè",
+    "description": "Balançoire métallique design dotée d'une chaîne de suspension robuste et d'une nacelle ajourée résistante.",
+    "image": "./Balanc%CC%A7oire/11.jpeg",
+    "specs": [
+      "Base stable antidérapante",
+      "Peinture antirouille intérieur/extérieur",
+      "Charge supportée élevée",
+      "Montage facile et sécurisé"
+    ]
+  },
+  {
+    "id": "GMP-012",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Assise suspendue en ferronnerie moderne alliant confort, stabilité de la base et finition antirouille.",
+    "image": "./Balanc%CC%A7oire/12.jpeg",
+    "specs": [
+      "Structure tube acier haute résistance",
+      "Finition thermolaquée durable",
+      "Idéale terrasse, jardin et salon",
+      "Fabrication sur mesure possible"
+    ]
+  },
+  {
+    "id": "GMP-013",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Balançoire fauteuil suspendue en métal travaillé avec pied autoportant courbe et assise confortable.",
+    "image": "./Balanc%CC%A7oire/13.jpeg",
+    "specs": [
+      "Pied autoportant acier cintré épais",
+      "Chaîne et ressort de suspension renforcés",
+      "Nacelle ajourée en acier tressé",
+      "Coussin grand confort adaptable"
+    ]
+  },
+  {
+    "id": "GMP-014",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Fauteuil œuf suspendu sur structure acier renforcée, parfait pour salon, véranda, terrasse ou jardin.",
+    "image": "./Balanc%CC%A7oire/14.jpeg",
+    "specs": [
+      "Base stable antidérapante",
+      "Peinture antirouille intérieur/extérieur",
+      "Charge supportée élevée",
+      "Montage facile et sécurisé"
+    ]
+  },
+  {
+    "id": "GMP-015",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Allada",
+    "description": "Balançoire métallique design dotée d'une chaîne de suspension robuste et d'une nacelle ajourée résistante.",
+    "image": "./Balanc%CC%A7oire/15.jpeg",
+    "specs": [
+      "Structure tube acier haute résistance",
+      "Finition thermolaquée durable",
+      "Idéale terrasse, jardin et salon",
+      "Fabrication sur mesure possible"
+    ]
+  },
+  {
+    "id": "GMP-016",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Assise suspendue en ferronnerie moderne alliant confort, stabilité de la base et finition antirouille.",
+    "image": "./Balanc%CC%A7oire/16.jpeg",
+    "specs": [
+      "Pied autoportant acier cintré épais",
+      "Chaîne et ressort de suspension renforcés",
+      "Nacelle ajourée en acier tressé",
+      "Coussin grand confort adaptable"
+    ]
+  },
+  {
+    "id": "GMP-017",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Comè",
+    "description": "Balançoire fauteuil suspendue en métal travaillé avec pied autoportant courbe et assise confortable.",
+    "image": "./Balanc%CC%A7oire/17.jpeg",
+    "specs": [
+      "Base stable antidérapante",
+      "Peinture antirouille intérieur/extérieur",
+      "Charge supportée élevée",
+      "Montage facile et sécurisé"
+    ]
+  },
+  {
+    "id": "GMP-018",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Fauteuil œuf suspendu sur structure acier renforcée, parfait pour salon, véranda, terrasse ou jardin.",
+    "image": "./Balanc%CC%A7oire/18.jpeg",
+    "specs": [
+      "Structure tube acier haute résistance",
+      "Finition thermolaquée durable",
+      "Idéale terrasse, jardin et salon",
+      "Fabrication sur mesure possible"
+    ]
+  },
+  {
+    "id": "GMP-019",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Balançoire métallique design dotée d'une chaîne de suspension robuste et d'une nacelle ajourée résistante.",
+    "image": "./Balanc%CC%A7oire/19.jpeg",
+    "specs": [
+      "Pied autoportant acier cintré épais",
+      "Chaîne et ressort de suspension renforcés",
+      "Nacelle ajourée en acier tressé",
+      "Coussin grand confort adaptable"
+    ]
+  },
+  {
+    "id": "GMP-020",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Assise suspendue en ferronnerie moderne alliant confort, stabilité de la base et finition antirouille.",
+    "image": "./Balanc%CC%A7oire/20.jpeg",
+    "specs": [
+      "Base stable antidérapante",
+      "Peinture antirouille intérieur/extérieur",
+      "Charge supportée élevée",
+      "Montage facile et sécurisé"
+    ]
+  },
+  {
+    "id": "GMP-021",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Allada",
+    "description": "Balançoire fauteuil suspendue en métal travaillé avec pied autoportant courbe et assise confortable.",
+    "image": "./Balanc%CC%A7oire/21.jpeg",
+    "specs": [
+      "Structure tube acier haute résistance",
+      "Finition thermolaquée durable",
+      "Idéale terrasse, jardin et salon",
+      "Fabrication sur mesure possible"
+    ]
+  },
+  {
+    "id": "GMP-022",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Fauteuil œuf suspendu sur structure acier renforcée, parfait pour salon, véranda, terrasse ou jardin.",
+    "image": "./Balanc%CC%A7oire/22.jpeg",
+    "specs": [
+      "Pied autoportant acier cintré épais",
+      "Chaîne et ressort de suspension renforcés",
+      "Nacelle ajourée en acier tressé",
+      "Coussin grand confort adaptable"
+    ]
+  },
+  {
+    "id": "GMP-023",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Comè",
+    "description": "Balançoire métallique design dotée d'une chaîne de suspension robuste et d'une nacelle ajourée résistante.",
+    "image": "./Balanc%CC%A7oire/23.jpeg",
+    "specs": [
+      "Base stable antidérapante",
+      "Peinture antirouille intérieur/extérieur",
+      "Charge supportée élevée",
+      "Montage facile et sécurisé"
+    ]
+  },
+  {
+    "id": "GMP-024",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Assise suspendue en ferronnerie moderne alliant confort, stabilité de la base et finition antirouille.",
+    "image": "./Balanc%CC%A7oire/24.jpeg",
+    "specs": [
+      "Structure tube acier haute résistance",
+      "Finition thermolaquée durable",
+      "Idéale terrasse, jardin et salon",
+      "Fabrication sur mesure possible"
+    ]
+  },
+  {
+    "id": "GMP-025",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Balançoire fauteuil suspendue en métal travaillé avec pied autoportant courbe et assise confortable.",
+    "image": "./Balanc%CC%A7oire/25.jpeg",
+    "specs": [
+      "Pied autoportant acier cintré épais",
+      "Chaîne et ressort de suspension renforcés",
+      "Nacelle ajourée en acier tressé",
+      "Coussin grand confort adaptable"
+    ]
+  },
+  {
+    "id": "GMP-026",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Fauteuil œuf suspendu sur structure acier renforcée, parfait pour salon, véranda, terrasse ou jardin.",
+    "image": "./Balanc%CC%A7oire/26.jpeg",
+    "specs": [
+      "Base stable antidérapante",
+      "Peinture antirouille intérieur/extérieur",
+      "Charge supportée élevée",
+      "Montage facile et sécurisé"
+    ]
+  },
+  {
+    "id": "GMP-027",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Allada",
+    "description": "Balançoire métallique design dotée d'une chaîne de suspension robuste et d'une nacelle ajourée résistante.",
+    "image": "./Balanc%CC%A7oire/27.jpeg",
+    "specs": [
+      "Structure tube acier haute résistance",
+      "Finition thermolaquée durable",
+      "Idéale terrasse, jardin et salon",
+      "Fabrication sur mesure possible"
+    ]
+  },
+  {
+    "id": "GMP-028",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Assise suspendue en ferronnerie moderne alliant confort, stabilité de la base et finition antirouille.",
+    "image": "./Balanc%CC%A7oire/28.jpeg",
+    "specs": [
+      "Pied autoportant acier cintré épais",
+      "Chaîne et ressort de suspension renforcés",
+      "Nacelle ajourée en acier tressé",
+      "Coussin grand confort adaptable"
+    ]
+  },
+  {
+    "id": "GMP-029",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Comè",
+    "description": "Balançoire fauteuil suspendue en métal travaillé avec pied autoportant courbe et assise confortable.",
+    "image": "./Balanc%CC%A7oire/29.jpeg",
+    "specs": [
+      "Base stable antidérapante",
+      "Peinture antirouille intérieur/extérieur",
+      "Charge supportée élevée",
+      "Montage facile et sécurisé"
+    ]
+  },
+  {
+    "id": "GMP-030",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Fauteuil œuf suspendu sur structure acier renforcée, parfait pour salon, véranda, terrasse ou jardin.",
+    "image": "./Balanc%CC%A7oire/30.jpeg",
+    "specs": [
+      "Structure tube acier haute résistance",
+      "Finition thermolaquée durable",
+      "Idéale terrasse, jardin et salon",
+      "Fabrication sur mesure possible"
+    ]
+  },
+  {
+    "id": "GMP-031",
+    "subdomain": "mobilier",
+    "title": "Balançoire",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Balançoire métallique design dotée d'une chaîne de suspension robuste et d'une nacelle ajourée résistante.",
+    "image": "./Balanc%CC%A7oire/31.jpeg",
+    "specs": [
+      "Pied autoportant acier cintré épais",
+      "Chaîne et ressort de suspension renforcés",
+      "Nacelle ajourée en acier tressé",
+      "Coussin grand confort adaptable"
+    ]
+  },
+  {
+    "id": "GMP-032",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Lokossa",
+    "description": "Garde-corps de balcon métallique au design moderne, assurant sécurité optimale et élégance pour votre façade.",
+    "image": "./Balcon/32.jpeg",
+    "specs": [
+      "Hauteur réglementaire sécurisée",
+      "Acier traité antirouille littoral",
+      "Fixation par platines ou scellement",
+      "Motifs géométriques sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-033",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Pobè",
+    "description": "Balustrade en acier travaillé à motifs géométriques ou barreaudage contemporain, traitée contre l'air marin.",
+    "image": "./Balcon/33.jpeg",
+    "specs": [
+      "Profilés acier pleins et tubulaires",
+      "Soudures meulées et finition lisse",
+      "Peinture glycéro ou époxy résistante",
+      "Pose rapide sur béton ou carrelage"
+    ]
+  },
+  {
+    "id": "GMP-034",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Rambarde de balcon et terrasse fabriquée sur mesure avec main courante ergonomique et scellement renforcé.",
+    "image": "./Balcon/34.jpeg",
+    "specs": [
+      "Main courante acier ergonomique",
+      "Barreaudage haute rigidité",
+      "Protection anticorrosion bicouche",
+      "Adapté villas et immeubles R+"
+    ]
+  },
+  {
+    "id": "GMP-035",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Ouidah",
+    "description": "Ouvrage de ferronnerie pour balcon alliant robustesse structurelle, lignes soignées et finition durable.",
+    "image": "./Balcon/35.jpeg",
+    "specs": [
+      "Hauteur réglementaire sécurisée",
+      "Acier traité antirouille littoral",
+      "Fixation par platines ou scellement",
+      "Motifs géométriques sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-036",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Pahou",
+    "description": "Garde-corps de balcon métallique au design moderne, assurant sécurité optimale et élégance pour votre façade.",
+    "image": "./Balcon/36.jpeg",
+    "specs": [
+      "Profilés acier pleins et tubulaires",
+      "Soudures meulées et finition lisse",
+      "Peinture glycéro ou époxy résistante",
+      "Pose rapide sur béton ou carrelage"
+    ]
+  },
+  {
+    "id": "GMP-037",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Bohicon",
+    "description": "Balustrade en acier travaillé à motifs géométriques ou barreaudage contemporain, traitée contre l'air marin.",
+    "image": "./Balcon/37.jpeg",
+    "specs": [
+      "Main courante acier ergonomique",
+      "Barreaudage haute rigidité",
+      "Protection anticorrosion bicouche",
+      "Adapté villas et immeubles R+"
+    ]
+  },
+  {
+    "id": "GMP-038",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Lokossa",
+    "description": "Rambarde de balcon et terrasse fabriquée sur mesure avec main courante ergonomique et scellement renforcé.",
+    "image": "./Balcon/38.jpeg",
+    "specs": [
+      "Hauteur réglementaire sécurisée",
+      "Acier traité antirouille littoral",
+      "Fixation par platines ou scellement",
+      "Motifs géométriques sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-039",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Pobè",
+    "description": "Ouvrage de ferronnerie pour balcon alliant robustesse structurelle, lignes soignées et finition durable.",
+    "image": "./Balcon/39.jpeg",
+    "specs": [
+      "Profilés acier pleins et tubulaires",
+      "Soudures meulées et finition lisse",
+      "Peinture glycéro ou époxy résistante",
+      "Pose rapide sur béton ou carrelage"
+    ]
+  },
+  {
+    "id": "GMP-040",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Garde-corps de balcon métallique au design moderne, assurant sécurité optimale et élégance pour votre façade.",
+    "image": "./Balcon/40.jpeg",
+    "specs": [
+      "Main courante acier ergonomique",
+      "Barreaudage haute rigidité",
+      "Protection anticorrosion bicouche",
+      "Adapté villas et immeubles R+"
+    ]
+  },
+  {
+    "id": "GMP-041",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Ouidah",
+    "description": "Balustrade en acier travaillé à motifs géométriques ou barreaudage contemporain, traitée contre l'air marin.",
+    "image": "./Balcon/41.jpeg",
+    "specs": [
+      "Hauteur réglementaire sécurisée",
+      "Acier traité antirouille littoral",
+      "Fixation par platines ou scellement",
+      "Motifs géométriques sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-042",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Pahou",
+    "description": "Rambarde de balcon et terrasse fabriquée sur mesure avec main courante ergonomique et scellement renforcé.",
+    "image": "./Balcon/42.jpeg",
+    "specs": [
+      "Profilés acier pleins et tubulaires",
+      "Soudures meulées et finition lisse",
+      "Peinture glycéro ou époxy résistante",
+      "Pose rapide sur béton ou carrelage"
+    ]
+  },
+  {
+    "id": "GMP-043",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Bohicon",
+    "description": "Ouvrage de ferronnerie pour balcon alliant robustesse structurelle, lignes soignées et finition durable.",
+    "image": "./Balcon/43.jpeg",
+    "specs": [
+      "Main courante acier ergonomique",
+      "Barreaudage haute rigidité",
+      "Protection anticorrosion bicouche",
+      "Adapté villas et immeubles R+"
+    ]
+  },
+  {
+    "id": "GMP-044",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Lokossa",
+    "description": "Garde-corps de balcon métallique au design moderne, assurant sécurité optimale et élégance pour votre façade.",
+    "image": "./Balcon/44.jpeg",
+    "specs": [
+      "Hauteur réglementaire sécurisée",
+      "Acier traité antirouille littoral",
+      "Fixation par platines ou scellement",
+      "Motifs géométriques sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-045",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Pobè",
+    "description": "Balustrade en acier travaillé à motifs géométriques ou barreaudage contemporain, traitée contre l'air marin.",
+    "image": "./Balcon/45.jpeg",
+    "specs": [
+      "Profilés acier pleins et tubulaires",
+      "Soudures meulées et finition lisse",
+      "Peinture glycéro ou époxy résistante",
+      "Pose rapide sur béton ou carrelage"
+    ]
+  },
+  {
+    "id": "GMP-046",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Rambarde de balcon et terrasse fabriquée sur mesure avec main courante ergonomique et scellement renforcé.",
+    "image": "./Balcon/46.jpeg",
+    "specs": [
+      "Main courante acier ergonomique",
+      "Barreaudage haute rigidité",
+      "Protection anticorrosion bicouche",
+      "Adapté villas et immeubles R+"
+    ]
+  },
+  {
+    "id": "GMP-047",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Ouidah",
+    "description": "Ouvrage de ferronnerie pour balcon alliant robustesse structurelle, lignes soignées et finition durable.",
+    "image": "./Balcon/47.jpeg",
+    "specs": [
+      "Hauteur réglementaire sécurisée",
+      "Acier traité antirouille littoral",
+      "Fixation par platines ou scellement",
+      "Motifs géométriques sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-048",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Pahou",
+    "description": "Garde-corps de balcon métallique au design moderne, assurant sécurité optimale et élégance pour votre façade.",
+    "image": "./Balcon/48.jpeg",
+    "specs": [
+      "Profilés acier pleins et tubulaires",
+      "Soudures meulées et finition lisse",
+      "Peinture glycéro ou époxy résistante",
+      "Pose rapide sur béton ou carrelage"
+    ]
+  },
+  {
+    "id": "GMP-049",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Bohicon",
+    "description": "Balustrade en acier travaillé à motifs géométriques ou barreaudage contemporain, traitée contre l'air marin.",
+    "image": "./Balcon/49.jpeg",
+    "specs": [
+      "Main courante acier ergonomique",
+      "Barreaudage haute rigidité",
+      "Protection anticorrosion bicouche",
+      "Adapté villas et immeubles R+"
+    ]
+  },
+  {
+    "id": "GMP-050",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Lokossa",
+    "description": "Rambarde de balcon et terrasse fabriquée sur mesure avec main courante ergonomique et scellement renforcé.",
+    "image": "./Balcon/50.jpeg",
+    "specs": [
+      "Hauteur réglementaire sécurisée",
+      "Acier traité antirouille littoral",
+      "Fixation par platines ou scellement",
+      "Motifs géométriques sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-051",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Pobè",
+    "description": "Ouvrage de ferronnerie pour balcon alliant robustesse structurelle, lignes soignées et finition durable.",
+    "image": "./Balcon/51.jpeg",
+    "specs": [
+      "Profilés acier pleins et tubulaires",
+      "Soudures meulées et finition lisse",
+      "Peinture glycéro ou époxy résistante",
+      "Pose rapide sur béton ou carrelage"
+    ]
+  },
+  {
+    "id": "GMP-052",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Garde-corps de balcon métallique au design moderne, assurant sécurité optimale et élégance pour votre façade.",
+    "image": "./Balcon/52.jpeg",
+    "specs": [
+      "Main courante acier ergonomique",
+      "Barreaudage haute rigidité",
+      "Protection anticorrosion bicouche",
+      "Adapté villas et immeubles R+"
+    ]
+  },
+  {
+    "id": "GMP-053",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Ouidah",
+    "description": "Balustrade en acier travaillé à motifs géométriques ou barreaudage contemporain, traitée contre l'air marin.",
+    "image": "./Balcon/53.jpeg",
+    "specs": [
+      "Hauteur réglementaire sécurisée",
+      "Acier traité antirouille littoral",
+      "Fixation par platines ou scellement",
+      "Motifs géométriques sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-054",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Pahou",
+    "description": "Rambarde de balcon et terrasse fabriquée sur mesure avec main courante ergonomique et scellement renforcé.",
+    "image": "./Balcon/54.jpeg",
+    "specs": [
+      "Profilés acier pleins et tubulaires",
+      "Soudures meulées et finition lisse",
+      "Peinture glycéro ou époxy résistante",
+      "Pose rapide sur béton ou carrelage"
+    ]
+  },
+  {
+    "id": "GMP-055",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Bohicon",
+    "description": "Ouvrage de ferronnerie pour balcon alliant robustesse structurelle, lignes soignées et finition durable.",
+    "image": "./Balcon/55.jpeg",
+    "specs": [
+      "Main courante acier ergonomique",
+      "Barreaudage haute rigidité",
+      "Protection anticorrosion bicouche",
+      "Adapté villas et immeubles R+"
+    ]
+  },
+  {
+    "id": "GMP-056",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Lokossa",
+    "description": "Garde-corps de balcon métallique au design moderne, assurant sécurité optimale et élégance pour votre façade.",
+    "image": "./Balcon/56.jpeg",
+    "specs": [
+      "Hauteur réglementaire sécurisée",
+      "Acier traité antirouille littoral",
+      "Fixation par platines ou scellement",
+      "Motifs géométriques sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-057",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Pobè",
+    "description": "Balustrade en acier travaillé à motifs géométriques ou barreaudage contemporain, traitée contre l'air marin.",
+    "image": "./Balcon/57.jpeg",
+    "specs": [
+      "Profilés acier pleins et tubulaires",
+      "Soudures meulées et finition lisse",
+      "Peinture glycéro ou époxy résistante",
+      "Pose rapide sur béton ou carrelage"
+    ]
+  },
+  {
+    "id": "GMP-058",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Rambarde de balcon et terrasse fabriquée sur mesure avec main courante ergonomique et scellement renforcé.",
+    "image": "./Balcon/58.jpeg",
+    "specs": [
+      "Main courante acier ergonomique",
+      "Barreaudage haute rigidité",
+      "Protection anticorrosion bicouche",
+      "Adapté villas et immeubles R+"
+    ]
+  },
+  {
+    "id": "GMP-059",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Ouidah",
+    "description": "Ouvrage de ferronnerie pour balcon alliant robustesse structurelle, lignes soignées et finition durable.",
+    "image": "./Balcon/59.jpeg",
+    "specs": [
+      "Hauteur réglementaire sécurisée",
+      "Acier traité antirouille littoral",
+      "Fixation par platines ou scellement",
+      "Motifs géométriques sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-060",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Pahou",
+    "description": "Garde-corps de balcon métallique au design moderne, assurant sécurité optimale et élégance pour votre façade.",
+    "image": "./Balcon/60.jpeg",
+    "specs": [
+      "Profilés acier pleins et tubulaires",
+      "Soudures meulées et finition lisse",
+      "Peinture glycéro ou époxy résistante",
+      "Pose rapide sur béton ou carrelage"
+    ]
+  },
+  {
+    "id": "GMP-061",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Bohicon",
+    "description": "Balustrade en acier travaillé à motifs géométriques ou barreaudage contemporain, traitée contre l'air marin.",
+    "image": "./Balcon/61.jpeg",
+    "specs": [
+      "Main courante acier ergonomique",
+      "Barreaudage haute rigidité",
+      "Protection anticorrosion bicouche",
+      "Adapté villas et immeubles R+"
+    ]
+  },
+  {
+    "id": "GMP-062",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Lokossa",
+    "description": "Rambarde de balcon et terrasse fabriquée sur mesure avec main courante ergonomique et scellement renforcé.",
+    "image": "./Balcon/62.jpeg",
+    "specs": [
+      "Hauteur réglementaire sécurisée",
+      "Acier traité antirouille littoral",
+      "Fixation par platines ou scellement",
+      "Motifs géométriques sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-063",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Pobè",
+    "description": "Ouvrage de ferronnerie pour balcon alliant robustesse structurelle, lignes soignées et finition durable.",
+    "image": "./Balcon/63.jpeg",
+    "specs": [
+      "Profilés acier pleins et tubulaires",
+      "Soudures meulées et finition lisse",
+      "Peinture glycéro ou époxy résistante",
+      "Pose rapide sur béton ou carrelage"
+    ]
+  },
+  {
+    "id": "GMP-064",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Garde-corps de balcon métallique au design moderne, assurant sécurité optimale et élégance pour votre façade.",
+    "image": "./Balcon/64.jpeg",
+    "specs": [
+      "Main courante acier ergonomique",
+      "Barreaudage haute rigidité",
+      "Protection anticorrosion bicouche",
+      "Adapté villas et immeubles R+"
+    ]
+  },
+  {
+    "id": "GMP-065",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Ouidah",
+    "description": "Balustrade en acier travaillé à motifs géométriques ou barreaudage contemporain, traitée contre l'air marin.",
+    "image": "./Balcon/65.jpeg",
+    "specs": [
+      "Hauteur réglementaire sécurisée",
+      "Acier traité antirouille littoral",
+      "Fixation par platines ou scellement",
+      "Motifs géométriques sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-066",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Pahou",
+    "description": "Rambarde de balcon et terrasse fabriquée sur mesure avec main courante ergonomique et scellement renforcé.",
+    "image": "./Balcon/66.jpeg",
+    "specs": [
+      "Profilés acier pleins et tubulaires",
+      "Soudures meulées et finition lisse",
+      "Peinture glycéro ou époxy résistante",
+      "Pose rapide sur béton ou carrelage"
+    ]
+  },
+  {
+    "id": "GMP-067",
+    "subdomain": "balcons",
+    "title": "Balcon",
+    "location": "Cotonou / Bohicon",
+    "description": "Ouvrage de ferronnerie pour balcon alliant robustesse structurelle, lignes soignées et finition durable.",
+    "image": "./Balcon/67.jpeg",
+    "specs": [
+      "Main courante acier ergonomique",
+      "Barreaudage haute rigidité",
+      "Protection anticorrosion bicouche",
+      "Adapté villas et immeubles R+"
+    ]
+  },
+  {
+    "id": "GMP-068",
+    "subdomain": "charpentes",
+    "title": "Charpente metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Charpente métallique grande portée conçue pour entrepôts, ateliers industriels et bâtiments commerciaux.",
+    "image": "./Charpente%20metallique/68.jpeg",
+    "specs": [
+      "Profilés acier IPE / IPN dimensionnés",
+      "Pannes Z ou tubes galvanisés",
+      "Traitement antirouille industriel",
+      "Montage et assemblage sur site"
+    ]
+  },
+  {
+    "id": "GMP-069",
+    "subdomain": "charpentes",
+    "title": "Charpente metallique",
+    "location": "Cotonou / Pobè",
+    "description": "Structure métallique en profilés acier calculés pour supporter durablement les couvertures de grands volumes.",
+    "image": "./Charpente%20metallique/69.jpeg",
+    "specs": [
+      "Structure boulonnée haute résistance",
+      "Compatible bac acier ou panneaux sandwich",
+      "Résistance optimale aux vents forts",
+      "Étude et pose clé en main"
+    ]
+  },
+  {
+    "id": "GMP-070",
+    "subdomain": "charpentes",
+    "title": "Charpente metallique",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Charpente en acier mécano-soudé et boulonné offrant rapidité de montage, stabilité et longue durée de vie.",
+    "image": "./Charpente%20metallique/70.jpeg",
+    "specs": [
+      "Poteaux et fermes acier renforcés",
+      "Ancrage sur platines béton armé",
+      "Protection anticorrosion bicouche",
+      "Adaptée aux grandes portées"
+    ]
+  },
+  {
+    "id": "GMP-071",
+    "subdomain": "charpentes",
+    "title": "Charpente metallique",
+    "location": "Cotonou / Ouidah",
+    "description": "Ossature métallique complète pour bâtiment professionnel avec pannes de toiture et contreventements renforcés.",
+    "image": "./Charpente%20metallique/71.jpeg",
+    "specs": [
+      "Profilés acier IPE / IPN dimensionnés",
+      "Pannes Z ou tubes galvanisés",
+      "Traitement antirouille industriel",
+      "Montage et assemblage sur site"
+    ]
+  },
+  {
+    "id": "GMP-072",
+    "subdomain": "charpentes",
+    "title": "Charpente metallique",
+    "location": "Cotonou / Pahou",
+    "description": "Charpente métallique grande portée conçue pour entrepôts, ateliers industriels et bâtiments commerciaux.",
+    "image": "./Charpente%20metallique/72.jpeg",
+    "specs": [
+      "Structure boulonnée haute résistance",
+      "Compatible bac acier ou panneaux sandwich",
+      "Résistance optimale aux vents forts",
+      "Étude et pose clé en main"
+    ]
+  },
+  {
+    "id": "GMP-073",
+    "subdomain": "charpentes",
+    "title": "Charpente metallique",
+    "location": "Cotonou / Bohicon",
+    "description": "Structure métallique en profilés acier calculés pour supporter durablement les couvertures de grands volumes.",
+    "image": "./Charpente%20metallique/73.jpeg",
+    "specs": [
+      "Poteaux et fermes acier renforcés",
+      "Ancrage sur platines béton armé",
+      "Protection anticorrosion bicouche",
+      "Adaptée aux grandes portées"
+    ]
+  },
+  {
+    "id": "GMP-074",
+    "subdomain": "charpentes",
+    "title": "Charpente metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Charpente en acier mécano-soudé et boulonné offrant rapidité de montage, stabilité et longue durée de vie.",
+    "image": "./Charpente%20metallique/74.jpeg",
+    "specs": [
+      "Profilés acier IPE / IPN dimensionnés",
+      "Pannes Z ou tubes galvanisés",
+      "Traitement antirouille industriel",
+      "Montage et assemblage sur site"
+    ]
+  },
+  {
+    "id": "GMP-075",
+    "subdomain": "charpentes",
+    "title": "Charpente metallique",
+    "location": "Cotonou / Pobè",
+    "description": "Ossature métallique complète pour bâtiment professionnel avec pannes de toiture et contreventements renforcés.",
+    "image": "./Charpente%20metallique/75.jpeg",
+    "specs": [
+      "Structure boulonnée haute résistance",
+      "Compatible bac acier ou panneaux sandwich",
+      "Résistance optimale aux vents forts",
+      "Étude et pose clé en main"
+    ]
+  },
+  {
+    "id": "GMP-076",
+    "subdomain": "charpentes",
+    "title": "Charpente metallique",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Charpente métallique grande portée conçue pour entrepôts, ateliers industriels et bâtiments commerciaux.",
+    "image": "./Charpente%20metallique/76.jpeg",
+    "specs": [
+      "Poteaux et fermes acier renforcés",
+      "Ancrage sur platines béton armé",
+      "Protection anticorrosion bicouche",
+      "Adaptée aux grandes portées"
+    ]
+  },
+  {
+    "id": "GMP-077",
+    "subdomain": "charpentes",
+    "title": "Charpente metallique",
+    "location": "Cotonou / Ouidah",
+    "description": "Structure métallique en profilés acier calculés pour supporter durablement les couvertures de grands volumes.",
+    "image": "./Charpente%20metallique/77.jpeg",
+    "specs": [
+      "Profilés acier IPE / IPN dimensionnés",
+      "Pannes Z ou tubes galvanisés",
+      "Traitement antirouille industriel",
+      "Montage et assemblage sur site"
+    ]
+  },
+  {
+    "id": "GMP-078",
+    "subdomain": "charpentes",
+    "title": "Charpente metallique",
+    "location": "Cotonou / Pahou",
+    "description": "Charpente en acier mécano-soudé et boulonné offrant rapidité de montage, stabilité et longue durée de vie.",
+    "image": "./Charpente%20metallique/78.jpeg",
+    "specs": [
+      "Structure boulonnée haute résistance",
+      "Compatible bac acier ou panneaux sandwich",
+      "Résistance optimale aux vents forts",
+      "Étude et pose clé en main"
+    ]
+  },
+  {
+    "id": "GMP-079",
+    "subdomain": "charpentes",
+    "title": "Charpente metallique",
+    "location": "Cotonou / Bohicon",
+    "description": "Ossature métallique complète pour bâtiment professionnel avec pannes de toiture et contreventements renforcés.",
+    "image": "./Charpente%20metallique/79.jpeg",
+    "specs": [
+      "Poteaux et fermes acier renforcés",
+      "Ancrage sur platines béton armé",
+      "Protection anticorrosion bicouche",
+      "Adaptée aux grandes portées"
+    ]
+  },
+  {
+    "id": "GMP-080",
+    "subdomain": "charpentes",
+    "title": "Charpente metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Charpente métallique grande portée conçue pour entrepôts, ateliers industriels et bâtiments commerciaux.",
+    "image": "./Charpente%20metallique/80.jpeg",
+    "specs": [
+      "Profilés acier IPE / IPN dimensionnés",
+      "Pannes Z ou tubes galvanisés",
+      "Traitement antirouille industriel",
+      "Montage et assemblage sur site"
+    ]
+  },
+  {
+    "id": "GMP-081",
+    "subdomain": "charpentes",
+    "title": "Charpente metallique",
+    "location": "Cotonou / Pobè",
+    "description": "Structure métallique en profilés acier calculés pour supporter durablement les couvertures de grands volumes.",
+    "image": "./Charpente%20metallique/81.jpeg",
+    "specs": [
+      "Structure boulonnée haute résistance",
+      "Compatible bac acier ou panneaux sandwich",
+      "Résistance optimale aux vents forts",
+      "Étude et pose clé en main"
+    ]
+  },
+  {
+    "id": "GMP-082",
+    "subdomain": "charpentes",
+    "title": "Charpente metallique",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Charpente en acier mécano-soudé et boulonné offrant rapidité de montage, stabilité et longue durée de vie.",
+    "image": "./Charpente%20metallique/82.jpeg",
+    "specs": [
+      "Poteaux et fermes acier renforcés",
+      "Ancrage sur platines béton armé",
+      "Protection anticorrosion bicouche",
+      "Adaptée aux grandes portées"
+    ]
+  },
+  {
+    "id": "GMP-083",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Guéridon et table basse design en acier cintré avec plateau verre ou bois, idéal pour sublimer votre salon.",
+    "image": "./Gueridon/83.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-084",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Table d'appoint métallique contemporaine alliant piètement travaillé en atelier et finitions haut de gamme.",
+    "image": "./Gueridon/84.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-085",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Guéridon décoratif en ferronnerie moderne, conçu avec une structure stable et un style épuré pour intérieur ou bureau.",
+    "image": "./Gueridon/85.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-086",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Allada",
+    "description": "Mobilier métallique sur mesure associant acier thermolaqué et plateau élégant pour espaces de réception.",
+    "image": "./Gueridon/86.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-087",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Guéridon et table basse design en acier cintré avec plateau verre ou bois, idéal pour sublimer votre salon.",
+    "image": "./Gueridon/87.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-088",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Comè",
+    "description": "Table d'appoint métallique contemporaine alliant piètement travaillé en atelier et finitions haut de gamme.",
+    "image": "./Gueridon/88.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-089",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Guéridon décoratif en ferronnerie moderne, conçu avec une structure stable et un style épuré pour intérieur ou bureau.",
+    "image": "./Gueridon/89.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-090",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Mobilier métallique sur mesure associant acier thermolaqué et plateau élégant pour espaces de réception.",
+    "image": "./Gueridon/90.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-091",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Guéridon et table basse design en acier cintré avec plateau verre ou bois, idéal pour sublimer votre salon.",
+    "image": "./Gueridon/91.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-092",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Allada",
+    "description": "Table d'appoint métallique contemporaine alliant piètement travaillé en atelier et finitions haut de gamme.",
+    "image": "./Gueridon/92.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-093",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Guéridon décoratif en ferronnerie moderne, conçu avec une structure stable et un style épuré pour intérieur ou bureau.",
+    "image": "./Gueridon/93.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-094",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Comè",
+    "description": "Mobilier métallique sur mesure associant acier thermolaqué et plateau élégant pour espaces de réception.",
+    "image": "./Gueridon/94.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-095",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Guéridon et table basse design en acier cintré avec plateau verre ou bois, idéal pour sublimer votre salon.",
+    "image": "./Gueridon/95.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-096",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Table d'appoint métallique contemporaine alliant piètement travaillé en atelier et finitions haut de gamme.",
+    "image": "./Gueridon/96.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-097",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Guéridon décoratif en ferronnerie moderne, conçu avec une structure stable et un style épuré pour intérieur ou bureau.",
+    "image": "./Gueridon/97.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-098",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Allada",
+    "description": "Mobilier métallique sur mesure associant acier thermolaqué et plateau élégant pour espaces de réception.",
+    "image": "./Gueridon/98.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-099",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Guéridon et table basse design en acier cintré avec plateau verre ou bois, idéal pour sublimer votre salon.",
+    "image": "./Gueridon/99.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-100",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Comè",
+    "description": "Table d'appoint métallique contemporaine alliant piètement travaillé en atelier et finitions haut de gamme.",
+    "image": "./Gueridon/100.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-101",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Guéridon décoratif en ferronnerie moderne, conçu avec une structure stable et un style épuré pour intérieur ou bureau.",
+    "image": "./Gueridon/101.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-102",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Mobilier métallique sur mesure associant acier thermolaqué et plateau élégant pour espaces de réception.",
+    "image": "./Gueridon/102.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-103",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Guéridon et table basse design en acier cintré avec plateau verre ou bois, idéal pour sublimer votre salon.",
+    "image": "./Gueridon/103.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-104",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Allada",
+    "description": "Table d'appoint métallique contemporaine alliant piètement travaillé en atelier et finitions haut de gamme.",
+    "image": "./Gueridon/104.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-105",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Guéridon décoratif en ferronnerie moderne, conçu avec une structure stable et un style épuré pour intérieur ou bureau.",
+    "image": "./Gueridon/105.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-106",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Comè",
+    "description": "Mobilier métallique sur mesure associant acier thermolaqué et plateau élégant pour espaces de réception.",
+    "image": "./Gueridon/106.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-107",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Guéridon et table basse design en acier cintré avec plateau verre ou bois, idéal pour sublimer votre salon.",
+    "image": "./Gueridon/107.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-108",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Table d'appoint métallique contemporaine alliant piètement travaillé en atelier et finitions haut de gamme.",
+    "image": "./Gueridon/108.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-109",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Guéridon décoratif en ferronnerie moderne, conçu avec une structure stable et un style épuré pour intérieur ou bureau.",
+    "image": "./Gueridon/109.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-110",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Allada",
+    "description": "Mobilier métallique sur mesure associant acier thermolaqué et plateau élégant pour espaces de réception.",
+    "image": "./Gueridon/110.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-111",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Guéridon et table basse design en acier cintré avec plateau verre ou bois, idéal pour sublimer votre salon.",
+    "image": "./Gueridon/111.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-112",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Comè",
+    "description": "Table d'appoint métallique contemporaine alliant piètement travaillé en atelier et finitions haut de gamme.",
+    "image": "./Gueridon/112.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-113",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Guéridon décoratif en ferronnerie moderne, conçu avec une structure stable et un style épuré pour intérieur ou bureau.",
+    "image": "./Gueridon/113.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-114",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Mobilier métallique sur mesure associant acier thermolaqué et plateau élégant pour espaces de réception.",
+    "image": "./Gueridon/114.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-115",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Guéridon et table basse design en acier cintré avec plateau verre ou bois, idéal pour sublimer votre salon.",
+    "image": "./Gueridon/115.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-116",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Allada",
+    "description": "Table d'appoint métallique contemporaine alliant piètement travaillé en atelier et finitions haut de gamme.",
+    "image": "./Gueridon/116.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-117",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Guéridon décoratif en ferronnerie moderne, conçu avec une structure stable et un style épuré pour intérieur ou bureau.",
+    "image": "./Gueridon/117.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-118",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Comè",
+    "description": "Mobilier métallique sur mesure associant acier thermolaqué et plateau élégant pour espaces de réception.",
+    "image": "./Gueridon/118.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-119",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Guéridon et table basse design en acier cintré avec plateau verre ou bois, idéal pour sublimer votre salon.",
+    "image": "./Gueridon/119.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-120",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Table d'appoint métallique contemporaine alliant piètement travaillé en atelier et finitions haut de gamme.",
+    "image": "./Gueridon/120.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-121",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Guéridon décoratif en ferronnerie moderne, conçu avec une structure stable et un style épuré pour intérieur ou bureau.",
+    "image": "./Gueridon/121.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-122",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Allada",
+    "description": "Mobilier métallique sur mesure associant acier thermolaqué et plateau élégant pour espaces de réception.",
+    "image": "./Gueridon/122.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-123",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Guéridon et table basse design en acier cintré avec plateau verre ou bois, idéal pour sublimer votre salon.",
+    "image": "./Gueridon/123.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-124",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Comè",
+    "description": "Table d'appoint métallique contemporaine alliant piètement travaillé en atelier et finitions haut de gamme.",
+    "image": "./Gueridon/124.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-125",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Guéridon décoratif en ferronnerie moderne, conçu avec une structure stable et un style épuré pour intérieur ou bureau.",
+    "image": "./Gueridon/125.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-126",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Mobilier métallique sur mesure associant acier thermolaqué et plateau élégant pour espaces de réception.",
+    "image": "./Gueridon/126.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-127",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Guéridon et table basse design en acier cintré avec plateau verre ou bois, idéal pour sublimer votre salon.",
+    "image": "./Gueridon/127.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-128",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Allada",
+    "description": "Table d'appoint métallique contemporaine alliant piètement travaillé en atelier et finitions haut de gamme.",
+    "image": "./Gueridon/128.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-129",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Guéridon décoratif en ferronnerie moderne, conçu avec une structure stable et un style épuré pour intérieur ou bureau.",
+    "image": "./Gueridon/129.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-130",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Comè",
+    "description": "Mobilier métallique sur mesure associant acier thermolaqué et plateau élégant pour espaces de réception.",
+    "image": "./Gueridon/130.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-131",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Guéridon et table basse design en acier cintré avec plateau verre ou bois, idéal pour sublimer votre salon.",
+    "image": "./Gueridon/131.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-132",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Table d'appoint métallique contemporaine alliant piètement travaillé en atelier et finitions haut de gamme.",
+    "image": "./Gueridon/132.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-133",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Guéridon décoratif en ferronnerie moderne, conçu avec une structure stable et un style épuré pour intérieur ou bureau.",
+    "image": "./Gueridon/133.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-134",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Allada",
+    "description": "Mobilier métallique sur mesure associant acier thermolaqué et plateau élégant pour espaces de réception.",
+    "image": "./Gueridon/134.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-135",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Guéridon et table basse design en acier cintré avec plateau verre ou bois, idéal pour sublimer votre salon.",
+    "image": "./Gueridon/135.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-136",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Comè",
+    "description": "Table d'appoint métallique contemporaine alliant piètement travaillé en atelier et finitions haut de gamme.",
+    "image": "./Gueridon/136.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-137",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Guéridon décoratif en ferronnerie moderne, conçu avec une structure stable et un style épuré pour intérieur ou bureau.",
+    "image": "./Gueridon/137.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-138",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Mobilier métallique sur mesure associant acier thermolaqué et plateau élégant pour espaces de réception.",
+    "image": "./Gueridon/138.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-139",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Guéridon et table basse design en acier cintré avec plateau verre ou bois, idéal pour sublimer votre salon.",
+    "image": "./Gueridon/139.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-140",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Allada",
+    "description": "Table d'appoint métallique contemporaine alliant piètement travaillé en atelier et finitions haut de gamme.",
+    "image": "./Gueridon/140.jpeg",
+    "specs": [
+      "Piètement acier cintré et soudé",
+      "Plateau verre fumé, marbre ou bois",
+      "Peinture noire mate ou dorée",
+      "Patins protecteurs de sol inclus"
+    ]
+  },
+  {
+    "id": "GMP-141",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Guéridon décoratif en ferronnerie moderne, conçu avec une structure stable et un style épuré pour intérieur ou bureau.",
+    "image": "./Gueridon/141.jpeg",
+    "specs": [
+      "Structure métallique fine haute rigidité",
+      "Finitions soignées sans aspérités",
+      "Traitement antirouille durable",
+      "Diamètre et hauteur personnalisables"
+    ]
+  },
+  {
+    "id": "GMP-142",
+    "subdomain": "mobilier",
+    "title": "Gueridon",
+    "location": "Cotonou / Comè",
+    "description": "Mobilier métallique sur mesure associant acier thermolaqué et plateau élégant pour espaces de réception.",
+    "image": "./Gueridon/142.jpeg",
+    "specs": [
+      "Acier tubulaire et fer rond travaillé",
+      "Design contemporain salon & bureau",
+      "Grande stabilité au sol",
+      "Fabrication artisanale à Cotonou"
+    ]
+  },
+  {
+    "id": "GMP-143",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Abri voiture métallique sur mesure protégeant efficacement vos véhicules contre le soleil et les intempéries.",
+    "image": "./Hangar%20Abri%20voiture/143.jpeg",
+    "specs": [
+      "Ossature acier tubulaire cintrée ou droite",
+      "Couverture toile tendue ou bac acier",
+      "Traitement antirouille extérieur",
+      "Fixation solide sur dalle ou mur"
+    ]
+  },
+  {
+    "id": "GMP-144",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Hangar et auvent de stationnement à ossature acier légère et résistante, idéal pour résidences et entreprises.",
+    "image": "./Hangar%20Abri%20voiture/144.jpeg",
+    "specs": [
+      "Poteaux acier haute stabilité",
+      "Protection UV et forte pluie",
+      "Design moderne gain de place",
+      "Dimensions 1 à plusieurs véhicules"
+    ]
+  },
+  {
+    "id": "GMP-145",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Structure métallique cintrée ou inclinée avec couverture adaptée pour parking privé ou cour d'entreprise.",
+    "image": "./Hangar%20Abri%20voiture/145.jpeg",
+    "specs": [
+      "Charpente légère mécano-soudée",
+      "Peinture polyuréthane anti-UV",
+      "Évacuation optimisée des eaux",
+      "Fabrication et pose sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-146",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Allada",
+    "description": "Abri parking en acier traité antirouille, conçu pour une installation rapide et une tenue durable en extérieur.",
+    "image": "./Hangar%20Abri%20voiture/146.jpeg",
+    "specs": [
+      "Ossature acier tubulaire cintrée ou droite",
+      "Couverture toile tendue ou bac acier",
+      "Traitement antirouille extérieur",
+      "Fixation solide sur dalle ou mur"
+    ]
+  },
+  {
+    "id": "GMP-147",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Abri voiture métallique sur mesure protégeant efficacement vos véhicules contre le soleil et les intempéries.",
+    "image": "./Hangar%20Abri%20voiture/147.jpeg",
+    "specs": [
+      "Poteaux acier haute stabilité",
+      "Protection UV et forte pluie",
+      "Design moderne gain de place",
+      "Dimensions 1 à plusieurs véhicules"
+    ]
+  },
+  {
+    "id": "GMP-148",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Comè",
+    "description": "Hangar et auvent de stationnement à ossature acier légère et résistante, idéal pour résidences et entreprises.",
+    "image": "./Hangar%20Abri%20voiture/148.jpeg",
+    "specs": [
+      "Charpente légère mécano-soudée",
+      "Peinture polyuréthane anti-UV",
+      "Évacuation optimisée des eaux",
+      "Fabrication et pose sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-149",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Structure métallique cintrée ou inclinée avec couverture adaptée pour parking privé ou cour d'entreprise.",
+    "image": "./Hangar%20Abri%20voiture/149.jpeg",
+    "specs": [
+      "Ossature acier tubulaire cintrée ou droite",
+      "Couverture toile tendue ou bac acier",
+      "Traitement antirouille extérieur",
+      "Fixation solide sur dalle ou mur"
+    ]
+  },
+  {
+    "id": "GMP-150",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Abri parking en acier traité antirouille, conçu pour une installation rapide et une tenue durable en extérieur.",
+    "image": "./Hangar%20Abri%20voiture/150.jpeg",
+    "specs": [
+      "Poteaux acier haute stabilité",
+      "Protection UV et forte pluie",
+      "Design moderne gain de place",
+      "Dimensions 1 à plusieurs véhicules"
+    ]
+  },
+  {
+    "id": "GMP-151",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Abri voiture métallique sur mesure protégeant efficacement vos véhicules contre le soleil et les intempéries.",
+    "image": "./Hangar%20Abri%20voiture/151.jpeg",
+    "specs": [
+      "Charpente légère mécano-soudée",
+      "Peinture polyuréthane anti-UV",
+      "Évacuation optimisée des eaux",
+      "Fabrication et pose sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-152",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Allada",
+    "description": "Hangar et auvent de stationnement à ossature acier légère et résistante, idéal pour résidences et entreprises.",
+    "image": "./Hangar%20Abri%20voiture/152.jpeg",
+    "specs": [
+      "Ossature acier tubulaire cintrée ou droite",
+      "Couverture toile tendue ou bac acier",
+      "Traitement antirouille extérieur",
+      "Fixation solide sur dalle ou mur"
+    ]
+  },
+  {
+    "id": "GMP-153",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Structure métallique cintrée ou inclinée avec couverture adaptée pour parking privé ou cour d'entreprise.",
+    "image": "./Hangar%20Abri%20voiture/153.jpeg",
+    "specs": [
+      "Poteaux acier haute stabilité",
+      "Protection UV et forte pluie",
+      "Design moderne gain de place",
+      "Dimensions 1 à plusieurs véhicules"
+    ]
+  },
+  {
+    "id": "GMP-154",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Comè",
+    "description": "Abri parking en acier traité antirouille, conçu pour une installation rapide et une tenue durable en extérieur.",
+    "image": "./Hangar%20Abri%20voiture/154.jpeg",
+    "specs": [
+      "Charpente légère mécano-soudée",
+      "Peinture polyuréthane anti-UV",
+      "Évacuation optimisée des eaux",
+      "Fabrication et pose sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-155",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Abri voiture métallique sur mesure protégeant efficacement vos véhicules contre le soleil et les intempéries.",
+    "image": "./Hangar%20Abri%20voiture/155.jpeg",
+    "specs": [
+      "Ossature acier tubulaire cintrée ou droite",
+      "Couverture toile tendue ou bac acier",
+      "Traitement antirouille extérieur",
+      "Fixation solide sur dalle ou mur"
+    ]
+  },
+  {
+    "id": "GMP-156",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Hangar et auvent de stationnement à ossature acier légère et résistante, idéal pour résidences et entreprises.",
+    "image": "./Hangar%20Abri%20voiture/156.jpeg",
+    "specs": [
+      "Poteaux acier haute stabilité",
+      "Protection UV et forte pluie",
+      "Design moderne gain de place",
+      "Dimensions 1 à plusieurs véhicules"
+    ]
+  },
+  {
+    "id": "GMP-157",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Structure métallique cintrée ou inclinée avec couverture adaptée pour parking privé ou cour d'entreprise.",
+    "image": "./Hangar%20Abri%20voiture/157.jpeg",
+    "specs": [
+      "Charpente légère mécano-soudée",
+      "Peinture polyuréthane anti-UV",
+      "Évacuation optimisée des eaux",
+      "Fabrication et pose sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-158",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Allada",
+    "description": "Abri parking en acier traité antirouille, conçu pour une installation rapide et une tenue durable en extérieur.",
+    "image": "./Hangar%20Abri%20voiture/158.jpeg",
+    "specs": [
+      "Ossature acier tubulaire cintrée ou droite",
+      "Couverture toile tendue ou bac acier",
+      "Traitement antirouille extérieur",
+      "Fixation solide sur dalle ou mur"
+    ]
+  },
+  {
+    "id": "GMP-159",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Abri voiture métallique sur mesure protégeant efficacement vos véhicules contre le soleil et les intempéries.",
+    "image": "./Hangar%20Abri%20voiture/159.jpeg",
+    "specs": [
+      "Poteaux acier haute stabilité",
+      "Protection UV et forte pluie",
+      "Design moderne gain de place",
+      "Dimensions 1 à plusieurs véhicules"
+    ]
+  },
+  {
+    "id": "GMP-160",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Comè",
+    "description": "Hangar et auvent de stationnement à ossature acier légère et résistante, idéal pour résidences et entreprises.",
+    "image": "./Hangar%20Abri%20voiture/160.jpeg",
+    "specs": [
+      "Charpente légère mécano-soudée",
+      "Peinture polyuréthane anti-UV",
+      "Évacuation optimisée des eaux",
+      "Fabrication et pose sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-161",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Structure métallique cintrée ou inclinée avec couverture adaptée pour parking privé ou cour d'entreprise.",
+    "image": "./Hangar%20Abri%20voiture/161.jpeg",
+    "specs": [
+      "Ossature acier tubulaire cintrée ou droite",
+      "Couverture toile tendue ou bac acier",
+      "Traitement antirouille extérieur",
+      "Fixation solide sur dalle ou mur"
+    ]
+  },
+  {
+    "id": "GMP-162",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Abri parking en acier traité antirouille, conçu pour une installation rapide et une tenue durable en extérieur.",
+    "image": "./Hangar%20Abri%20voiture/162.jpeg",
+    "specs": [
+      "Poteaux acier haute stabilité",
+      "Protection UV et forte pluie",
+      "Design moderne gain de place",
+      "Dimensions 1 à plusieurs véhicules"
+    ]
+  },
+  {
+    "id": "GMP-163",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Abri voiture métallique sur mesure protégeant efficacement vos véhicules contre le soleil et les intempéries.",
+    "image": "./Hangar%20Abri%20voiture/163.jpeg",
+    "specs": [
+      "Charpente légère mécano-soudée",
+      "Peinture polyuréthane anti-UV",
+      "Évacuation optimisée des eaux",
+      "Fabrication et pose sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-164",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Allada",
+    "description": "Hangar et auvent de stationnement à ossature acier légère et résistante, idéal pour résidences et entreprises.",
+    "image": "./Hangar%20Abri%20voiture/164.jpeg",
+    "specs": [
+      "Ossature acier tubulaire cintrée ou droite",
+      "Couverture toile tendue ou bac acier",
+      "Traitement antirouille extérieur",
+      "Fixation solide sur dalle ou mur"
+    ]
+  },
+  {
+    "id": "GMP-165",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Structure métallique cintrée ou inclinée avec couverture adaptée pour parking privé ou cour d'entreprise.",
+    "image": "./Hangar%20Abri%20voiture/165.jpeg",
+    "specs": [
+      "Poteaux acier haute stabilité",
+      "Protection UV et forte pluie",
+      "Design moderne gain de place",
+      "Dimensions 1 à plusieurs véhicules"
+    ]
+  },
+  {
+    "id": "GMP-166",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Comè",
+    "description": "Abri parking en acier traité antirouille, conçu pour une installation rapide et une tenue durable en extérieur.",
+    "image": "./Hangar%20Abri%20voiture/166.jpeg",
+    "specs": [
+      "Charpente légère mécano-soudée",
+      "Peinture polyuréthane anti-UV",
+      "Évacuation optimisée des eaux",
+      "Fabrication et pose sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-167",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Abri voiture métallique sur mesure protégeant efficacement vos véhicules contre le soleil et les intempéries.",
+    "image": "./Hangar%20Abri%20voiture/167.jpeg",
+    "specs": [
+      "Ossature acier tubulaire cintrée ou droite",
+      "Couverture toile tendue ou bac acier",
+      "Traitement antirouille extérieur",
+      "Fixation solide sur dalle ou mur"
+    ]
+  },
+  {
+    "id": "GMP-168",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Hangar et auvent de stationnement à ossature acier légère et résistante, idéal pour résidences et entreprises.",
+    "image": "./Hangar%20Abri%20voiture/168.jpeg",
+    "specs": [
+      "Poteaux acier haute stabilité",
+      "Protection UV et forte pluie",
+      "Design moderne gain de place",
+      "Dimensions 1 à plusieurs véhicules"
+    ]
+  },
+  {
+    "id": "GMP-169",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Structure métallique cintrée ou inclinée avec couverture adaptée pour parking privé ou cour d'entreprise.",
+    "image": "./Hangar%20Abri%20voiture/169.jpeg",
+    "specs": [
+      "Charpente légère mécano-soudée",
+      "Peinture polyuréthane anti-UV",
+      "Évacuation optimisée des eaux",
+      "Fabrication et pose sur mesure"
+    ]
+  },
+  {
+    "id": "GMP-170",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Allada",
+    "description": "Abri parking en acier traité antirouille, conçu pour une installation rapide et une tenue durable en extérieur.",
+    "image": "./Hangar%20Abri%20voiture/170.jpeg",
+    "specs": [
+      "Ossature acier tubulaire cintrée ou droite",
+      "Couverture toile tendue ou bac acier",
+      "Traitement antirouille extérieur",
+      "Fixation solide sur dalle ou mur"
+    ]
+  },
+  {
+    "id": "GMP-171",
+    "subdomain": "charpentes",
+    "title": "Hangar Abri voiture",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Abri voiture métallique sur mesure protégeant efficacement vos véhicules contre le soleil et les intempéries.",
+    "image": "./Hangar%20Abri%20voiture/171.jpeg",
+    "specs": [
+      "Poteaux acier haute stabilité",
+      "Protection UV et forte pluie",
+      "Design moderne gain de place",
+      "Dimensions 1 à plusieurs véhicules"
+    ]
+  },
+  {
+    "id": "GMP-172",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pahou",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/172.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-173",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Bohicon",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/173.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-174",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/174.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-175",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pobè",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/175.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-176",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/176.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-177",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Ouidah",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/177.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-178",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pahou",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/178.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-179",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Bohicon",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/179.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-180",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/180.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-181",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pobè",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/181.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-182",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/182.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-183",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Ouidah",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/183.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-184",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pahou",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/184.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-185",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Bohicon",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/185.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-186",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/186.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-187",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pobè",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/187.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-188",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/188.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-189",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Ouidah",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/189.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-190",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pahou",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/190.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-191",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Bohicon",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/191.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-192",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/192.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-193",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pobè",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/193.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-194",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/194.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-195",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Ouidah",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/195.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-196",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pahou",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/196.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-197",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Bohicon",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/197.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-198",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/198.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-199",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pobè",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/199.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-200",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/200.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-201",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Ouidah",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/201.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-202",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pahou",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/202.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-203",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Bohicon",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/203.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-204",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/204.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-205",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pobè",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/205.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-206",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/206.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-207",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Ouidah",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/207.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-208",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pahou",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/208.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-209",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Bohicon",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/209.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-210",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/210.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-211",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pobè",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/211.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-212",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/212.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-213",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Ouidah",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/213.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-214",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pahou",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/214.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-215",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Bohicon",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/215.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-216",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/216.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-217",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pobè",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/217.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-218",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/218.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-219",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Ouidah",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/219.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-220",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pahou",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/220.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-221",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Bohicon",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/221.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-222",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/222.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-223",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pobè",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/223.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-224",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/224.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-225",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Ouidah",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/225.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-226",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pahou",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/226.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-227",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Bohicon",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/227.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-228",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/228.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-229",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pobè",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/229.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-230",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/230.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-231",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Ouidah",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/231.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-232",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pahou",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/232.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-233",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Bohicon",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/233.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-234",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/234.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-235",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pobè",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/235.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-236",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/236.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-237",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Ouidah",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/237.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-238",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pahou",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/238.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-239",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Bohicon",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/239.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-240",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/240.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-241",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pobè",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/241.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-242",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/242.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-243",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Ouidah",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/243.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-244",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pahou",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/244.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-245",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Bohicon",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/245.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-246",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/246.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-247",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pobè",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/247.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-248",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/248.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-249",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Ouidah",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/249.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-250",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pahou",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/250.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-251",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Bohicon",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/251.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-252",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/252.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-253",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pobè",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/253.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-254",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/254.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-255",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Ouidah",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/255.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-256",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pahou",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/256.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-257",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Bohicon",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/257.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-258",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/258.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-259",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pobè",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/259.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-260",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/260.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-261",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Ouidah",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/261.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-262",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pahou",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/262.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-263",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Bohicon",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/263.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-264",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/264.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-265",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pobè",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/265.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-266",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Abomey-Calavi",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/266.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-267",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Ouidah",
+    "description": "Portail métallique design à double battant ou coulissant, personnalisable selon les dimensions de votre façade.",
+    "image": "./Portail%20metallique/267.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-268",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Pahou",
+    "description": "Portail métallique moderne sur mesure conçu en acier renforcé avec finitions soignées et protection antirouille adaptée au littoral béninois.",
+    "image": "./Portail%20metallique/268.jpeg",
+    "specs": [
+      "Structure acier tubulaire renforcé",
+      "Tôle pleine ou lames découpées",
+      "Traitement antirouille marin bicouche",
+      "Pose et motorisation en option"
+    ]
+  },
+  {
+    "id": "GMP-269",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Bohicon",
+    "description": "Portail en acier haute résistance alliant sécurité, esthétique contemporaine et durabilité face à l'air marin.",
+    "image": "./Portail%20metallique/269.jpeg",
+    "specs": [
+      "Acier galvanisé haute durabilité",
+      "Serrure haute sécurité intégrée",
+      "Charnières renforcées sur roulement",
+      "Finition peinture polyuréthane"
+    ]
+  },
+  {
+    "id": "GMP-270",
+    "subdomain": "portails",
+    "title": "Portail metallique",
+    "location": "Cotonou / Lokossa",
+    "description": "Ouvrage métallique d'entrée fabriqué en atelier avec cadre tubulaire rigide, serrurerie de sécurité et peinture industrielle.",
+    "image": "./Portail%20metallique/270.jpeg",
+    "specs": [
+      "Cadre mécano-soudé haute rigidité",
+      "Apprêt anti-corrosion spécial côte",
+      "Dimensions adaptées sur site",
+      "Livraison et installation incluses"
+    ]
+  },
+  {
+    "id": "GMP-271",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Porte métallique de salon au design géométrique épuré, offrant sécurité renforcée et apport de lumière naturelle.",
+    "image": "./Porte%20salon/271.jpeg",
+    "specs": [
+      "Cadre acier renforcé sur mesure",
+      "Motifs géométriques découpés",
+      "Serrure multipoints encastrée",
+      "Traitement antirouille + finition laquée"
+    ]
+  },
+  {
+    "id": "GMP-272",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Comè",
+    "description": "Porte d'entrée de salon en acier travaillé, alliant motifs contemporains, solidité et finition soignée.",
+    "image": "./Porte%20salon/272.jpeg",
+    "specs": [
+      "Tôle et profilés acier haute qualité",
+      "Compatibilité vitrage sécurit",
+      "Paumelles soudées haute charge",
+      "Pose soignée sur maçonnerie"
+    ]
+  },
+  {
+    "id": "GMP-273",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Porte métallique double ou simple battant pour salon, conçue sur mesure avec cadre robuste et serrure encastrée.",
+    "image": "./Porte%20salon/273.jpeg",
+    "specs": [
+      "Structure double paroi robuste",
+      "Finition gris, noir ou doré au choix",
+      "Antirouille longue durée",
+      "Fabrication sur cotes exactes"
+    ]
+  },
+  {
+    "id": "GMP-274",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Modèle de porte métallique décorative pour séjour, protégée contre la corrosion et prête à recevoir un vitrage.",
+    "image": "./Porte%20salon/274.jpeg",
+    "specs": [
+      "Cadre acier renforcé sur mesure",
+      "Motifs géométriques découpés",
+      "Serrure multipoints encastrée",
+      "Traitement antirouille + finition laquée"
+    ]
+  },
+  {
+    "id": "GMP-275",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Porte métallique de salon au design géométrique épuré, offrant sécurité renforcée et apport de lumière naturelle.",
+    "image": "./Porte%20salon/275.jpeg",
+    "specs": [
+      "Tôle et profilés acier haute qualité",
+      "Compatibilité vitrage sécurit",
+      "Paumelles soudées haute charge",
+      "Pose soignée sur maçonnerie"
+    ]
+  },
+  {
+    "id": "GMP-276",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Allada",
+    "description": "Porte d'entrée de salon en acier travaillé, alliant motifs contemporains, solidité et finition soignée.",
+    "image": "./Porte%20salon/276.jpeg",
+    "specs": [
+      "Structure double paroi robuste",
+      "Finition gris, noir ou doré au choix",
+      "Antirouille longue durée",
+      "Fabrication sur cotes exactes"
+    ]
+  },
+  {
+    "id": "GMP-277",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Porte métallique double ou simple battant pour salon, conçue sur mesure avec cadre robuste et serrure encastrée.",
+    "image": "./Porte%20salon/277.jpeg",
+    "specs": [
+      "Cadre acier renforcé sur mesure",
+      "Motifs géométriques découpés",
+      "Serrure multipoints encastrée",
+      "Traitement antirouille + finition laquée"
+    ]
+  },
+  {
+    "id": "GMP-278",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Comè",
+    "description": "Modèle de porte métallique décorative pour séjour, protégée contre la corrosion et prête à recevoir un vitrage.",
+    "image": "./Porte%20salon/278.jpeg",
+    "specs": [
+      "Tôle et profilés acier haute qualité",
+      "Compatibilité vitrage sécurit",
+      "Paumelles soudées haute charge",
+      "Pose soignée sur maçonnerie"
+    ]
+  },
+  {
+    "id": "GMP-279",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Porte métallique de salon au design géométrique épuré, offrant sécurité renforcée et apport de lumière naturelle.",
+    "image": "./Porte%20salon/279.jpeg",
+    "specs": [
+      "Structure double paroi robuste",
+      "Finition gris, noir ou doré au choix",
+      "Antirouille longue durée",
+      "Fabrication sur cotes exactes"
+    ]
+  },
+  {
+    "id": "GMP-280",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Porte d'entrée de salon en acier travaillé, alliant motifs contemporains, solidité et finition soignée.",
+    "image": "./Porte%20salon/280.jpeg",
+    "specs": [
+      "Cadre acier renforcé sur mesure",
+      "Motifs géométriques découpés",
+      "Serrure multipoints encastrée",
+      "Traitement antirouille + finition laquée"
+    ]
+  },
+  {
+    "id": "GMP-281",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Porte métallique double ou simple battant pour salon, conçue sur mesure avec cadre robuste et serrure encastrée.",
+    "image": "./Porte%20salon/281.jpeg",
+    "specs": [
+      "Tôle et profilés acier haute qualité",
+      "Compatibilité vitrage sécurit",
+      "Paumelles soudées haute charge",
+      "Pose soignée sur maçonnerie"
+    ]
+  },
+  {
+    "id": "GMP-282",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Allada",
+    "description": "Modèle de porte métallique décorative pour séjour, protégée contre la corrosion et prête à recevoir un vitrage.",
+    "image": "./Porte%20salon/282.jpeg",
+    "specs": [
+      "Structure double paroi robuste",
+      "Finition gris, noir ou doré au choix",
+      "Antirouille longue durée",
+      "Fabrication sur cotes exactes"
+    ]
+  },
+  {
+    "id": "GMP-283",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Porte métallique de salon au design géométrique épuré, offrant sécurité renforcée et apport de lumière naturelle.",
+    "image": "./Porte%20salon/283.jpeg",
+    "specs": [
+      "Cadre acier renforcé sur mesure",
+      "Motifs géométriques découpés",
+      "Serrure multipoints encastrée",
+      "Traitement antirouille + finition laquée"
+    ]
+  },
+  {
+    "id": "GMP-284",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Comè",
+    "description": "Porte d'entrée de salon en acier travaillé, alliant motifs contemporains, solidité et finition soignée.",
+    "image": "./Porte%20salon/284.jpeg",
+    "specs": [
+      "Tôle et profilés acier haute qualité",
+      "Compatibilité vitrage sécurit",
+      "Paumelles soudées haute charge",
+      "Pose soignée sur maçonnerie"
+    ]
+  },
+  {
+    "id": "GMP-285",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Porte métallique double ou simple battant pour salon, conçue sur mesure avec cadre robuste et serrure encastrée.",
+    "image": "./Porte%20salon/285.jpeg",
+    "specs": [
+      "Structure double paroi robuste",
+      "Finition gris, noir ou doré au choix",
+      "Antirouille longue durée",
+      "Fabrication sur cotes exactes"
+    ]
+  },
+  {
+    "id": "GMP-286",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Modèle de porte métallique décorative pour séjour, protégée contre la corrosion et prête à recevoir un vitrage.",
+    "image": "./Porte%20salon/286.jpeg",
+    "specs": [
+      "Cadre acier renforcé sur mesure",
+      "Motifs géométriques découpés",
+      "Serrure multipoints encastrée",
+      "Traitement antirouille + finition laquée"
+    ]
+  },
+  {
+    "id": "GMP-287",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Porte métallique de salon au design géométrique épuré, offrant sécurité renforcée et apport de lumière naturelle.",
+    "image": "./Porte%20salon/287.jpeg",
+    "specs": [
+      "Tôle et profilés acier haute qualité",
+      "Compatibilité vitrage sécurit",
+      "Paumelles soudées haute charge",
+      "Pose soignée sur maçonnerie"
+    ]
+  },
+  {
+    "id": "GMP-288",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Allada",
+    "description": "Porte d'entrée de salon en acier travaillé, alliant motifs contemporains, solidité et finition soignée.",
+    "image": "./Porte%20salon/288.jpeg",
+    "specs": [
+      "Structure double paroi robuste",
+      "Finition gris, noir ou doré au choix",
+      "Antirouille longue durée",
+      "Fabrication sur cotes exactes"
+    ]
+  },
+  {
+    "id": "GMP-289",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Porte métallique double ou simple battant pour salon, conçue sur mesure avec cadre robuste et serrure encastrée.",
+    "image": "./Porte%20salon/289.jpeg",
+    "specs": [
+      "Cadre acier renforcé sur mesure",
+      "Motifs géométriques découpés",
+      "Serrure multipoints encastrée",
+      "Traitement antirouille + finition laquée"
+    ]
+  },
+  {
+    "id": "GMP-290",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Comè",
+    "description": "Modèle de porte métallique décorative pour séjour, protégée contre la corrosion et prête à recevoir un vitrage.",
+    "image": "./Porte%20salon/290.jpeg",
+    "specs": [
+      "Tôle et profilés acier haute qualité",
+      "Compatibilité vitrage sécurit",
+      "Paumelles soudées haute charge",
+      "Pose soignée sur maçonnerie"
+    ]
+  },
+  {
+    "id": "GMP-291",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Porte métallique de salon au design géométrique épuré, offrant sécurité renforcée et apport de lumière naturelle.",
+    "image": "./Porte%20salon/291.jpeg",
+    "specs": [
+      "Structure double paroi robuste",
+      "Finition gris, noir ou doré au choix",
+      "Antirouille longue durée",
+      "Fabrication sur cotes exactes"
+    ]
+  },
+  {
+    "id": "GMP-292",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Porte d'entrée de salon en acier travaillé, alliant motifs contemporains, solidité et finition soignée.",
+    "image": "./Porte%20salon/292.jpeg",
+    "specs": [
+      "Cadre acier renforcé sur mesure",
+      "Motifs géométriques découpés",
+      "Serrure multipoints encastrée",
+      "Traitement antirouille + finition laquée"
+    ]
+  },
+  {
+    "id": "GMP-293",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Porte métallique double ou simple battant pour salon, conçue sur mesure avec cadre robuste et serrure encastrée.",
+    "image": "./Porte%20salon/293.jpeg",
+    "specs": [
+      "Tôle et profilés acier haute qualité",
+      "Compatibilité vitrage sécurit",
+      "Paumelles soudées haute charge",
+      "Pose soignée sur maçonnerie"
+    ]
+  },
+  {
+    "id": "GMP-294",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Allada",
+    "description": "Modèle de porte métallique décorative pour séjour, protégée contre la corrosion et prête à recevoir un vitrage.",
+    "image": "./Porte%20salon/294.jpeg",
+    "specs": [
+      "Structure double paroi robuste",
+      "Finition gris, noir ou doré au choix",
+      "Antirouille longue durée",
+      "Fabrication sur cotes exactes"
+    ]
+  },
+  {
+    "id": "GMP-295",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Porte métallique de salon au design géométrique épuré, offrant sécurité renforcée et apport de lumière naturelle.",
+    "image": "./Porte%20salon/295.jpeg",
+    "specs": [
+      "Cadre acier renforcé sur mesure",
+      "Motifs géométriques découpés",
+      "Serrure multipoints encastrée",
+      "Traitement antirouille + finition laquée"
+    ]
+  },
+  {
+    "id": "GMP-296",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Comè",
+    "description": "Porte d'entrée de salon en acier travaillé, alliant motifs contemporains, solidité et finition soignée.",
+    "image": "./Porte%20salon/296.jpeg",
+    "specs": [
+      "Tôle et profilés acier haute qualité",
+      "Compatibilité vitrage sécurit",
+      "Paumelles soudées haute charge",
+      "Pose soignée sur maçonnerie"
+    ]
+  },
+  {
+    "id": "GMP-297",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Porte métallique double ou simple battant pour salon, conçue sur mesure avec cadre robuste et serrure encastrée.",
+    "image": "./Porte%20salon/297.jpeg",
+    "specs": [
+      "Structure double paroi robuste",
+      "Finition gris, noir ou doré au choix",
+      "Antirouille longue durée",
+      "Fabrication sur cotes exactes"
+    ]
+  },
+  {
+    "id": "GMP-298",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Modèle de porte métallique décorative pour séjour, protégée contre la corrosion et prête à recevoir un vitrage.",
+    "image": "./Porte%20salon/298.jpeg",
+    "specs": [
+      "Cadre acier renforcé sur mesure",
+      "Motifs géométriques découpés",
+      "Serrure multipoints encastrée",
+      "Traitement antirouille + finition laquée"
+    ]
+  },
+  {
+    "id": "GMP-299",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Porte métallique de salon au design géométrique épuré, offrant sécurité renforcée et apport de lumière naturelle.",
+    "image": "./Porte%20salon/299.jpeg",
+    "specs": [
+      "Tôle et profilés acier haute qualité",
+      "Compatibilité vitrage sécurit",
+      "Paumelles soudées haute charge",
+      "Pose soignée sur maçonnerie"
+    ]
+  },
+  {
+    "id": "GMP-300",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Allada",
+    "description": "Porte d'entrée de salon en acier travaillé, alliant motifs contemporains, solidité et finition soignée.",
+    "image": "./Porte%20salon/300.jpeg",
+    "specs": [
+      "Structure double paroi robuste",
+      "Finition gris, noir ou doré au choix",
+      "Antirouille longue durée",
+      "Fabrication sur cotes exactes"
+    ]
+  },
+  {
+    "id": "GMP-301",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Porte métallique double ou simple battant pour salon, conçue sur mesure avec cadre robuste et serrure encastrée.",
+    "image": "./Porte%20salon/301.jpeg",
+    "specs": [
+      "Cadre acier renforcé sur mesure",
+      "Motifs géométriques découpés",
+      "Serrure multipoints encastrée",
+      "Traitement antirouille + finition laquée"
+    ]
+  },
+  {
+    "id": "GMP-302",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Comè",
+    "description": "Modèle de porte métallique décorative pour séjour, protégée contre la corrosion et prête à recevoir un vitrage.",
+    "image": "./Porte%20salon/302.jpeg",
+    "specs": [
+      "Tôle et profilés acier haute qualité",
+      "Compatibilité vitrage sécurit",
+      "Paumelles soudées haute charge",
+      "Pose soignée sur maçonnerie"
+    ]
+  },
+  {
+    "id": "GMP-303",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Porte métallique de salon au design géométrique épuré, offrant sécurité renforcée et apport de lumière naturelle.",
+    "image": "./Porte%20salon/303.jpeg",
+    "specs": [
+      "Structure double paroi robuste",
+      "Finition gris, noir ou doré au choix",
+      "Antirouille longue durée",
+      "Fabrication sur cotes exactes"
+    ]
+  },
+  {
+    "id": "GMP-304",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Porte d'entrée de salon en acier travaillé, alliant motifs contemporains, solidité et finition soignée.",
+    "image": "./Porte%20salon/304.jpeg",
+    "specs": [
+      "Cadre acier renforcé sur mesure",
+      "Motifs géométriques découpés",
+      "Serrure multipoints encastrée",
+      "Traitement antirouille + finition laquée"
+    ]
+  },
+  {
+    "id": "GMP-305",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Porte métallique double ou simple battant pour salon, conçue sur mesure avec cadre robuste et serrure encastrée.",
+    "image": "./Porte%20salon/305.jpeg",
+    "specs": [
+      "Tôle et profilés acier haute qualité",
+      "Compatibilité vitrage sécurit",
+      "Paumelles soudées haute charge",
+      "Pose soignée sur maçonnerie"
+    ]
+  },
+  {
+    "id": "GMP-306",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Allada",
+    "description": "Modèle de porte métallique décorative pour séjour, protégée contre la corrosion et prête à recevoir un vitrage.",
+    "image": "./Porte%20salon/306.jpeg",
+    "specs": [
+      "Structure double paroi robuste",
+      "Finition gris, noir ou doré au choix",
+      "Antirouille longue durée",
+      "Fabrication sur cotes exactes"
+    ]
+  },
+  {
+    "id": "GMP-307",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Porte métallique de salon au design géométrique épuré, offrant sécurité renforcée et apport de lumière naturelle.",
+    "image": "./Porte%20salon/307.jpeg",
+    "specs": [
+      "Cadre acier renforcé sur mesure",
+      "Motifs géométriques découpés",
+      "Serrure multipoints encastrée",
+      "Traitement antirouille + finition laquée"
+    ]
+  },
+  {
+    "id": "GMP-308",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Comè",
+    "description": "Porte d'entrée de salon en acier travaillé, alliant motifs contemporains, solidité et finition soignée.",
+    "image": "./Porte%20salon/308.jpeg",
+    "specs": [
+      "Tôle et profilés acier haute qualité",
+      "Compatibilité vitrage sécurit",
+      "Paumelles soudées haute charge",
+      "Pose soignée sur maçonnerie"
+    ]
+  },
+  {
+    "id": "GMP-309",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Porte métallique double ou simple battant pour salon, conçue sur mesure avec cadre robuste et serrure encastrée.",
+    "image": "./Porte%20salon/309.jpeg",
+    "specs": [
+      "Structure double paroi robuste",
+      "Finition gris, noir ou doré au choix",
+      "Antirouille longue durée",
+      "Fabrication sur cotes exactes"
+    ]
+  },
+  {
+    "id": "GMP-310",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Modèle de porte métallique décorative pour séjour, protégée contre la corrosion et prête à recevoir un vitrage.",
+    "image": "./Porte%20salon/310.jpeg",
+    "specs": [
+      "Cadre acier renforcé sur mesure",
+      "Motifs géométriques découpés",
+      "Serrure multipoints encastrée",
+      "Traitement antirouille + finition laquée"
+    ]
+  },
+  {
+    "id": "GMP-311",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Porte métallique de salon au design géométrique épuré, offrant sécurité renforcée et apport de lumière naturelle.",
+    "image": "./Porte%20salon/311.jpeg",
+    "specs": [
+      "Tôle et profilés acier haute qualité",
+      "Compatibilité vitrage sécurit",
+      "Paumelles soudées haute charge",
+      "Pose soignée sur maçonnerie"
+    ]
+  },
+  {
+    "id": "GMP-312",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Allada",
+    "description": "Porte d'entrée de salon en acier travaillé, alliant motifs contemporains, solidité et finition soignée.",
+    "image": "./Porte%20salon/312.jpeg",
+    "specs": [
+      "Structure double paroi robuste",
+      "Finition gris, noir ou doré au choix",
+      "Antirouille longue durée",
+      "Fabrication sur cotes exactes"
+    ]
+  },
+  {
+    "id": "GMP-313",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Porte métallique double ou simple battant pour salon, conçue sur mesure avec cadre robuste et serrure encastrée.",
+    "image": "./Porte%20salon/313.jpeg",
+    "specs": [
+      "Cadre acier renforcé sur mesure",
+      "Motifs géométriques découpés",
+      "Serrure multipoints encastrée",
+      "Traitement antirouille + finition laquée"
+    ]
+  },
+  {
+    "id": "GMP-314",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Comè",
+    "description": "Modèle de porte métallique décorative pour séjour, protégée contre la corrosion et prête à recevoir un vitrage.",
+    "image": "./Porte%20salon/314.jpeg",
+    "specs": [
+      "Tôle et profilés acier haute qualité",
+      "Compatibilité vitrage sécurit",
+      "Paumelles soudées haute charge",
+      "Pose soignée sur maçonnerie"
+    ]
+  },
+  {
+    "id": "GMP-315",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Porte métallique de salon au design géométrique épuré, offrant sécurité renforcée et apport de lumière naturelle.",
+    "image": "./Porte%20salon/315.jpeg",
+    "specs": [
+      "Structure double paroi robuste",
+      "Finition gris, noir ou doré au choix",
+      "Antirouille longue durée",
+      "Fabrication sur cotes exactes"
+    ]
+  },
+  {
+    "id": "GMP-316",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Porte d'entrée de salon en acier travaillé, alliant motifs contemporains, solidité et finition soignée.",
+    "image": "./Porte%20salon/316.jpeg",
+    "specs": [
+      "Cadre acier renforcé sur mesure",
+      "Motifs géométriques découpés",
+      "Serrure multipoints encastrée",
+      "Traitement antirouille + finition laquée"
+    ]
+  },
+  {
+    "id": "GMP-317",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Porte métallique double ou simple battant pour salon, conçue sur mesure avec cadre robuste et serrure encastrée.",
+    "image": "./Porte%20salon/317.jpeg",
+    "specs": [
+      "Tôle et profilés acier haute qualité",
+      "Compatibilité vitrage sécurit",
+      "Paumelles soudées haute charge",
+      "Pose soignée sur maçonnerie"
+    ]
+  },
+  {
+    "id": "GMP-318",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Allada",
+    "description": "Modèle de porte métallique décorative pour séjour, protégée contre la corrosion et prête à recevoir un vitrage.",
+    "image": "./Porte%20salon/318.jpeg",
+    "specs": [
+      "Structure double paroi robuste",
+      "Finition gris, noir ou doré au choix",
+      "Antirouille longue durée",
+      "Fabrication sur cotes exactes"
+    ]
+  },
+  {
+    "id": "GMP-319",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Porte métallique de salon au design géométrique épuré, offrant sécurité renforcée et apport de lumière naturelle.",
+    "image": "./Porte%20salon/319.jpeg",
+    "specs": [
+      "Cadre acier renforcé sur mesure",
+      "Motifs géométriques découpés",
+      "Serrure multipoints encastrée",
+      "Traitement antirouille + finition laquée"
+    ]
+  },
+  {
+    "id": "GMP-320",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Comè",
+    "description": "Porte d'entrée de salon en acier travaillé, alliant motifs contemporains, solidité et finition soignée.",
+    "image": "./Porte%20salon/320.jpeg",
+    "specs": [
+      "Tôle et profilés acier haute qualité",
+      "Compatibilité vitrage sécurit",
+      "Paumelles soudées haute charge",
+      "Pose soignée sur maçonnerie"
+    ]
+  },
+  {
+    "id": "GMP-321",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Porte métallique double ou simple battant pour salon, conçue sur mesure avec cadre robuste et serrure encastrée.",
+    "image": "./Porte%20salon/321.jpeg",
+    "specs": [
+      "Structure double paroi robuste",
+      "Finition gris, noir ou doré au choix",
+      "Antirouille longue durée",
+      "Fabrication sur cotes exactes"
+    ]
+  },
+  {
+    "id": "GMP-322",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Porto-Novo",
+    "description": "Modèle de porte métallique décorative pour séjour, protégée contre la corrosion et prête à recevoir un vitrage.",
+    "image": "./Porte%20salon/322.jpeg",
+    "specs": [
+      "Cadre acier renforcé sur mesure",
+      "Motifs géométriques découpés",
+      "Serrure multipoints encastrée",
+      "Traitement antirouille + finition laquée"
+    ]
+  },
+  {
+    "id": "GMP-323",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Sèmè-Podji",
+    "description": "Porte métallique de salon au design géométrique épuré, offrant sécurité renforcée et apport de lumière naturelle.",
+    "image": "./Porte%20salon/323.jpeg",
+    "specs": [
+      "Tôle et profilés acier haute qualité",
+      "Compatibilité vitrage sécurit",
+      "Paumelles soudées haute charge",
+      "Pose soignée sur maçonnerie"
+    ]
+  },
+  {
+    "id": "GMP-324",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Allada",
+    "description": "Porte d'entrée de salon en acier travaillé, alliant motifs contemporains, solidité et finition soignée.",
+    "image": "./Porte%20salon/324.jpeg",
+    "specs": [
+      "Structure double paroi robuste",
+      "Finition gris, noir ou doré au choix",
+      "Antirouille longue durée",
+      "Fabrication sur cotes exactes"
+    ]
+  },
+  {
+    "id": "GMP-325",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Grand-Popo",
+    "description": "Porte métallique double ou simple battant pour salon, conçue sur mesure avec cadre robuste et serrure encastrée.",
+    "image": "./Porte%20salon/325.jpeg",
+    "specs": [
+      "Cadre acier renforcé sur mesure",
+      "Motifs géométriques découpés",
+      "Serrure multipoints encastrée",
+      "Traitement antirouille + finition laquée"
+    ]
+  },
+  {
+    "id": "GMP-326",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Comè",
+    "description": "Modèle de porte métallique décorative pour séjour, protégée contre la corrosion et prête à recevoir un vitrage.",
+    "image": "./Porte%20salon/326.jpeg",
+    "specs": [
+      "Tôle et profilés acier haute qualité",
+      "Compatibilité vitrage sécurit",
+      "Paumelles soudées haute charge",
+      "Pose soignée sur maçonnerie"
+    ]
+  },
+  {
+    "id": "GMP-327",
+    "subdomain": "portails",
+    "title": "Porte salon",
+    "location": "Cotonou / Tori-Bossito",
+    "description": "Porte métallique de salon au design géométrique épuré, offrant sécurité renforcée et apport de lumière naturelle.",
+    "image": "./Porte%20salon/327.jpeg",
+    "specs": [
+      "Structure double paroi robuste",
+      "Finition gris, noir ou doré au choix",
+      "Antirouille longue durée",
+      "Fabrication sur cotes exactes"
+    ]
+  }
+];
 
     const BTP_SUBDOMAINS = [
       { id: 'all', label: 'Toutes les prestations' },
@@ -1926,7 +6480,9 @@
       const cfg = CATALOG_CONFIGS[catalogKey];
       if (!cfg) return [];
       if (Array.isArray(dbCatalogRows[catalogKey]) && dbCatalogRows[catalogKey].length > 0) {
-        return dbCatalogRows[catalogKey];
+        const dbIds = new Set(dbCatalogRows[catalogKey].map(item => item.id));
+        const remainingDefaults = cfg.defaults.filter(item => !dbIds.has(item.id));
+        return [...dbCatalogRows[catalogKey], ...remainingDefaults];
       }
       return [...customCatalogs[catalogKey], ...cfg.defaults];
     }
